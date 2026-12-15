@@ -7,6 +7,7 @@
 #include <ws2tcpip.h>
 #include <windows.h>
 #include <gdiplus.h>
+#include "credits.h"
 #include <algorithm>
 #include <cstdio>
 #include <cstdlib>
@@ -16,6 +17,9 @@
 extern "C" {
 extern int g_net;
 #include "lobby_proto.h"
+#include "i18n.h"
+extern "C" int cfg_ui_lang;
+static const wchar_t* T(const wchar_t* s) { return i18n_tr(s, ui_lang_resolve(cfg_ui_lang)); }
 extern char cfg_lobby[128], cfg_name[LB_NAME];
 uint64_t net_key(void);
 void net_mkcode(uint32_t ip, uint16_t port, char* o);
@@ -64,7 +68,7 @@ void relaunch_with(const wchar_t* extra) {
     wchar_t cl[2048]; swprintf(cl, 2048, L"\"%ls\" \"%ls\" %ls", exe, argc > 1 ? argv[1] : L"juego\\DATA\\sys", extra);
     STARTUPINFOW si = {sizeof si}; PROCESS_INFORMATION pi; wchar_t dir[MAX_PATH]; GetCurrentDirectoryW(MAX_PATH, dir);
     if (CreateProcessW(exe, cl, nullptr, nullptr, FALSE, 0, nullptr, dir, &si, &pi)) { CloseHandle(pi.hThread); CloseHandle(pi.hProcess); ExitProcess(0); }
-    set_msg(L"No se pudo reiniciar el juego en modo online."); st = Failed;
+    set_msg(T(L"No se pudo reiniciar el juego en modo online.")); st = Failed;
 }
 void relaunch() { wchar_t a[256]; swprintf(a, 256, L"--match %hs %016llX %d", server, (unsigned long long)token, role); relaunch_with(a); }
 
@@ -105,7 +109,7 @@ void local_codes() {
     addrinfo hints = {}, *r = nullptr; hints.ai_family = AF_INET; if (getaddrinfo(hn, nullptr, &hints, &r)) return;
     for (addrinfo* a = r; a; a = a->ai_next) {
         uint32_t ip = ntohl(((sockaddr_in*)a->ai_addr)->sin_addr.s_addr); if ((ip >> 24) == 127 || (ip >> 16) == 0xA9FE) continue;
-        add_code((ip >> 24) == 26 ? L"(Radmin VPN)" : (ip >> 24) == 25 ? L"(Hamachi)" : ((ip >> 24) == 10 || (ip >> 16) == 0xC0A8 || (ip >> 20) == 0xAC1) ? L"(misma red / VPN)" : L"", ip, DPORT);
+        add_code((ip >> 24) == 26 ? L"(Radmin VPN)" : (ip >> 24) == 25 ? L"(Hamachi)" : ((ip >> 24) == 10 || (ip >> 16) == 0xC0A8 || (ip >> 20) == 0xAC1) ? T(L"(misma red / VPN)") : L"", ip, DPORT);
     }
     freeaddrinfo(r);
 }
@@ -118,7 +122,7 @@ int run_hidden(const wchar_t* verb, const wchar_t* args) {
 }
 void fw_rule() {
     if (run_hidden(nullptr, L"advfirewall firewall show rule name=\"TvC Stars online\"") == 0) return;
-    set_msg(L"Windows pedirá permiso para dejar pasar las partidas online por el cortafuegos (solo esta vez).");
+    set_msg(T(L"Windows pedirá permiso para dejar pasar las partidas online por el cortafuegos (solo esta vez)."));
     wchar_t exe[MAX_PATH]; GetModuleFileNameW(nullptr, exe, MAX_PATH); wchar_t a[MAX_PATH + 200];
     swprintf(a, MAX_PATH + 200, L"advfirewall firewall add rule name=\"TvC Stars online\" dir=in action=allow protocol=UDP enable=yes profile=any program=\"%ls\"", exe);
     run_hidden(L"runas", a); set_msg(L"");
@@ -139,17 +143,17 @@ DWORD WINAPI direct_thread(void*) {
     if (host && !getenv("TVC_NOFW")) fw_rule();   // TVC_NOFW: tests
     a.sin_port = htons(host ? DPORT : JPORT);
     if (bind(sk, (sockaddr*)&a, sizeof a)) {
-        if (host) { set_msg(L"No se pudo abrir el puerto 7777 (¿hay otra partida abierta?)."); st = Failed; closesocket(sk); sk = INVALID_SOCKET; return 0; }
+        if (host) { set_msg(T(L"No se pudo abrir el puerto 7777 (¿hay otra partida abierta?).")); st = Failed; closesocket(sk); sk = INVALID_SOCKET; return 0; }
         a.sin_port = 0; bind(sk, (sockaddr*)&a, sizeof a);
     }
     sockaddr_in to = {};
-    if (!host && !parse_target(dip, &to)) { set_msg(L"Ese código no es válido."); st = Failed; closesocket(sk); sk = INVALID_SOCKET; return 0; }
+    if (!host && !parse_target(dip, &to)) { set_msg(T(L"Ese código no es válido.")); st = Failed; closesocket(sk); sk = INVALID_SOCKET; return 0; }
     fprintf(stderr, "[lobby] direct %s %s\n", host ? "host" : "join", host ? "" : dip);
     if (host) local_codes();
     {   // internet code (host) / reply code (guest)
         uint32_t ip; uint16_t port;
         if (stun(sk, &ip, &port)) { if (host) add_code(L"(internet)", ip, port); else { net_mkcode(ip, port, my_reply); InterlockedExchange(&dirty, 1); } }
-        else if (host) { set_msg(L"Sin respuesta de internet: solo valen los códigos de red local / VPN."); }
+        else if (host) { set_msg(T(L"Sin respuesta de internet: solo valen los códigos de red local / VPN.")); }
     }
     DProbe me = {{'T', 'V', 'C', 'Q'}, key, {0}}; memcpy(me.name, cfg_name, LB_NAME);
     DWORD t0 = GetTickCount(), tq = 0;
@@ -159,7 +163,7 @@ DWORD WINAPI direct_thread(void*) {
             if (!host) { me.m[3] = 'Q'; sendto(sk, (char*)&me, sizeof me, 0, (sockaddr*)&to, sizeof to); if (now - t0 > 4000 && my_reply[0] && !show_reply) { InterlockedExchange(&show_reply, 1); InterlockedExchange(&dirty, 1); } }
             else if (punch_set) { me.m[3] = 'P'; sendto(sk, (char*)&me, sizeof me, 0, (sockaddr*)&punch_to, sizeof punch_to); }
         }
-        if (!host && now - t0 > 180000) { set_msg(L"No responde. ¿Tu rival ha elegido \"Crear partida\"? Revisad el código."); st = Failed; break; }
+        if (!host && now - t0 > 180000) { set_msg(T(L"No responde. ¿Tu rival ha elegido \"Crear partida\"? Revisad el código.")); st = Failed; break; }
         fd_set fs; FD_ZERO(&fs); FD_SET(sk, &fs); timeval tv = {0, 100000};
         if (select(0, &fs, nullptr, nullptr, &tv) <= 0) continue;
         DProbe b; sockaddr_in f; int fl = sizeof f; int n = recvfrom(sk, (char*)&b, sizeof b, 0, (sockaddr*)&f, &fl);
@@ -167,18 +171,18 @@ DWORD WINAPI direct_thread(void*) {
         if (host && b.m[3] == 'Q') {
             DProbe r = me; r.m[3] = b.key == key ? 'A' : 'X';
             for (int i = 0; i < 5; ++i) sendto(sk, (char*)&r, sizeof r, 0, (sockaddr*)&f, sizeof f);
-            if (b.key != key) { set_msg(L"Tu rival tiene otra versión del juego o del port."); continue; }
-            utf8w(b.name, peer_name, LB_NAME + 1); wchar_t t[160]; swprintf(t, 160, L"¡Rival encontrado: %ls! Preparando el combate online...", peer_name); set_msg(t); Sleep(1200);
+            if (b.key != key) { set_msg(T(L"Tu rival tiene otra versión del juego o del port.")); continue; }
+            utf8w(b.name, peer_name, LB_NAME + 1); wchar_t t[160]; swprintf(t, 160, T(L"¡Rival encontrado: %ls! Preparando el combate online..."), peer_name); set_msg(t); Sleep(1200);
             closesocket(sk); sk = INVALID_SOCKET; wchar_t ar[96];
             if (punch_set) swprintf(ar, 96, L"--host %d --lan --punch %hs", DPORT, punch_code); else swprintf(ar, 96, L"--host %d --lan", DPORT);
             relaunch_with(ar); return 0;
         }
         if (!host && b.m[3] == 'P' && f.sin_addr.s_addr == to.sin_addr.s_addr) to = f;   // host punched us: answer from where it came
         if (!host && f.sin_addr.s_addr == to.sin_addr.s_addr) {
-            if (b.m[3] == 'X') { set_msg(L"Tu rival tiene otra versión del juego o del port."); st = Failed; break; }
+            if (b.m[3] == 'X') { set_msg(T(L"Tu rival tiene otra versión del juego o del port.")); st = Failed; break; }
             if (b.m[3] == 'A') {
                 char p[MAX_PATH]; ip_file(p); if (FILE* fo = fopen(p, "w")) { fputs(dip, fo); fclose(fo); }
-                utf8w(b.name, peer_name, LB_NAME + 1); wchar_t t[160]; swprintf(t, 160, L"¡Conectado con %ls! Preparando el combate online...", peer_name); set_msg(t); Sleep(800);
+                utf8w(b.name, peer_name, LB_NAME + 1); wchar_t t[160]; swprintf(t, 160, T(L"¡Conectado con %ls! Preparando el combate online..."), peer_name); set_msg(t); Sleep(800);
                 const uint32_t ip = ntohl(f.sin_addr.s_addr); const int port = ntohs(f.sin_port);
                 closesocket(sk); sk = INVALID_SOCKET; wchar_t ar[128];
                 swprintf(ar, 128, L"--join %u.%u.%u.%u:%d --lan --lport %d", ip >> 24, (ip >> 16) & 255, (ip >> 8) & 255, ip & 255, port, JPORT);
@@ -192,21 +196,21 @@ DWORD WINAPI direct_thread(void*) {
 DWORD WINAPI net_thread(void*) {
     WSADATA w; WSAStartup(MAKEWORD(2, 2), &w);
     snprintf(server, sizeof server, "%s", cfg_lobby[0] ? cfg_lobby : "localhost");
-    if (!resolve(server, &srv)) { set_msg(L"No se encuentra el servidor del lobby. Comprueba tu conexión a internet."); st = Failed; return 0; }
+    if (!resolve(server, &srv)) { set_msg(T(L"No se encuentra el servidor del lobby. Comprueba tu conexión a internet.")); st = Failed; return 0; }
     sk = socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP);
     LbHello h = {C_HELLO, net_key(), {0}}; memcpy(h.name, cfg_name, LB_NAME); h.name[LB_NAME - 1] = 0;
     DWORD t_hello = 0, t_list = 0, t_keep = 0, t_start = GetTickCount(), t_last = GetTickCount();
     bool welcomed = false;
     while (!want_quit) {
         DWORD now = GetTickCount();
-        if (!welcomed && now - t_hello > 500) { send_srv(&h, sizeof h); t_hello = now; if (now - t_start > 8000) { set_msg(L"El servidor del lobby no responde. Inténtalo más tarde."); st = Failed; break; } }
+        if (!welcomed && now - t_hello > 500) { send_srv(&h, sizeof h); t_hello = now; if (now - t_start > 8000) { set_msg(T(L"El servidor del lobby no responde. Inténtalo más tarde.")); st = Failed; break; } }
         if (welcomed) {
-            if (InterlockedExchange(&want_host, 0)) { uint8_t c = C_HOST; send_srv(&c, 1); st = Hosting; set_msg(L"Sala creada. Esperando a un rival..."); }
+            if (InterlockedExchange(&want_host, 0)) { uint8_t c = C_HOST; send_srv(&c, 1); st = Hosting; set_msg(T(L"Sala creada. Esperando a un rival...")); }
             if (InterlockedExchange(&want_unhost, 0)) { uint8_t c = C_UNHOST; send_srv(&c, 1); st = List; set_msg(L""); }
-            if (InterlockedExchange(&want_join, 0)) { LbJoin j = {C_JOIN, join_id}; send_srv(&j, sizeof j); st = Joining; set_msg(L"Uniéndose a la sala..."); }
+            if (InterlockedExchange(&want_join, 0)) { LbJoin j = {C_JOIN, join_id}; send_srv(&j, sizeof j); st = Joining; set_msg(T(L"Uniéndose a la sala...")); }
             if (st == List && now - t_list > 1500) { uint8_t c = C_LIST; send_srv(&c, 1); t_list = now; }
             if (now - t_keep > 2000) { uint8_t c = C_KEEP; send_srv(&c, 1); t_keep = now; }
-            if (now - t_last > LB_TIMEOUT_MS) { set_msg(L"Se perdió la conexión con el servidor del lobby."); st = Failed; break; }
+            if (now - t_last > LB_TIMEOUT_MS) { set_msg(T(L"Se perdió la conexión con el servidor del lobby.")); st = Failed; break; }
         }
         fd_set s; FD_ZERO(&s); FD_SET(sk, &s); timeval tv = {0, 100000};
         if (select(0, &s, nullptr, nullptr, &tv) <= 0) continue;
@@ -216,10 +220,10 @@ DWORD WINAPI net_thread(void*) {
         switch (b[0]) {
         case S_WELCOME: if (!welcomed) { welcomed = true; st = List; set_msg(L""); } break;
         case S_ROOMS: if (n >= 2) { EnterCriticalSection(&cs); nrooms = std::min<int>(b[1], LB_MAXROOMS); memcpy(rooms, b + 2, std::min<size_t>(n - 2, sizeof rooms)); if (sel > nrooms) sel = nrooms; LeaveCriticalSection(&cs); InterlockedExchange(&dirty, 1); } break;
-        case S_GONE: st = List; set_msg(L"Esa sala ya no está disponible."); break;
+        case S_GONE: st = List; set_msg(T(L"Esa sala ya no está disponible.")); break;
         case S_MATCH: if (n >= (int)sizeof(LbMatch) && st != Matched) {
                 LbMatch* m = (LbMatch*)b; token = m->token; role = m->role; utf8w(m->peer, peer, LB_NAME + 1); st = Matched;
-                wchar_t t[160]; swprintf(t, 160, L"Rival: %ls. Preparando el combate online...", peer); set_msg(t);
+                wchar_t t[160]; swprintf(t, 160, T(L"Rival: %ls. Preparando el combate online..."), peer); set_msg(t);
                 Sleep(1500); { uint8_t c = C_LEAVE; send_srv(&c, 1); } relaunch(); }
             break;
         }
@@ -261,12 +265,12 @@ void draw(int W, int H, uint32_t* out) {
     g.Clear(Color(0, 0, 0, 0));
     const float u = H / 30.f;
     frame(g, u, u, W - 2 * u, H - 2 * u, u);
-    Gdiplus::FontFamily ff(L"Arial");
+    Gdiplus::FontFamily ff(ui_font(L"Arial", ui_lang_resolve(cfg_ui_lang)));
     Gdiplus::Font title(&ff, u * 1.5f, Gdiplus::FontStyleBoldItalic, Gdiplus::UnitPixel), body(&ff, u * 0.95f, Gdiplus::FontStyleBold, Gdiplus::UnitPixel),
         small(&ff, u * 0.75f, Gdiplus::FontStyleRegular, Gdiplus::UnitPixel), big(&ff, u * 1.25f, Gdiplus::FontStyleBold, Gdiplus::UnitPixel);
     const Color white(255, 245, 246, 250), dim(255, 160, 164, 176), cyan(255, 120, 220, 255), yellow(255, 255, 220, 110);
     txt(g, L"ONLINE ROLLBACK", title, white, u * 2.6f, u * 3.2f, 0);
-    { wchar_t wn[LB_NAME + 1], nm[64]; utf8w(cfg_name, wn, LB_NAME + 1); swprintf(nm, 64, L"Jugador: %ls", wn); txt(g, nm, small, dim, W - u * 2.6f, u * 3.2f, 2); }
+    { wchar_t wn[LB_NAME + 1], nm[64]; utf8w(cfg_name, wn, LB_NAME + 1); swprintf(nm, 64, T(L"Jugador: %ls"), wn); txt(g, nm, small, dim, W - u * 2.6f, u * 3.2f, 2); }
     Gdiplus::Pen sep(Color(120, 200, 204, 212), u * 0.08f); g.DrawLine(&sep, u * 2.4f, u * 4.6f, W - u * 2.4f, u * 4.6f);
     const float lx = u * 2.6f, lw = W - u * 5.2f, rh = u * 1.7f; float y = u * 5.6f;
     Gdiplus::StringFormat sf; Gdiplus::SolidBrush hb(dim);
@@ -274,35 +278,35 @@ void draw(int W, int H, uint32_t* out) {
         for (int i = 0; i < root_rows(); ++i) {
             const bool on = i == rsel; bar(g, lx, y, lw, rh * 0.86f, on);
             wchar_t t[128];
-            if (i == 0) wcscpy(t, L"Crear partida");
-            else if (i == 1) { if (st == DEdit) swprintf(t, 128, L"Código de sala:  %hs_", dip); else if (dip[0]) swprintf(t, 128, L"Unirse con código   (último: %hs)", dip); else wcscpy(t, L"Unirse con código"); }
-            else if (i == 2) { wchar_t wn[LB_NAME + 1]; utf8w(st == DName ? nbuf : cfg_name, wn, LB_NAME + 1); swprintf(t, 128, st == DName ? L"Tu nombre:  %ls_" : L"Nombre:  %ls", wn); }
-            else wcscpy(t, L"Salas online (servidor)");
+            if (i == 0) wcscpy(t, T(L"Crear partida"));
+            else if (i == 1) { if (st == DEdit) swprintf(t, 128, T(L"Código de sala:  %hs_"), dip); else if (dip[0]) swprintf(t, 128, T(L"Unirse con código   (último: %hs)"), dip); else wcscpy(t, T(L"Unirse con código")); }
+            else if (i == 2) { wchar_t wn[LB_NAME + 1]; utf8w(st == DName ? nbuf : cfg_name, wn, LB_NAME + 1); swprintf(t, 128, st == DName ? T(L"Tu nombre:  %ls_") : T(L"Nombre:  %ls"), wn); }
+            else wcscpy(t, T(L"Salas online (servidor)"));
             txt(g, t, body, on ? white : cyan, lx + u, y + rh * 0.43f, 0); y += rh;
         }
         y += rh * 0.4f;
-        const wchar_t* help = st == DEdit ? L"Escribe el código que te ha pasado tu rival (teclado o Ctrl+V). También vale una IP."
-            : st == DName ? L"Escribe tu nombre (máximo 15 letras) y pulsa Intro. Con mando: arriba/abajo cambia la letra, derecha añade, izquierda borra."
-            : rsel == 0 ? L"Te dará un código de sala para pasárselo a tu rival. Si no conectáis, usad Radmin VPN o Hamachi y el código marcado como tal."
-            : rsel == 1 ? L"Escribe el código de sala de tu rival." : rsel == 2 ? L"El nombre que verá tu rival." : L"Lista de salas en el servidor del lobby.";
+        const wchar_t* help = st == DEdit ? T(L"Escribe el código que te ha pasado tu rival (teclado o Ctrl+V). También vale una IP.")
+            : st == DName ? T(L"Escribe tu nombre (máximo 15 letras) y pulsa Intro. Con mando: arriba/abajo cambia la letra, derecha añade, izquierda borra.")
+            : rsel == 0 ? T(L"Te dará un código de sala para pasárselo a tu rival. Si no conectáis, usad Radmin VPN o Hamachi y el código marcado como tal.")
+            : rsel == 1 ? T(L"Escribe el código de sala de tu rival.") : rsel == 2 ? T(L"El nombre que verá tu rival.") : T(L"Lista de salas en el servidor del lobby.");
         g.DrawString(help, -1, &small, RectF(lx, y, lw, rh * 2.4f), &sf, &hb);
     }
     if (st == DHost || st == DReply) {
-        txt(g, L"Esperando a tu rival...  Pásale uno de estos códigos de sala:", body, white, lx, y + rh * 0.43f, 0); y += rh * 1.2f;
+        txt(g, T(L"Esperando a tu rival...  Pásale uno de estos códigos de sala:"), body, white, lx, y + rh * 0.43f, 0); y += rh * 1.2f;
         for (int i = 0; i < ncodes; ++i) { txt(g, codes[i], big, yellow, lx + u, y + rh * 0.4f, 0); y += rh * 1.05f; }
-        if (!ncodes) { txt(g, L"Buscando tus direcciones...", small, dim, lx + u, y + rh * 0.4f, 0); y += rh; }
+        if (!ncodes) { txt(g, T(L"Buscando tus direcciones..."), small, dim, lx + u, y + rh * 0.4f, 0); y += rh; }
         y += rh * 0.3f;
         bar(g, lx, y, lw, rh * 0.86f, true);
         wchar_t t[128];
-        if (st == DReply) swprintf(t, 128, L"Código de respuesta de tu rival:  %hs_", rbuf);
-        else if (punch_set) swprintf(t, 128, L"Conectando con el código de respuesta %hs...  (OK para cambiarlo)", punch_code);
-        else wcscpy(t, L"¿No conecta? OK: escribir el código de respuesta de tu rival");
+        if (st == DReply) swprintf(t, 128, T(L"Código de respuesta de tu rival:  %hs_"), rbuf);
+        else if (punch_set) swprintf(t, 128, T(L"Conectando con el código de respuesta %hs...  (OK para cambiarlo)"), punch_code);
+        else wcscpy(t, T(L"¿No conecta? OK: escribir el código de respuesta de tu rival"));
         txt(g, t, body, white, lx + u, y + rh * 0.43f, 0);
     }
     if (st == DJoin) {
-        wchar_t t[128]; swprintf(t, 128, L"Conectando con la sala %hs...", dip); txt(g, t, body, white, lx, y + rh * 0.43f, 0); y += rh * 1.6f;
+        wchar_t t[128]; swprintf(t, 128, T(L"Conectando con la sala %hs..."), dip); txt(g, t, body, white, lx, y + rh * 0.43f, 0); y += rh * 1.6f;
         if (show_reply) {
-            g.DrawString(L"Si no conecta en unos segundos, pásale a tu rival este código de respuesta (él lo escribe en su pantalla):", -1, &small, RectF(lx, y, lw, rh * 1.6f), &sf, &hb); y += rh * 1.3f;
+            g.DrawString(T(L"Si no conecta en unos segundos, pásale a tu rival este código de respuesta (él lo escribe en su pantalla):"), -1, &small, RectF(lx, y, lw, rh * 1.6f), &sf, &hb); y += rh * 1.3f;
             wchar_t c[32]; swprintf(c, 32, L"%hs", my_reply); txt(g, c, big, yellow, lx + u, y + rh * 0.4f, 0);
         }
     }
@@ -312,20 +316,21 @@ void draw(int W, int H, uint32_t* out) {
         for (int i = first; i < std::min(nrooms + 1, first + vis); ++i) {
             const bool on = i == sel && st == List;
             bar(g, lx, y, lw, rh * 0.86f, on);
-            if (i == 0) txt(g, st == Hosting ? L"Cancelar mi sala" : L"+  Crear sala", body, on ? white : cyan, lx + u, y + rh * 0.43f, 0);
+            if (i == 0) txt(g, st == Hosting ? T(L"Cancelar mi sala") : T(L"+  Crear sala"), body, on ? white : cyan, lx + u, y + rh * 0.43f, 0);
             else { wchar_t wn[LB_NAME + 1]; utf8w(rooms[i - 1].name, wn, LB_NAME + 1);
-                txt(g, wn, body, white, lx + u, y + rh * 0.43f, 0); txt(g, L"Esperando rival", small, dim, lx + lw - u, y + rh * 0.43f, 2); }
+                txt(g, wn, body, white, lx + u, y + rh * 0.43f, 0); txt(g, T(L"Esperando rival"), small, dim, lx + lw - u, y + rh * 0.43f, 2); }
             y += rh;
         }
-        if (nrooms == 0 && st == List) txt(g, L"No hay salas abiertas. Crea una y espera a un rival.", small, dim, W / 2.f, y + rh, 1);
+        if (nrooms == 0 && st == List) txt(g, T(L"No hay salas abiertas. Crea una y espera a un rival."), small, dim, W / 2.f, y + rh, 1);
         LeaveCriticalSection(&cs);
-        if (st == Hosting) { bar(g, lx, u * 5.6f, lw, rh * 0.86f, true); txt(g, L"Cancelar mi sala", body, white, lx + u, u * 5.6f + rh * 0.43f, 0); }
+        if (st == Hosting) { bar(g, lx, u * 5.6f, lw, rh * 0.86f, true); txt(g, T(L"Cancelar mi sala"), body, white, lx + u, u * 5.6f + rh * 0.43f, 0); }
     }
     if (msg[0]) txt(g, msg, body, st == Failed ? Color(255, 255, 120, 110) : white, W / 2.f, H - u * 5.0f, 1);
-    if (st == Connecting) txt(g, L"Conectando con el servidor...", body, white, W / 2.f, H / 2.f, 1);
+    if (st == Connecting) txt(g, T(L"Conectando con el servidor..."), body, white, W / 2.f, H / 2.f, 1);
     g.DrawLine(&sep, u * 2.4f, H - u * 3.6f, W - u * 2.4f, H - u * 3.6f);
-    txt(g, st == DEdit || st == DName || st == DReply ? L"Intro / OK: Aceptar      Esc / Atrás: Cancelar" : L"✚ Elegir      OK / Intro: Aceptar      Atrás / Esc: Volver",
+    txt(g, st == DEdit || st == DName || st == DReply ? T(L"Intro / OK: Aceptar      Esc / Atrás: Cancelar") : T(L"✚ Elegir      OK / Intro: Aceptar      Atrás / Esc: Volver"),
         small, dim, W - u * 2.6f, H - u * 2.6f, 2);
+    txt(g, T(TVC_CREDIT), small, dim, u * 2.6f, H - u * 2.6f, 0);
 }
 } // namespace
 
@@ -409,7 +414,7 @@ extern "C" void lobby_nav(int vk) {
         if (back) st = DHost;
         else if (ok) { uint32_t ip; uint16_t port;
             if (net_rdcode(rbuf, &ip, &port)) { punch_to.sin_family = AF_INET; punch_to.sin_addr.s_addr = htonl(ip); punch_to.sin_port = htons(port); snprintf(punch_code, sizeof punch_code, "%s", rbuf); InterlockedExchange(&punch_set, 1); msg[0] = 0; st = DHost; }
-            else set_msg(L"Ese código de respuesta no es válido."); }
+            else set_msg(T(L"Ese código de respuesta no es válido.")); }
         else if (!edit(rbuf, 16, vk, false)) return;
         InterlockedExchange(&dirty, 1); return;
     }

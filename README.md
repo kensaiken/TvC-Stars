@@ -10,6 +10,20 @@ con un runtime propio (gráficos Vulkan / DirectX 11 / OpenGL, audio, mandos, gu
 *Native Windows port of Tatsunoko vs. Capcom: Ultimate All-Stars via static recompilation. No game files are included:
 you need your own PAL (STKP08) disc; the game code is generated locally from it at build time.*
 
+## Autor y descarga oficial
+
+**TvC Stars — por ilesraider.** La única descarga oficial es la de este repositorio:
+[github.com/kensaiken/TvC-Stars/releases](https://github.com/kensaiken/TvC-Stars/releases).
+Si lo has descargado de otra página, puede estar modificado o presentarse como obra de otra persona.
+
+Cada versión publica un `SHA256SUMS.txt` con la huella del instalador. El launcher la comprueba solo
+(muestra «Copia oficial verificada») y también verifica las actualizaciones antes de instalarlas.
+Para comprobarlo a mano: `certutil -hashfile TvC_Stars_Instalador_vX.Y.Z.exe SHA256`
+y compara el resultado con el de `SHA256SUMS.txt`.
+
+*TvC Stars by ilesraider. Official downloads only from this repository's Releases page; each release ships a
+`SHA256SUMS.txt` (the launcher verifies itself and its updates against it).*
+
 ## Características
 
 - 60 fps estables y ritmo suave (en pantallas de 144/165 Hz pone 120 Hz mientras juegas).
@@ -23,6 +37,12 @@ you need your own PAL (STKP08) disc; the game code is generated locally from it 
 - Disposición por defecto: □ flojo, △ medio, ○ fuerte, ✕ ayudante.
 - Teclado para dos jugadores, botones reasignables en `tvc.ini`.
 - Menú de opciones en el juego (**F1**), capturas de pantalla (**F12**).
+- **Hakushon Daimao jugable** y **banda sonora japonesa** (opcional): se crean en tu PC a partir de tu disco japonés (*Cross Generation of Heroes*), al instalar o desde el launcher.
+- Ilustraciones de los personajes al triple de resolución, creadas en tu PC durante la instalación.
+- Instalador, launcher, menú F1 y online en 9 idiomas.
+- Desbloquear todo (F1 > Juego) sin modificar la partida guardada.
+- Comprobación de archivos al arrancar, con reparación automática desde el launcher.
+- Carpeta `mods`: sustituye cualquier archivo del disco por su misma ruta.
 - Packs de texturas HD en formato Dolphin (carpeta `textures`) y volcado de texturas.
 - Partidas guardadas normales (carpeta `juego\nand`).
 - Bajo consumo de CPU: el hilo del juego duerme cuando no tiene trabajo.
@@ -109,7 +129,7 @@ El jugador 2 usa el segundo mando o el teclado numérico. Todo se puede cambiar 
 
 ## Estado
 
-Versión 0.4.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
+Versión 0.5.0: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
 Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en un *issue*.
 
 ## Cómo funciona
@@ -123,6 +143,10 @@ Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en u
 
 - Twitch: [ilesraider](https://www.twitch.tv/ilesraider)
 - Patreon: [ilesraider](https://www.patreon.com/cw/ilesraider/membership)
+
+## Licencia
+
+Desde la versión 0.5.0, [PolyForm Noncommercial 1.0.0](LICENSE): puedes usar, estudiar, modificar y compartir el código sin fines comerciales, conservando el aviso de autoría («TvC Stars, por ilesraider»). No se permite venderlo. Las versiones hasta la 0.4.3 se publicaron con licencia MIT y la conservan. Los componentes de terceros mantienen sus propias licencias.
 
 ## Aviso legal
 

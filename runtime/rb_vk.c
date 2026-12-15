@@ -378,7 +378,10 @@ static VkPipeline main_pipe(const RDraw*d){uint32_t bk=bkey(&d->s);
 static void vk_draw(const RDraw*d){thr_chk("draw");VkPipeline p=main_pipe(d);if(!p)return;
  VkDescriptorImageInfo ii[8];for(int n=0;n<8;n++){VT*t=(d->tmask&(1u<<n))&&d->tex[n]?tget(d->tex[n]):&dummy;if(!t->img||t->lay!=VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL){if(t==&efb_c||t==&efb_r)t=&dummy;else if(t->img)to_layout(t,VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL);else t=&dummy;}
   ii[n].sampler=(d->tmask&(1u<<n))?sampler(&d->smp[n]):s_lin;ii[n].imageView=t->view;ii[n].imageLayout=VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL;}
- static VkDeviceSize xo,uo;static UB last;static int have;
+ static VkDeviceSize xo,uo;static UB last;static int have;static uint64_t hser;
+ /* reuse the last XF/UB copy only within one submit: a ring segment is recycled once its submit is done, so a copy kept
+    across submits was overwritten when nothing changed for a full ring cycle (movie: one fixed quad -> black after ~77 s) */
+ if(hser!=cur_serial){have=0;hser=cur_serial;}
  if(d->xf_dirty||!have)xo=ring_put(&ru,d->xf,0x700*4,sb_al);
  if(!have||memcmp(&last,d->u,sizeof(UB))){memcpy(&last,d->u,sizeof(UB));uo=ring_put(&ru,d->u,sizeof(UB),ub_al);}have=1;
  VkDeviceSize vo=ring_put(&rv,d->vb,(VkDeviceSize)d->nv*sizeof(Vtx),16),io=ring_put(&ri,d->ib,(VkDeviceSize)d->ni*4,16);

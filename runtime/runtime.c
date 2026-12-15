@@ -8,19 +8,31 @@ static void w_arm(void){DWORD o;VirtualProtect(MP(w_addr),1,PAGE_READWRITE|PAGE_
 static DWORD g_cpu_tid; /* only the guest CPU thread: GL drivers raise and handle their own AVs on other threads */
 static LONG WINAPI veh(EXCEPTION_POINTERS*e){
  if(w_addr&&e->ExceptionRecord->ExceptionCode==0x80000001u){uint64_t a=e->ExceptionRecord->ExceptionInformation[1];uint32_t g=(uint32_t)(a-(uint64_t)g_mem);
+  {static int wr=-1;if(wr<0)wr=getenv("TVC_WATCHR")!=0;if(wr&&e->ExceptionRecord->ExceptionInformation[0]==0&&g>=w_addr&&g<w_addr+4){static uint32_t sf[64];static int ns;int k;for(k=0;k<ns;k++)if(sf[k]==g_lastfn)break;if(ns<64){extern Ctx*g_curc;extern uint32_t g_frames;sf[ns++]=g_lastfn;fprintf(stderr,"[watchr] read %08X in f_%08X lr=%08X f=%u\n",g,g_lastfn,g_curc?g_curc->lr:0,g_frames);if(g_curc){uint32_t sp=g_curc->r[1];fprintf(stderr,"  stk:");for(int q=0;q<10;q++){sp=ld32(sp);if(sp<0x80000000u||sp>=0x94000000u)break;fprintf(stderr," %08X",ld32(sp+4));}fprintf(stderr,"%c",10);}}}}
   if(e->ExceptionRecord->ExceptionInformation[0]==1&&g>=w_addr&&g<w_addr+24&&w_hits<40){extern Ctx*g_curc;w_hits++;fprintf(stderr,"[watch] write %08X in f_%08X lr=%08X\n",g,g_lastfn,g_curc?g_curc->lr:0);if(g==w_addr&&g_curc){{extern int g_curfi;fprintf(stderr,"  fiber=%d sp=%08X regs:",g_curfi,g_curc->r[1]);}for(int i=0;i<13;i++)fprintf(stderr," %08X",g_curc->r[i]);fprintf(stderr," | r29-31 %08X %08X %08X\n",g_curc->r[29],g_curc->r[30],g_curc->r[31]);uint32_t sp=g_curc->r[1];fprintf(stderr,"  stk:");for(int i=0;i<10;i++){sp=ld32(sp);if(sp<0x80000000u||sp>=0x94000000u)break;fprintf(stderr," %08X",ld32(sp+4));}fprintf(stderr,"\n");}}
   e->ContextRecord->EFlags|=0x100;return EXCEPTION_CONTINUE_EXECUTION;}
  if(w_addr&&e->ExceptionRecord->ExceptionCode==EXCEPTION_SINGLE_STEP){w_arm();return EXCEPTION_CONTINUE_EXECUTION;}
 if(e->ExceptionRecord->ExceptionCode==EXCEPTION_ACCESS_VIOLATION&&GetCurrentThreadId()==g_cpu_tid){uint64_t a=e->ExceptionRecord->ExceptionInformation[1];
- fprintf(stderr,"ACCESS VIOLATION guest=%08X (%s) in f_%08X\n",(uint32_t)(a-(uint64_t)g_mem),e->ExceptionRecord->ExceptionInformation[0]?"write":"read",g_lastfn);{void os_dump(void);os_dump();extern Ctx*g_curc;if(g_curc){Ctx*q=g_curc;fprintf(stderr,"r3=%08X r4=%08X r5=%08X r30=%08X r31=%08X lr=%08X\n",q->r[3],q->r[4],q->r[5],q->r[30],q->r[31],q->lr);}}fflush(stderr);ExitProcess(2);}return EXCEPTION_CONTINUE_SEARCH;}
+ fprintf(stderr,"ACCESS VIOLATION guest=%08X (%s) in f_%08X\n",(uint32_t)(a-(uint64_t)g_mem),e->ExceptionRecord->ExceptionInformation[0]?"write":"read",g_lastfn);{void os_dump(void);os_dump();extern Ctx*g_curc;if(g_curc){Ctx*q=g_curc;fprintf(stderr,"r3=%08X r4=%08X r5=%08X r30=%08X r31=%08X lr=%08X\n",q->r[3],q->r[4],q->r[5],q->r[30],q->r[31],q->lr);}{void rt_lastops(void);rt_lastops();}}fflush(stderr);ExitProcess(2);}return EXCEPTION_CONTINUE_SEARCH;}
 extern const FnEntry g_fn_table[];extern const unsigned g_fn_count;
 static uint32_t g_spr[1024];
 static void fatal(const char*m,uint32_t a){fprintf(stderr,"FATAL: %s %08X\n",m,a);fflush(stderr);exit(1);}
 Fn rt_lookup(uint32_t a){unsigned lo=0,hi=g_fn_count;while(lo<hi){unsigned m=(lo+hi)/2;if(g_fn_table[m].addr<a)lo=m+1;else hi=m;}
  return (lo<g_fn_count&&g_fn_table[lo].addr==a)?g_fn_table[lo].fn:0;}
 void rt_call(Ctx*c,uint32_t a){Fn f=rt_lookup(a);if(!f){fprintf(stderr,"in f_%08X lr=%08X ",g_lastfn,c->lr);fatal("call to unknown address",a);}f(c);}
-void rt_callx(Ctx*c,uint32_t a,uint32_t site){Fn f=rt_lookup(a);if(!f){fprintf(stderr,"site %08X r13=%08X r3=%08X ",site,c->r[13],c->r[3]);fatal("indirect call to unknown address",a);}f(c);}
+void rt_callx(Ctx*c,uint32_t a,uint32_t site){Fn f=rt_lookup(a);if(!f){fprintf(stderr,"site %08X r13=%08X r3=%08X r4=%08X r5=%08X ",site,c->r[13],c->r[3],c->r[4],c->r[5]);if(c->r[5]>=0x80000000u&&c->r[5]<0x93FFFFF0u)fprintf(stderr,"[r5]=%08X %08X %08X %08X ",ld32(c->r[5]),ld32(c->r[5]+4),ld32(c->r[5]+8),ld32(c->r[5]+12));fatal("indirect call to unknown address",a);}f(c);}
 void rt_fallthrough(Ctx*c,uint32_t a){rt_call(c,a);}
+static void panic_str(char*o,uint32_t a){int i=0;if(a>=0x80000000u&&a<0x81800000u)for(;i<200;i++){char ch=(char)ld8(a+i);if(!ch)break;o[i]=(ch=='\n')?' ':ch;}o[i]=0;}
+int g_soft,g_softfail;
+uint32_t g_eftop,g_eftobj,g_chrop,g_chrobj;
+void rt_lastops(void){int i,k;uint32_t P[2]={g_eftop,g_chrop},O[2]={g_eftobj,g_chrobj};for(k=0;k<2;k++)if(P[k]>=0x80000000u&&P[k]<0x93FFFFF0u){fprintf(stderr,"[lastop] %s %08X obj %08X:",k?"chr3f":"eft",P[k],O[k]);for(i=-8;i<12;i++)fprintf(stderr," %08X",ld32(P[k]+4*i));fprintf(stderr,"\n");}}
+void rt_panic_log(Ctx*c){extern uint32_t g_frames;char f[256],m[256];panic_str(f,c->r[3]);panic_str(m,c->r[5]);
+ fprintf(stderr,"[panic] %s:%d \"%s\" args %08X %08X %08X lr=%08X frame=%u\n",f,(int)c->r[4],m,c->r[6],c->r[7],c->r[8],c->lr,g_frames);
+ {uint32_t sp=c->r[1];int i;fprintf(stderr,"[panic] stack:");for(i=0;i<12&&sp>=0x80000000u&&sp<0x93FFFFF0u;i++){uint32_t nx=ld32(sp);if(!(nx>=0x80000000u&&nx<0x93FFFFF0u))break;fprintf(stderr," %08X",ld32(nx+4));sp=nx;}fprintf(stderr,"\n");}
+ fprintf(stderr,"[panic] r29=%08X r30=%08X r31=%08X",c->r[29],c->r[30],c->r[31]);
+ if(c->r[31]>=0x80000000u&&c->r[31]<0x93FFFFF0u)fprintf(stderr," [r31]=%08X %08X %08X %08X",ld32(c->r[31]),ld32(c->r[31]+4),ld32(c->r[31]+8),ld32(c->r[31]+12));
+ if(g_eftop>=0x80000000u&&g_eftop<0x93FFFFF0u){int i;fprintf(stderr,"\n[panic] lastop %08X obj %08X:",g_eftop,g_eftobj);for(i=-8;i<12;i++)fprintf(stderr," %08X",ld32(g_eftop+4*i));}
+ fprintf(stderr,"\n");fflush(stderr);}
 void rt_unimpl(Ctx*c,uint32_t a,uint32_t w){(void)c;fprintf(stderr,"unimpl insn %08X @",w);fatal("",a);}
 void rt_sc(Ctx*c){(void)c;}
 void rt_rfi(Ctx*c){uint32_t t=g_spr[26]|0x80000000u;c->msr=g_spr[27];if(t==(c->lr|0x80000000u))return;rt_call(c,t);}
@@ -89,11 +101,11 @@ static void gpu_pref(void){if(getenv("TVC_NOGPUPREF")||getenv("TVC_GPUREL"))retu
  fprintf(stderr,"[gpu] preferencia de alto rendimiento guardada, reiniciando\n");SetEnvironmentVariableA("TVC_GPUREL","1");
  STARTUPINFOW si={sizeof si};si.dwFlags=STARTF_USESTDHANDLES;si.hStdInput=GetStdHandle(STD_INPUT_HANDLE);si.hStdOutput=GetStdHandle(STD_OUTPUT_HANDLE);si.hStdError=GetStdHandle(STD_ERROR_HANDLE);
  PROCESS_INFORMATION pi;if(!CreateProcessW(exe,GetCommandLineW(),0,0,TRUE,0,0,0,&si,&pi))return;WaitForSingleObject(pi.hProcess,INFINITE);DWORD rc=0;GetExitCodeProcess(pi.hProcess,&rc);ExitProcess(rc);}
-HANDLE g_cpu_th;int main(int argc,char**argv){{HANDLE e=GetStdHandle(STD_ERROR_HANDLE);DWORD t=e&&e!=INVALID_HANDLE_VALUE?GetFileType(e):0;if(t!=FILE_TYPE_DISK&&t!=FILE_TYPE_PIPE&&freopen("ultimo_log.txt","w",stderr))setvbuf(stderr,0,_IOLBF,1024);}   /* always keep a log (freezes/crashes reported by players) */
+HANDLE g_cpu_th;int main(int argc,char**argv){{HANDLE e=GetStdHandle(STD_ERROR_HANDLE);DWORD t=e&&e!=INVALID_HANDLE_VALUE?GetFileType(e):0;if(t!=FILE_TYPE_DISK&&t!=FILE_TYPE_PIPE&&(MoveFileExA("ultimo_log.txt","ultimo_log_anterior.txt",MOVEFILE_REPLACE_EXISTING),freopen("ultimo_log.txt","w",stderr)))setvbuf(stderr,0,_IOLBF,1024);}   /* always keep a log (freezes/crashes reported by players) */
 gpu_pref();{struct{ULONG v,mask,state;}s={1,0x1|0x4,0};/* EXECUTION_SPEED|IGNORE_TIMER_RESOLUTION: never throttle */
  typedef BOOL(WINAPI*SPI)(HANDLE,int,void*,DWORD);SPI f=(SPI)(void*)GetProcAddress(GetModuleHandleA("kernel32.dll"),"SetProcessInformation");if(f&&!f(GetCurrentProcess(),4/*ProcessPowerThrottling*/,&s,sizeof s))fprintf(stderr,"[os] power throttling opt-out failed\n");}
- g_cpu_tid=GetCurrentThreadId();rt_game_prio(1);DuplicateHandle(GetCurrentProcess(),GetCurrentThread(),GetCurrentProcess(),&g_cpu_th,0,0,DUPLICATE_SAME_ACCESS);CreateThread(0,0,wd,0,0,0);setvbuf(stdout,0,_IONBF,0);AddVectoredExceptionHandler(1,veh);mem_init();const char*sys=argc>1?argv[1]:"sys";char dp[1024];snprintf(dp,sizeof dp,"%s/main.dol",sys);uint32_t e=load_dol(dp);setup_lowmem(sys);{const char*w=getenv("TVC_WATCH");if(w){w_addr=(uint32_t)strtoul(w,0,16);w_arm();}}
- void os_init(void);void os_set_main_ctx(Ctx*);void ios_init(const char*);char root[1024];snprintf(root,sizeof root,"%s/..",sys);{void cfg_load(void);cfg_load();}{int net_init(int,char**,const char*);net_init(argc,argv,root);}ios_init(root);os_init();{void si_init(void);si_init();void r_init(void);{void gx_start(void);gx_start();}}
+ g_cpu_tid=GetCurrentThreadId();rt_game_prio(1);DuplicateHandle(GetCurrentProcess(),GetCurrentThread(),GetCurrentProcess(),&g_cpu_th,0,0,DUPLICATE_SAME_ACCESS);CreateThread(0,0,wd,0,0,0);setvbuf(stdout,0,_IONBF,0);AddVectoredExceptionHandler(1,veh);{void cfg_load(void);cfg_load();}{void rt_integrity(void);rt_integrity();}/* before main.dol is read: it may be the damaged one */mem_init();const char*sys=argc>1?argv[1]:"sys";char dp[1024];snprintf(dp,sizeof dp,"%s/main.dol",sys);uint32_t e=load_dol(dp);setup_lowmem(sys);{const char*w=getenv("TVC_WATCH");if(w){w_addr=(uint32_t)strtoul(w,0,16);w_arm();}}
+ void os_init(void);void os_set_main_ctx(Ctx*);void ios_init(const char*);char root[1024];snprintf(root,sizeof root,"%s/..",sys);{int net_init(int,char**,const char*);net_init(argc,argv,root);}ios_init(root);os_init();{void si_init(void);si_init();void r_init(void);{void gx_start(void);gx_start();}}
  static Ctx c;memset(&c,0,sizeof c);os_set_main_ctx(&c);g_mainc=&c;printf("entry %08X, %u functions\n",e,g_fn_count);rt_call(&c,e);printf("returned from entry\n");return 0;}
 
 /* OS idle loop (SelectThread, no runnable thread): instead of spinning a core at 100%, spin briefly then sleep until an
@@ -103,3 +115,5 @@ uint64_t rt_tb(void);
 void rt_idle(void){{extern volatile int g_det;void rt_det_idle(void);if(g_det){rt_det_idle();return;}}static int off=-1;if(off<0)off=getenv("TVC_NOIDLE")!=0;if(off)return;uint64_t t=rt_tb();
  while(!g_irq){if(rt_tb()-t<3000){YieldProcessor();continue;}int z=0;WaitOnAddress((volatile void*)&g_irq,&z,sizeof z,1);}}
 void rt_wake(void){WakeByAddressSingle((void*)&g_irq);}
+
+

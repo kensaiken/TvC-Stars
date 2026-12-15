@@ -7,7 +7,7 @@ TMP=$(mktemp -d); R="$TMP/TvC Stars"; mkdir -p "$R"
 sh tools/pack_src.sh "$R/fuente" >/dev/null
 cp paquete/LEEME.txt paquete/Mejorar_videos.bat "$R/"
 windres res/tvc.rc -O coff -o "$TMP/icon.o"
-clang++ -std=c++17 -O2 -municode -mwindows tools/instalador.cpp "$TMP/icon.o" -o "$TMP/stub.exe" -lgdiplus -lole32 -lshell32 -lwinhttp -ldwmapi -luuid -lshcore -static
+clang++ -std=c++17 -O2 -municode -mwindows tools/instalador.cpp "$TMP/icon.o" -o "$TMP/stub.exe" -lgdiplus -lole32 -lshell32 -lwinhttp -ldwmapi -luuid -lshcore -lbcrypt -static
 python - "$TMP" "$HT" "$OUTEXE" <<'PY'
 import os,sys,zipfile,struct,shutil
 tmp,ht,out=sys.argv[1:4];root=os.path.join(tmp,'TvC Stars');n=0
@@ -22,5 +22,18 @@ with open(out,'wb') as o:
     with open(z,'rb') as i: shutil.copyfileobj(i,o,1<<20)
     o.write(struct.pack('<QII',off,n,0x53435654))
 print(out,os.path.getsize(out)//1048576,'MB,',n,'files')
+# SHA256SUMS.txt next to the installer: upload it with every GitHub release (the launcher checks itself and its downloads against it)
+import hashlib
+def h(p,lim=None):
+    d=hashlib.sha256();f=open(p,'rb');left=lim
+    while left is None or left>0:
+        b=f.read(1<<20 if left is None else min(1<<20,left))
+        if not b: break
+        d.update(b)
+        if left is not None: left-=len(b)
+    return d.hexdigest()
+sp=os.path.join(os.path.dirname(os.path.abspath(out)),'SHA256SUMS.txt')
+open(sp,'w',newline='\n').write('%s  %s\n%s  TvC Stars Setup.exe\n'%(h(out),os.path.basename(out),h(out,off)))
+print(sp)
 PY
 rm -rf "$TMP"

@@ -1,3 +1,4 @@
+#include <math.h>
 void rt_wake(void);
 /* Serial Interface: GC controllers: port 0 = XInput pad 0 + keyboard, port 1 = XInput pad 1 + numpad (cfg p2). */
 #include "ppc.h"
@@ -10,6 +11,8 @@ volatile uint32_t g_gframe;static uint32_t out[4],inh[4],inl[4],poll_,csr,sr,buf
 typedef struct{WORD b;BYTE lt,rt;SHORT lx,ly,rx,ry;}XG;typedef struct{DWORD pkt;XG g;}XS;
 static DWORD(WINAPI*xget)(DWORD,XS*);
 extern int cfg_p2;static int connected(int ch){return ch==0||(ch==1&&cfg_p2);}
+/* radial dead zone (XInput's recommended 7849): worn or off-centre sticks (DualSense through adapters...) otherwise walk slowly on their own */
+static void dz(SHORT*x,SHORT*y){float fx=*x,fy=*y,m=sqrtf(fx*fx+fy*fy);const float d=7849.f;if(m<=d){*x=*y=0;return;}float k=(m-d)/(32767.f-d)/m*32767.f;if(m>32767.f)k=32767.f/m;fx*=k;fy*=k;*x=(SHORT)(fx>32767?32767:fx<-32767?-32767:fx);*y=(SHORT)(fy>32767?32767:fy<-32767?-32767:fy);}
 static uint8_t s8(int v){v=128+v/256;return (uint8_t)(v<0?0:v>255?255:v);}
 /* bindings: GC bit index 0..12 (left,right,down,up,z,r,l,-,a,b,x,y,start) -> key VK / XInput button mask */
 static const char*gcn[13]={"left","right","down","up","z","r","l","","a","b","x","y","start"};
@@ -53,20 +56,23 @@ static int auto_joy(int ch){static int st;if(!st){st=1;CreateThread(0,0,joy_scan
 static void pad_state(int ch,uint32_t*h,uint32_t*l){XS s;memset(&s,0,sizeof s);int px=ch<2?padix[ch]:-1;int xok=0;
  /* XInput: a missing pad costs ~0.2 ms per query, so retry disconnected slots once a second */
  {static int miss[4];if(xget&&px>=0&&px<4){if(miss[px]>0)miss[px]--;else{if(xget((DWORD)px,&s)==0)xok=1;else{memset(&s,0,sizeof s);miss[px]=60;}}}}
- XG g=s.g;uint32_t k=0;
+ XG g=s.g;uint32_t k=0;dz(&g.lx,&g.ly);dz(&g.rx,&g.ry);
  if(ch<2){uint32_t xb=g.b|(g.lt>30?XLT:0)|(g.rt>30?XRT:0);for(int i=0;i<13;i++)if(pb[ch][i]&&(xb&(uint32_t)pb[ch][i]))k|=1u<<i;
   int r_focused(void);if(r_focused())for(int i=0;i<13;i++)if(kb[ch][i]&&(GetAsyncKeyState(kb[ch][i])&0x8000))k|=1u<<i;
   jb_def();int jx_=joyix[ch];if(jx_<0&&!xok)jx_=auto_joy(ch);if(jx_>=0){JOYINFOEX j;memset(&j,0,sizeof j);j.dwSize=sizeof j;j.dwFlags=JOY_RETURNALL;if(joyGetPosEx(JOYSTICKID1+jx_,&j)==JOYERR_NOERROR){
    uint64_t pv=0;if(j.dwPOV!=0xFFFF){unsigned a=j.dwPOV;if(a>=31500||a<=4500)pv|=1;if(a>=13500&&a<=22500)pv|=2;if(a>=22500&&a<=31500)pv|=4;if(a>=4500&&a<=13500)pv|=8;}
    uint64_t st=(uint64_t)j.dwButtons|(pv<<32);{const uint64_t*mb=jb[ch];uint64_t nb[13];if(joyix[ch]<0&&ajv[ch]==0x057E){memcpy(nb,jb[ch],sizeof nb);nb[8]=1u<<1;nb[9]=1u<<0;nb[10]=1u<<3;nb[11]=1u<<2;mb=nb;}for(int i=0;i<13;i++)if(mb[i]&&(st&mb[i]))k|=1u<<i;}
-   int jx=(int)j.dwXpos-32768,jy=32767-(int)j.dwYpos;if(abs(jx)>6000)g.lx=(SHORT)(jx>32767?32767:jx);if(abs(jy)>6000)g.ly=(SHORT)(jy>32767?32767:jy<-32768?-32768:jy);}}
+   int jx=(int)j.dwXpos-32768,jy=32767-(int)j.dwYpos;{SHORT ax=(SHORT)(jx>32767?32767:jx<-32767?-32767:jx),ay=(SHORT)(jy>32767?32767:jy<-32767?-32767:jy);dz(&ax,&ay);if(ax||ay){g.lx=ax;g.ly=ay;}}}}
   if(k&1)g.lx=-32000;if(k&2)g.lx=32000;if(k&8)g.ly=32000;if(k&4)g.ly=-32000;
   if((k&0x40)&&g.lt<200)g.lt=255;if((k&0x20)&&g.rt<200)g.rt=255;}
+ if(ch==0){static int sl=-1;static uint32_t ls=~0u;if(sl<0)sl=getenv("TVC_SCENELOG")!=0;  /* tests: scene id at 0x80478598 */
+  uint32_t sc=ld32(0x80478594u)*100+ld32(0x80478598u);if(sl&&sc!=ls){extern uint32_t g_frames;fprintf(stderr,"[scene] f=%u %u\n",g_frames,sc);ls=sc;}
+  }
  {static int np=-1;if(np<0)np=getenv("TVC_NOPADS")!=0;if(np){memset(&g,0,sizeof g);k=0;}}  /* tests: ignore real pads and keyboard */
  {
- {static int fc;const char*ap=getenv("TVC_AUTOPRESS");if(ap&&ch==0){fc++;if((fc/20)%4==0)k|=(ap[0]!='2'&&(fc/80)%8==7)?0x1000:0x0100;}}
+ {static int fc;const char*ap=getenv("TVC_AUTOPRESS");{static int aps=-2;extern uint32_t g_frames;if(aps==-2){const char*e=getenv("TVC_APSTOP");aps=e?atoi(e):-1;}if(aps>=0&&(int)g_frames>=aps)ap=0;}if(ap&&ch==0){fc++;if((fc/20)%4==0)k|=(ap[0]!='2'&&(fc/80)%8==7)?0x1000:0x0100;}}
  {static const char*ips[2];static int lefts[2],curs[2],inits[2],phs[2];if(ch>1)goto noscr;if(!inits[ch]){inits[ch]=1;ips[ch]=getenv(ch?"TVC_INPUT2":"TVC_INPUT");}const char*ip=ips[ch];int left=lefts[ch],cur=curs[ch];  /* "polls:keys,..." keys: LRDUABXYSZ */
-  while(ip&&*ip&&left<=0){left=atoi(ip);while(*ip&&*ip!=':')ip++;if(*ip)ip++;cur=0;while(*ip&&*ip!=','){if(*ip=='M'){static int dn;char fn[32];snprintf(fn,32,"memdump_%d.bin",dn++);FILE*df=fopen(fn,"wb");if(df){fwrite(MP(0x80000000u),1,24u<<20,df);fclose(df);}fprintf(stderr,"[dump] %s cur=%u\n",fn,ld32(0x80428F18u));}const char*m="LRDUZ..*ABXYS",*f=strchr(m,*ip);if(f&&*f!='.')cur|=1<<(f-m);ip++;}if(*ip)ip++;if(getenv("TVC_INLOG")){extern uint32_t g_frames;fprintf(stderr,"[in] f=%u k=%X n=%d\n",g_frames,cur,left);}}
+  while(ip&&*ip&&left<=0){left=atoi(ip);while(*ip&&*ip!=':')ip++;if(*ip)ip++;cur=0;while(*ip&&*ip!=','){if(*ip=='M'){static int dn;char fn[32];snprintf(fn,32,"memdump_%d.bin",dn++);FILE*df=fopen(fn,"wb");if(df){fwrite(MP(0x80000000u),1,24u<<20,df);if(getenv("TVC_DUMPM2"))fwrite(MP(0x90000000u),1,64u<<20,df);fclose(df);}fprintf(stderr,"[dump] %s cur=%u\n",fn,ld32(0x80428F18u));}const char*m="LRDUZ..*ABXYS",*f=strchr(m,*ip);if(f&&*f!='.')cur|=1<<(f-m);ip++;}if(*ip)ip++;if(getenv("TVC_INLOG")){extern uint32_t g_frames;fprintf(stderr,"[in] f=%u k=%X n=%d\n",g_frames,cur,left);}}
   if(left>0){left--;{uint32_t c2=cur&~0x80u;int ph=++phs[ch];if(!(cur&0x80)||ph%20<5)k|=c2;}if((k&1))g.lx=-32000;if((k&2))g.lx=32000;if((k&8))g.ly=32000;if((k&4))g.ly=-32000;}ips[ch]=ip;lefts[ch]=left;curs[ch]=cur;noscr:;}
  }
  /* main menu, cursor on "Nintendo Wi-Fi Connection" (now ONLINE ROLLBACK), A pressed: open the online lobby instead */

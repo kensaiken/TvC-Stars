@@ -3,6 +3,8 @@
 #include <stdarg.h>
 #include "ppc.h"
 #include "rb.h"
+#include <wchar.h>
+#include "credits.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -21,7 +23,7 @@ int r_focused(void){return hwnd&&GetForegroundWindow()==hwnd;}
 int menu_key(int);int menu_open(void);const uint32_t*menu_frame(int,int,int*,int*,int*,int*);void menu_set_gpu(const char*);
 void r_set_fullscreen(int on){if(!!on!=fs)PostMessageA(hwnd,WM_APP+1,0,0);}int r_is_fullscreen(void){return fs;}void r_set_vsync(int on){(void)on;}void apply_vsync_ext(int on){(void)on;}
 static volatile int g_f12;void r_shot(void){g_f12=1;}volatile int g_f11;volatile int g_autolog;
-static LRESULT CALLBACK wp(HWND h,UINT m,WPARAM w,LPARAM l){if(m==WM_KEYDOWN&&w==VK_F12){g_f12=1;return 0;}if(m==WM_KEYDOWN&&w==VK_F9){extern volatile int g_vid_off;g_vid_off=!g_vid_off;char t[64];snprintf(t,64,"TvC - video HD %s (F9)",g_vid_off?"OFF":"ON");SetWindowTextA(h,t);return 0;}
+static LRESULT CALLBACK wp(HWND h,UINT m,WPARAM w,LPARAM l){if(m==WM_KEYDOWN&&w==VK_F12){g_f12=1;return 0;}if(m==WM_KEYDOWN&&w==VK_F9){extern volatile int g_vid_off;g_vid_off=!g_vid_off;wchar_t t[96];swprintf(t,96,TVC_CREDIT L"  \u00b7  video HD %ls (F9)",g_vid_off?L"OFF":L"ON");SetWindowTextW(h,t);return 0;}
  if(m==WM_KEYDOWN&&w==VK_F11&&(GetKeyState(VK_CONTROL)&0x8000)){g_f11=2;return 0;}if(m==WM_APP+1){toggle_fs();return 0;}if((m==WM_KEYDOWN||m==WM_SYSKEYDOWN)&&menu_key((int)w))return 0;
  if((m==WM_SYSKEYDOWN&&w==VK_RETURN&&(l&(1<<29)))||(m==WM_KEYDOWN&&w==VK_F11)){toggle_fs();{void cfg_set(const char*,int);cfg_fullscreen=fs;cfg_set("fullscreen",fs);}return 0;}
  if(m==WM_CLOSE){void net_quit(void);net_quit();ExitProcess(0);}if(m==WM_SIZE){winw=LOWORD(l);winh=HIWORD(l);}return DefWindowProcA(h,m,w,l);}
@@ -53,7 +55,7 @@ void r_init(void){scale=cfg_scale;if(!getenv("TVC_NOMSCAP")){int mx=scale>=6?2:s
  pace_init();if(vs_k&&!getenv("TVC_NOVBL"))CreateThread(0,0,vbl_thread,0,0,0);if(cfg_widescreen)winw=1280,winh=720;
  WNDCLASSA wc={0};wc.style=CS_OWNDC;wc.lpfnWndProc=wp;wc.hInstance=GetModuleHandleA(0);wc.lpszClassName="tvc";wc.hCursor=LoadCursor(0,IDC_ARROW);wc.hIcon=LoadIconA(wc.hInstance,MAKEINTRESOURCEA(1));RegisterClassA(&wc);
  RECT rc={0,0,winw,winh};AdjustWindowRect(&rc,WS_OVERLAPPEDWINDOW,0);
- hwnd=CreateWindowA("tvc","TvC native",WS_OVERLAPPEDWINDOW|WS_VISIBLE,CW_USEDEFAULT,CW_USEDEFAULT,rc.right-rc.left,rc.bottom-rc.top,0,0,wc.hInstance,0);
+ hwnd=CreateWindowA("tvc","TvC Stars",WS_OVERLAPPEDWINDOW|WS_VISIBLE,CW_USEDEFAULT,CW_USEDEFAULT,rc.right-rc.left,rc.bottom-rc.top,0,0,wc.hInstance,0);SetWindowTextW(hwnd,TVC_CREDIT);
  {const char*e=getenv("TVC_RENDERER");int want=e?atoi(e):cfg_renderer;rb=0;
   if(want==1){if(rb_vk.init(hwnd,scale,cfg_msaa))rb=&rb_vk;else fprintf(stderr,"[r] Vulkan no disponible: uso OpenGL\n");}
   if(want==2){if(rb_dx.init(hwnd,scale,cfg_msaa))rb=&rb_dx;else fprintf(stderr,"[r] Direct3D 11 no disponible: uso OpenGL\n");}
@@ -157,12 +159,15 @@ static void sp_start(void){if(getenv("TVC_NOSPEC")){sp_off=1;return;}rb->spec_st
 static uint64_t spec_pick(int early){if(!sp_init){sp_init=1;sp_start();}if(sp_off)return 0;return spec_get(g_bp,early,0);}
 
 /* Ctrl+F11 draw log (CMPR maps <= 64 px) */
-static void f11_log(const RDraw*d,const UB*u){extern volatile int g_autolog;if(g_f11!=1)return;int hit=g_autolog>0;
+static void f11_log(const RDraw*d,const UB*u){extern volatile int g_autolog;static int vl=-1;if(vl<0)vl=getenv("TVC_VIDDRAW")!=0;int vhit=0;   /* TVC_VIDDRAW: log movie quad (640x480 I8 map) every 60 frames */
+ if(vl){extern uint32_t g_frames;static uint32_t lastf;if(g_frames/60!=lastf)for(int t=0;t<8;t++)if(d->tmask&(1u<<t)){int b2=t<4?t:0x20+t-4;uint32_t im=g_bp[0x88+b2];if((im&0x3FF)==639&&((im>>20)&15)==1){vhit=1;lastf=g_frames/60;}}static uint32_t allf;if(vhit)allf=g_frames;if(allf==g_frames)vhit=1;}
+ if(g_f11!=1&&!vhit)return;int hit=g_autolog>0||vhit;
  for(int t=0;t<8;t++)if(d->tmask&(1u<<t)){int b2=t<4?t:0x20+t-4;uint32_t im=g_bp[0x88+b2];int w=(im&0x3FF)+1,h=((im>>10)&0x3FF)+1,f=(im>>20)&15;if(f==14&&w<=64&&h<=64)hit=1;}
  if(!hit)return;static FILE*lf;if(!lf)lf=fopen("f11.txt","a");if(!lf)return;
- fprintf(lf,"draw idx=%u ns=%d gen=%06X ch0c=%X ch0a=%X mat=%08X amb=%08X z=%06X blend=%06X alpha=%06X\n",d->ni,((g_bp[0]>>10)&15)+1,g_bp[0]&0xFFFFFF,g_xf[0x100E],g_xf[0x1010],g_xf[0x100C],g_xf[0x100A],g_bp[0x40]&0xFFFFFF,g_bp[0x41]&0xFFFFFF,g_bp[0xF3]&0xFFFFFF);
+ {extern uint32_t g_frames;fprintf(lf,"f=%u ",g_frames);}fprintf(lf,"draw idx=%u ns=%d gen=%06X ch0c=%X ch0a=%X mat=%08X amb=%08X z=%06X blend=%06X alpha=%06X\n",d->ni,((g_bp[0]>>10)&15)+1,g_bp[0]&0xFFFFFF,g_xf[0x100E],g_xf[0x1010],g_xf[0x100C],g_xf[0x100A],g_bp[0x40]&0xFFFFFF,g_bp[0x41]&0xFFFFFF,g_bp[0xF3]&0xFFFFFF);
  for(int st=0;st<((g_bp[0]>>10)&15)+1;st++)fprintf(lf," s%d c=%06X a=%06X ord=%06X ind=%06X k=%06X\n",st,g_bp[0xC0+st*2]&0xFFFFFF,g_bp[0xC1+st*2]&0xFFFFFF,g_bp[0x28+st/2]&0xFFFFFF,g_bp[0x10+st]&0xFFFFFF,g_bp[0xF6+st/2]&0xFFFFFF);
  for(int t=0;t<8;t++){int b2=t<4?t:0x20+t-4;uint32_t im=g_bp[0x88+b2];fprintf(lf," map%d %dx%d f%d ad=%08X m0=%06X%s",t,(im&0x3FF)+1,((im>>10)&0x3FF)+1,(im>>20)&15,(g_bp[0x94+b2]&0xFFFFFF)<<5,g_bp[0x80+b2]&0xFFFFFF,(d->tmask&(1u<<t))?" B\n":"\n");}
+ if(vl){uint32_t mi=(g_cp[0x30]&63)*4;fprintf(lf," vp");for(int i=0x101A;i<0x1020;i++)fprintf(lf," %g",fx(g_xf[i]));fprintf(lf," pj");for(int i=0x1020;i<0x1027;i++)fprintf(lf," %g",fx(g_xf[i]));fprintf(lf," pm%u",mi);for(int i=0;i<12;i++)fprintf(lf," %g",fx(g_xf[mi+i]));fprintf(lf," sc=%06X %06X\n",g_bp[0x20]&0xFFFFFF,g_bp[0x21]&0xFFFFFF);for(uint32_t i=0;i<d->nv&&i<4;i++){const Vtx*v=&d->vb[i];fprintf(lf,"  v%u p=%g,%g,%g c0=%02X%02X%02X%02X t0=%g,%g t1=%g,%g\n",i,v->pos[0],v->pos[1],v->pos[2],v->c0[0],v->c0[1],v->c0[2],v->c0[3],v->t[0][0],v->t[0][1],v->t[1][0],v->t[1][1]);}}
  for(int r=0;r<4;r++)fprintf(lf," creg%d %d %d %d %d kreg %d %d %d %d\n",r,u->creg[r][0],u->creg[r][1],u->creg[r][2],u->creg[r][3],u->kreg[r][0],u->kreg[r][1],u->kreg[r][2],u->kreg[r][3]);fflush(lf);}
 
 uint32_t g_nfl,g_nubo,g_nvtx;
@@ -173,6 +178,9 @@ void r_flush(void){if(!bi){bv=0;return;}uint32_t cnt=bv,n=bi;g_nvtx+=n;bv=bi=0;u
  {extern volatile int g_xf_dirty;g_nfl++;d.xf=(const float*)g_xf;d.xf_dirty=g_xf_dirty;if(g_xf_dirty){g_nubo++;g_xf_dirty=0;}}
  float pj[8]={fx(g_xf[0x1020]),fx(g_xf[0x1021]),fx(g_xf[0x1022]),fx(g_xf[0x1023]),fx(g_xf[0x1024]),fx(g_xf[0x1025]),(float)(g_xf[0x1026]&1),0};memcpy(u.proj,pj,32);
  u.zp[0]=fx(g_xf[0x101C]);u.zp[1]=fx(g_xf[0x101F]);u.zp[2]=u.zp[3]=0;
+ /* 2D layouts drawn in perspective with near .05 / far 10000 sit at ~9800: their depth is 1-2 units of 2^24 from the far plane
+    and float rounding in the vertex shader pushed vertices past it (next-stage bar after an arcade win was cut or missing) */
+ if(!(g_xf[0x1026]&1)&&pj[4]<0&&pj[4]>-1e-5f)u.zp[1]-=16;
  {int chv[8]={(int)g_xf[0x100E],(int)g_xf[0x1010],0,0,(int)g_xf[0x100F],(int)g_xf[0x1011],0,0};memcpy(u.ch,chv,32);}
  for(int i=0;i<2;i++)for(int k=0;k<4;k++){u.amb[i][k]=((g_xf[0x100A+i]>>(24-8*k))&255)/255.f;u.mat[i][k]=((g_xf[0x100C+i]>>(24-8*k))&255)/255.f;}
  for(int i=0;i<8;i++){u.tg[i][0]=(int)g_xf[0x1040+i];u.tg[i][1]=(int)g_xf[0x1050+i];u.tg[i][2]=u.tg[i][3]=0;}
@@ -222,8 +230,8 @@ static void shot(int f12,int fr){int W=winw,H=winh;if(W<=0||H<=0)return;uint8_t*
   fwrite(hd,1,54,f);uint8_t pad[4]={0};for(int y=0;y<H;y++){fwrite(px+(size_t)y*W*3,1,W*3,f);fwrite(pad,1,rs-W*3,f);}fclose(f);}free(px);}
 static void present(int x,int y,int w,int h){float ar=cfg_widescreen?16.f/9.f:4.f/3.f;int dw=winw,dh=(int)(winw/ar);if(dh>winh){dh=winh;dw=(int)(winh*ar);}
  extern int cfg_filter,cfg_sharp;int mw=0,mh=0,mx=0,my=0;const uint32_t*mb=menu_frame(winw,winh,&mw,&mh,&mx,&my);
- rb->present(x,y,w,h,winw,winh,(winw-dw)/2,(winh-dh)/2,dw,dh,cfg_filter,cfg_sharp/100.f,mb,mw,mh,mx,my,menu_open());}
-static void prof(void){static int pf=-1;if(pf<0)pf=getenv("TVC_PROF")!=0;if(!pf)return;static uint64_t lt,lb;uint64_t t=rt_tb();
+ {int credit_on(void);rb->present(x,y,w,h,winw,winh,(winw-dw)/2,(winh-dh)/2,dw,dh,cfg_filter,cfg_sharp/100.f,mb,mw,mh,mx,my,menu_open()||credit_on());}}
+static void prof(void){static int pf=-1;if(pf<0)pf=getenv("TVC_NOPROF")==0;   /* on by default: [miss]/[fps] lines in ultimo_log.txt for fps reports */if(!pf)return;static uint64_t lt,lb;uint64_t t=rt_tb();
  if(lt){static double sb,mb;static int nf;static uint32_t ld,sd;double b=(g_gxb-lb)/60750.0;sb+=b;if(b>mb)mb=b;sd+=g_ndraw-ld;ld=g_ndraw;
   if(++nf==300){static uint32_t lcp;fprintf(stderr,"[prof] copies/frame %u idx/frame %u avg gxbusy %.1fms max %.1fms draws/frame %u flush/frame %u xf/frame %u\n",(g_ncopy-lcp)/nf,g_nvtx/nf,sb/nf,mb,sd/nf,g_nfl/nf,g_nubo/nf);g_nfl=g_nubo=g_nvtx=0;lcp=g_ncopy;sb=mb=0;nf=0;sd=0;}}
  {extern volatile uint64_t g_vi_tb;static uint32_t hh[6];static int k2;double L=(double)(int64_t)(t-g_vi_tb)/60750.0;hh[L<8?0:L<12?1:L<14?2:L<15.5?3:L<16.6?4:5]++;if(++k2==600){fprintf(stderr,"[lat] <8:%u <12:%u <14:%u <15.5:%u <16.6:%u more:%u\n",hh[0],hh[1],hh[2],hh[3],hh[4],hh[5]);memset(hh,0,sizeof hh);k2=0;}}
@@ -244,15 +252,15 @@ void r_copy(uint32_t v){if(!rb)return;rb_recover();r_flush();
   present(x,y,w,h);
   {static int fr;fr++;const char*e=getenv("TVC_SHOT");int f12=g_f12;g_f12=0;if(g_f11==1)g_f11=0;else if(g_f11==2)g_f11=1;
    {extern volatile int g_autolog;if(g_autolog>0){int k=g_autolog++;if(k%20==10&&k<=130){g_f11=1;f12=1;static FILE*lf;if(!lf)lf=fopen("f11.txt","a");if(lf){fprintf(lf,"=== FRAME k=%d\n",k);fflush(lf);}}}}
-   if(e||f12){int want=e?atoi(e):1;if(want<1)want=1;if(f12||fr%want==0)shot(f12,fr);}}
+   if(e||f12){int want=e?atoi(e):1;if(want<1)want=1;static int sf=-1;if(sf<0){const char*q=getenv("TVC_SHOTF");sf=q?atoi(q):0;}if(f12||(fr%want==0&&fr>=sf))shot(f12,fr);}}
   {static int nk=-1;if(nk<0)nk=getenv("TVC_NOKICK")!=0;if(!nk&&rb->kick)rb->kick();}
   {uint64_t tp0=rt_tb();
    {static int np=-1;if(np<0)np=getenv("TVC_NOPACER")!=0;if(!(g_vi_ext&&np)){extern volatile uint64_t g_vi_tb;uint64_t per=g_vi_period,tgt=g_vi_tb+per-(vs_k?91125:30375),t=rt_tb();if(t<tgt&&tgt-t<per)pace_wait(tgt);}}
    prof();g_swap_tb+=rt_tb()-tp0;}
   {uint64_t t0=rt_tb();rb->swap();g_swap_tb+=rt_tb()-t0;g_npresent++;}}
   {static int pc=-1;if(pc<0)pc=getenv("TVC_PACE")!=0;if(pc){static uint64_t lt,h[8];static int n;uint64_t t=rt_tb();if(lt){double ms=(t-lt)/60750.0;int b=ms<12?0:ms<15?1:ms<16?2:ms<17.5?3:ms<20?4:ms<30?5:ms<40?6:7;h[b]++;}lt=t;if(++n%600==0){fprintf(stderr,"[pace] <12:%llu <15:%llu <16:%llu <17.5:%llu <20:%llu <30:%llu <40:%llu more:%llu\n",h[0],h[1],h[2],h[3],h[4],h[5],h[6],h[7]);memset(h,0,sizeof h);}}}
-  {static DWORD lt;static int fc;fc++;DWORD now=GetTickCount();if(now-lt>=1000){char tt[96];snprintf(tt,96,"TvC - %d fps",fc*1000/(int)(now-lt?now-lt:1));SetWindowTextA(hwnd,tt);
-   if(getenv("TVC_FPS")){extern volatile uint32_t g_vi_cnt;static uint32_t lv;extern uint64_t g_si_max,g_si_tot;fprintf(stderr,"[fps] %d vi %u si %.2fms max %.2fms\n",fc,g_vi_cnt-lv,g_si_tot/60750.0,g_si_max/60750.0);g_si_max=0;g_si_tot=0;lv=g_vi_cnt;}fc=0;lt=now;}}
+  {static DWORD lt;static int fc;fc++;DWORD now=GetTickCount();if(now-lt>=1000){wchar_t tt[96];swprintf(tt,96,TVC_CREDIT L"  \u00b7  %d fps",fc*1000/(int)(now-lt?now-lt:1));SetWindowTextW(hwnd,tt);
+   if(!getenv("TVC_NOPROF")){extern volatile uint32_t g_vi_cnt;static uint32_t lv;extern uint64_t g_si_max,g_si_tot;fprintf(stderr,"[fps] %d vi %u si %.2fms max %.2fms\n",fc,g_vi_cnt-lv,g_si_tot/60750.0,g_si_max/60750.0);g_si_max=0;g_si_tot=0;lv=g_vi_cnt;}fc=0;lt=now;}}
   MSG m;while(PeekMessageA(&m,0,0,0,PM_REMOVE)){TranslateMessage(&m);DispatchMessageA(&m);}
   /* menu open: the game waits (CPU blocks on the GX fifo); keep redrawing the last frame + menu */
   while(menu_open()){present(x,y,w,h);{static int pf;const char*e=getenv("TVC_SHOT");if(e&&++pf%40==0)shot(0,90000+pf);}rb->swap();while(PeekMessageA(&m,0,0,0,PM_REMOVE)){TranslateMessage(&m);DispatchMessageA(&m);}Sleep(cfg_vsync?1:15);}}

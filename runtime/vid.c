@@ -60,7 +60,7 @@ uint32_t vid_tex(uint32_t addr,int w,int h,int fresh){if(!on)return 0;if(vlog<0)
   if(f){int dims[3][2]={{W,H},{W/2,H/2},{W/2,H/2}};uint8_t*pl[3]={f->y,f->u,f->v};
    for(int i=0;i<3;i++){tx[i]=rb->tex_alloc(tx[i],dims[i][0],dims[i][1],1,1);rb->tex_upload(tx[i],0,dims[i][0],dims[i][1],pl[i],0,0);}
    shown=vframe;r_t++;WakeAllConditionVariable(&cv);}
-  LeaveCriticalSection(&cs);if(vlog&&(vframe<5||vframe%300==0))fprintf(stderr,"[vid] frame %d y=%08X %s\n",vframe,addr,f?"swapped":"not ready");}
+  LeaveCriticalSection(&cs);if(vlog&&(vframe<5||vframe%100==0)){extern uint32_t g_frames;fprintf(stderr,"[vid] frame %d y=%08X %s f=%u ring %d-%d done=%d\n",vframe,addr,f?"swapped":"not ready",g_frames,r_t,r_h,(int)done);}}
  if(done&&shown<vframe&&r_t>=r_h)return 0;  /* MP4 shorter than the THP: show the original from here */
  {static int vs=-2,cnt;if(vs==-2){const char*e=getenv("TVC_VIDSHOT");vs=e?atoi(e):-1;}  /* test: frame vs drawn first as the original (U,V,Y order), then replaced; both captured */
   if(vs>=0&&vframe==vs){void r_shot(void);int d=k==0?cnt++:cnt;if(k==0&&d<2)r_shot();if(d==0)return 0;}}

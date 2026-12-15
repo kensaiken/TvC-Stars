@@ -1,0 +1,20 @@
+import struct
+G={0:' ',0x39:'?',0x3a:'!',0x35:',',0x36:'.',0x38:':',0x3f:'~',0x40:'…',0x42:'(',0x43:')',0x4d:'-',0x50:'%',0x51:'&',0x602:'-',0x6dd:'’',0x6e4:'q',0x6e5:"'",0x6e6:';',0x6e7:'#',0x389:'“',0x2d:'"',0x37:'·',0x383:'♪',0x597:'♥',0x5c2:'='}
+for i,c in enumerate('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcd'): G[0x56+i]=c
+for k,c in zip([0x4ce,0x4ed,0x4ee,0x4ef,0x4f0,0x4f1,0x4f2,0x4f3,0x4f4,0x4f5,0x4f6,0x4f7,0x600,0x601,0x603,0x604,0x605,0x606,0x607,0x609,0x61d],'sotlrvyiewfukhmnjgzpx'): G[k]=c
+R={v:k for k,v in G.items()}
+def blocks(r):
+    out=[];i=r.find(b'library')
+    while i>=0:
+        h=i+0x20;assert r[h:h+4]==b'\x06\x11\x06\x20',r[h:h+8].hex()
+        j=h+0x18;e=r.find(b'library',j);end=e if e>=0 else len(r)
+        out.append((i,h,j,end));i=e
+    return out
+def dec(r,j,end):
+    s=''
+    while j+2<=end:
+        v=struct.unpack_from('<H',r,j)[0];j+=2
+        if v==0x4100: s+='\\n';continue
+        if v==0x4600: s+='<E>';break
+        s+=G.get(v,'{%x}'%v)
+    return s

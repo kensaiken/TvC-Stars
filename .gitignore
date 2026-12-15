@@ -11,3 +11,5 @@ dump/
 capturas/
 diag.txt
 third_party/
+tools/hak/__pycache__/
+*.pyc

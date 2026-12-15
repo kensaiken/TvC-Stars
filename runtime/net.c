@@ -10,7 +10,7 @@
    same inputs and compute the same match. Host = player 1, guest = player 2.
    Lobby:  tvc.exe <data> --host [port]     prints a room code (copied to the clipboard), maps the UDP port with UPnP
            tvc.exe <data> --join CODE|ip:port
-   The host's save (backup.bin/banner.bin), language and aspect are sent to the guest; both play on a copy (nand_online),
+   The host's save (backup.bin/banner.bin), language, aspect and "unlock all" are sent to the guest; both play on a copy (nand_online),
    so real saves are untouched. A MEM1 hash is compared every 120 frames to detect desyncs. */
 #define COBJMACROS
 #include <winsock2.h>
@@ -23,7 +23,7 @@
 #include <string.h>
 #include "ppc.h"
 #include "lobby_proto.h"
-#define NET_VER 2
+#define NET_VER 3
 #define DELAY_DEF 1
 #define MAXPRED 8
 enum{P_HELLO=1,P_WELCOME,P_FILE,P_FILEACK,P_GO,P_INPUT,P_BYE,P_PUNCH};
@@ -33,9 +33,15 @@ static SOCKET sk=INVALID_SOCKET;static struct sockaddr_in peer;static int delay=
 static uint64_t loc[1<<16],rem[1<<16];static uint8_t haverem[1<<16];static uint32_t remmax;  /* ring by frame */
 static uint32_t peer_ack,conf,checked;static int32_t peer_adv,my_adv;
 static uint64_t hl[64],hr[64];static uint32_t hlf[64],hrf[64];static volatile int desync;
-/* identity = game executable (main.dol) + protocol version; builds made with other compilers are accepted (the periodic hash catches any real difference) */
+/* identity = game executable (main.dol) + files in mods/ (none = same key as without the feature) + protocol version; builds made with other compilers are accepted (the periodic hash catches any real difference) */
+static uint64_t mods_hash(const char*dir,const char*rel){char p[MAX_PATH*2];snprintf(p,sizeof p,"%s/%s*",dir,rel);WIN32_FIND_DATAA d;HANDLE f=FindFirstFileA(p,&d);uint64_t sum=0;if(f==INVALID_HANDLE_VALUE)return 0;
+ do{if(d.cFileName[0]=='.')continue;char r[MAX_PATH*2];if(d.dwFileAttributes&FILE_ATTRIBUTE_DIRECTORY){snprintf(r,sizeof r,"%s%s/",rel,d.cFileName);sum+=mods_hash(dir,r);continue;}
+  snprintf(r,sizeof r,"%s%s",rel,d.cFileName);uint64_t h=1469598103934665603ull;for(char*c=r;*c;c++){h^=(uint8_t)(*c>='A'&&*c<='Z'?*c+32:*c);h*=1099511628211ull;}
+  snprintf(p,sizeof p,"%s/%s",dir,r);FILE*g=fopen(p,"rb");if(!g)continue;static uint8_t b[1<<16];size_t n;while((n=fread(b,1,sizeof b,g))>0)for(size_t i=0;i<n;i++){h^=b[i];h*=1099511628211ull;}fclose(g);sum+=h;   /* sum: any order */
+ }while(FindNextFileA(f,&d));FindClose(f);return sum;}
 static uint64_t exe_hash(const char*root){char p[MAX_PATH];snprintf(p,MAX_PATH,"%s/sys/main.dol",root);FILE*f=fopen(p,"rb");uint64_t h=1469598103934665603ull;if(!f)return 0;
- static uint8_t b[1<<16];size_t n;while((n=fread(b,1,sizeof b,f))>0)for(size_t i=0;i<n;i++){h^=b[i];h*=1099511628211ull;}fclose(f);return h;}
+ static uint8_t b[1<<16];size_t n;while((n=fread(b,1,sizeof b,f))>0)for(size_t i=0;i<n;i++){h^=b[i];h*=1099511628211ull;}fclose(f);
+ {char m[MAX_PATH+8];const char*em=getenv("TVC_MODS");if(em)snprintf(m,sizeof m,"%s",em);else{GetModuleFileNameA(0,m,MAX_PATH);char*s=strrchr(m,'\\');if(s)strcpy(s+1,"mods");}h^=mods_hash(m,"");}return h;}
 static int relay;static uint64_t m_token;static struct sockaddr_in m_srv;   /* lobby match: relay through the server when no direct path */
 static int sendp_(const void*b,int n){if(relay){uint8_t o[1600];LbRelayHdr h={C_RELAY,m_token};memcpy(o,&h,sizeof h);memcpy(o+sizeof h,b,n);return sendto(sk,(const char*)o,(int)sizeof h+n,0,(struct sockaddr*)&m_srv,sizeof m_srv);}
  return sendto(sk,(const char*)b,n,0,(struct sockaddr*)&peer,sizeof peer);}
@@ -100,11 +106,11 @@ static void wrf(const char*root,const char*rel,const uint8_t*b,int n){char p[102
 static void clip(const char*s){if(!OpenClipboard(0))return;EmptyClipboard();size_t n=strlen(s)+1;HGLOBAL h=GlobalAlloc(GMEM_MOVEABLE,n);memcpy(GlobalLock(h),s,n);GlobalUnlock(h);SetClipboardData(CF_TEXT,h);CloseClipboard();}
 #pragma pack(push,1)
 typedef struct{uint8_t t,ver;uint64_t exe;}PHello;
-typedef struct{uint8_t t,ver,delay,lang,wide;uint32_t sz[2];}PWelcome;
+typedef struct{uint8_t t,ver,delay,lang,wide,unlock;uint32_t sz[2];}PWelcome;
 typedef struct{uint8_t t,file;uint32_t off;uint16_t n;uint8_t d[1024];}PFile;
 typedef struct{uint8_t t;uint32_t frame;uint8_t n;uint64_t in[16];uint32_t hf;uint64_t h;uint32_t ack;int32_t adv;}PInput;   /* inputs for frames frame-n+1..frame; ack = last remote frame confirmed here; adv = frame advantage */
 #pragma pack(pop)
-extern int cfg_lang,cfg_widescreen,cfg_p2;
+extern int cfg_lang,cfg_widescreen,cfg_p2,cfg_unlock_all;
 static void fail(const char*m){fprintf(stdout,"\n[online] %s\n",m);fflush(stdout);MessageBoxA(0,m,"TvC online",MB_ICONERROR);ExitProcess(3);}
 /* called from main() before the machine starts; returns 1 if a netplay session was set up */
 static char s_root[1024];
@@ -141,7 +147,7 @@ int net_init(int argc,char**argv,const char*root){int mode=0;const char*arg=0;sn
     if(h->ver!=NET_VER||h->exe!=eh){uint8_t by=P_BYE;sendp(&by,1);printf("[online] El rival tiene otra version del juego o del port. Rechazado.\n");continue;}break;}}
   printf("[online] Rival conectado. Enviando partida guardada...\n");
   uint8_t*fb[2]={0,0};int fs[2];for(int i=0;i<2;i++)fs[i]=rdf(root,g_nand,SF[i],&fb[i]);
-  PWelcome wm={P_WELCOME,NET_VER,(uint8_t)delay,(uint8_t)cfg_lang,(uint8_t)cfg_widescreen,{(uint32_t)fs[0],(uint32_t)fs[1]}};
+  PWelcome wm={P_WELCOME,NET_VER,(uint8_t)delay,(uint8_t)cfg_lang,(uint8_t)cfg_widescreen,(uint8_t)(cfg_unlock_all!=0),{(uint32_t)fs[0],(uint32_t)fs[1]}};
   for(int i=0;i<2;i++)wrf(root,SF[i],fb[i],fs[i]);
   /* welcome, then each 1 KB chunk until acked */
   for(int k=0;k<50;k++){sendp(&wm,sizeof wm);int n=recvp(b,sizeof b,200,0);if(n>0&&b[0]==P_FILEACK)break;}
@@ -157,7 +163,7 @@ int net_init(int argc,char**argv,const char*root){int mode=0;const char*arg=0;sn
   }printf("[online] Conectando con la sala (se reintenta durante 5 minutos)...\n");PHello h={P_HELLO,NET_VER,eh};uint8_t b[1500];PWelcome wm;int got=0;
   for(int k=0;k<1500&&!got;k++){sendp(&h,sizeof h);int n=recvp(b,sizeof b,200,0);if(n>0&&b[0]==P_BYE)fail("El anfitrion tiene otra version del juego o del port.");if(n>=(int)sizeof wm&&b[0]==P_WELCOME){memcpy(&wm,b,sizeof wm);got=1;}}
   if(!got)fail("No se pudo conectar. Comprueba el codigo y que el anfitrion este esperando.");
-  delay=wm.delay;cfg_lang=wm.lang;cfg_widescreen=wm.wide;uint8_t*fb[2]={malloc(wm.sz[0]+1),malloc(wm.sz[1]+1)};uint32_t have[2]={0,0};
+  delay=wm.delay;cfg_lang=wm.lang;cfg_widescreen=wm.wide;cfg_unlock_all=wm.unlock;uint8_t*fb[2]={malloc(wm.sz[0]+1),malloc(wm.sz[1]+1)};uint32_t have[2]={0,0};
   printf("[online] Recibiendo partida guardada del anfitrion...\n");
   for(int k=0;;k++){int n=recvp(b,sizeof b,3000,0);if(n<=0)fail("Se perdio la conexion al recibir la partida guardada.");
    if(b[0]==P_WELCOME){uint8_t ak[6]={P_FILEACK,0xFF};sendp(ak,6);continue;}

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 project(tvc_recomp C CXX RC)
 file(GLOB GEN gen/rc_*.c)
-add_executable(tvc runtime/runtime.c runtime/hw.c runtime/os.c runtime/ios.c runtime/si.c runtime/gx.c runtime/render.c runtime/gx_shaders.c runtime/rb_gl.c runtime/rb_vk.c runtime/rb_dx.c runtime/tex.c runtime/hires.c runtime/menu.cpp runtime/lobby.cpp runtime/ax.c runtime/config.c runtime/vid.c runtime/net.c gen/table.c res/tvc.rc ${GEN})
+add_executable(tvc runtime/runtime.c runtime/hw.c runtime/os.c runtime/ios.c runtime/si.c runtime/gx.c runtime/render.c runtime/gx_shaders.c runtime/rb_gl.c runtime/rb_vk.c runtime/rb_dx.c runtime/tex.c runtime/hires.c runtime/menu.cpp runtime/lobby.cpp runtime/integrity.cpp runtime/ax.c runtime/config.c runtime/vid.c runtime/net.c gen/table.c res/tvc.rc ${GEN})
 target_include_directories(tvc PRIVATE runtime gen)
 # Vulkan back end: Khronos headers + glslang (GLSL -> SPIR-V at run time); without third_party/ the exe is OpenGL only
 if(EXISTS ${CMAKE_SOURCE_DIR}/third_party/glslang/CMakeLists.txt AND EXISTS ${CMAKE_SOURCE_DIR}/third_party/Vulkan-Headers/include)
@@ -32,5 +32,5 @@ if(EXISTS ${CMAKE_SOURCE_DIR}/third_party/glslang/CMakeLists.txt AND EXISTS ${CM
   endif()
 endif()
 target_compile_options(tvc PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-std=c++17> -Wno-unused-label -Wno-unused-variable -fno-strict-aliasing -ffp-contract=off)
-target_link_libraries(tvc PRIVATE ws2_32 oleaut32 mfplat mfreadwrite mfuuid ole32 synchronization winmm gdiplus opengl32 gdi32 user32 advapi32)
+target_link_libraries(tvc PRIVATE ws2_32 oleaut32 mfplat mfreadwrite mfuuid ole32 synchronization bcrypt winmm gdiplus opengl32 gdi32 user32 advapi32)
 target_link_options(tvc PRIVATE -static)
