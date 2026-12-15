@@ -122,14 +122,14 @@ El jugador 2 usa el segundo mando o el teclado numérico. Todo se puede cambiar 
 | `filter` / `sharpness` | 0 ninguno, 1 nitidez, 2 CRT / intensidad 0–100 |
 | `outline` | Grosor del contorno (100 = como en Wii) |
 | `widescreen` | 1 = 16:9, 0 = 4:3 |
-| `language` | 1 inglés, 3 alemán, 4 francés, 5 español, 6 italiano |
+| `ui_lang` | Idioma del menú F1, el launcher y el online (-1 = el de Windows). El juego europeo solo trae textos en inglés |
 | `refresh` | 1 = pasar pantallas de 144/165 Hz a 120 Hz mientras juegas |
 | `pads` | `auto`, `ps`, `xbox`, `switch` (iconos de los menús) |
 | `hires` / `dumptex` | Cargar texturas HD / volcar texturas del juego |
 
 ## Estado
 
-Versión 0.5.0: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
+Versión 0.5.1: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
 Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en un *issue*.
 
 ## Cómo funciona

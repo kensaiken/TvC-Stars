@@ -18,7 +18,7 @@ uint64_t g_swap_tb;extern int cfg_scale,cfg_fullscreen,cfg_widescreen,cfg_vsync,
 static int fs;static WINDOWPLACEMENT wpl={sizeof wpl};
 static void toggle_fs(void){DWORD st=GetWindowLongA(hwnd,GWL_STYLE);if(!fs){MONITORINFO mi={sizeof mi};GetWindowPlacement(hwnd,&wpl);GetMonitorInfoA(MonitorFromWindow(hwnd,MONITOR_DEFAULTTOPRIMARY),&mi);
  SetWindowLongA(hwnd,GWL_STYLE,st&~WS_OVERLAPPEDWINDOW);SetWindowPos(hwnd,HWND_TOP,mi.rcMonitor.left,mi.rcMonitor.top,mi.rcMonitor.right-mi.rcMonitor.left,mi.rcMonitor.bottom-mi.rcMonitor.top,SWP_NOOWNERZORDER|SWP_FRAMECHANGED);}
- else{SetWindowLongA(hwnd,GWL_STYLE,st|WS_OVERLAPPEDWINDOW);SetWindowPlacement(hwnd,&wpl);SetWindowPos(hwnd,0,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOZORDER|SWP_NOOWNERZORDER|SWP_FRAMECHANGED);}fs=!fs;}
+ else{SetWindowLongA(hwnd,GWL_STYLE,st|WS_OVERLAPPEDWINDOW);if(wpl.showCmd==SW_HIDE)wpl.showCmd=SW_SHOWNORMAL;SetWindowPlacement(hwnd,&wpl);SetWindowPos(hwnd,0,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOZORDER|SWP_NOOWNERZORDER|SWP_FRAMECHANGED);}fs=!fs;}
 int r_focused(void){return hwnd&&GetForegroundWindow()==hwnd;}
 int menu_key(int);int menu_open(void);const uint32_t*menu_frame(int,int,int*,int*,int*,int*);void menu_set_gpu(const char*);
 void r_set_fullscreen(int on){if(!!on!=fs)PostMessageA(hwnd,WM_APP+1,0,0);}int r_is_fullscreen(void){return fs;}void r_set_vsync(int on){(void)on;}void apply_vsync_ext(int on){(void)on;}
@@ -31,7 +31,9 @@ static LRESULT CALLBACK wp(HWND h,UINT m,WPARAM w,LPARAM l){if(m==WM_KEYDOWN&&w=
    The game makes 60 frames/s. refresh=2 switches 144/165 Hz displays to 120 Hz; with a 60-multiple display the emulated VI is
    locked to vblank (vs_k vblanks per VI), otherwise each frame is presented just before the next emulated VI. */
 extern int cfg_refresh;extern volatile uint64_t g_vi_period;static int vs_k=1;
-static int cur_hz(void){DEVMODEA d;memset(&d,0,sizeof d);d.dmSize=sizeof d;EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&d);return d.dmDisplayFrequency?(int)d.dmDisplayFrequency:60;}
+static int cur_hz(void){DEVMODEA d;memset(&d,0,sizeof d);d.dmSize=sizeof d;EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&d);int hz=d.dmDisplayFrequency?(int)d.dmDisplayFrequency:60;
+ if(d.dmDisplayFlags&DM_INTERLACED){fprintf(stderr,"[pace] interlaced display: %d Hz = %d fields/s\n",hz,hz==29?59:hz*2);hz=hz==29?59:hz*2;}   /* 480i/1080i: one vblank per field */
+ fprintf(stderr,"[pace] mode %lux%lu\n",d.dmPelsWidth,d.dmPelsHeight);return hz;}
 static int hz_ok(int hz){return hz%60==0||hz%60==59;}
 static void pace_init(void){int hz=cur_hz();
  if(cfg_refresh==2&&!hz_ok(hz)){DEVMODEA c;memset(&c,0,sizeof c);c.dmSize=sizeof c;EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&c);
@@ -55,12 +57,13 @@ void r_init(void){scale=cfg_scale;if(!getenv("TVC_NOMSCAP")){int mx=scale>=6?2:s
  pace_init();if(vs_k&&!getenv("TVC_NOVBL"))CreateThread(0,0,vbl_thread,0,0,0);if(cfg_widescreen)winw=1280,winh=720;
  WNDCLASSA wc={0};wc.style=CS_OWNDC;wc.lpfnWndProc=wp;wc.hInstance=GetModuleHandleA(0);wc.lpszClassName="tvc";wc.hCursor=LoadCursor(0,IDC_ARROW);wc.hIcon=LoadIconA(wc.hInstance,MAKEINTRESOURCEA(1));RegisterClassA(&wc);
  RECT rc={0,0,winw,winh};AdjustWindowRect(&rc,WS_OVERLAPPEDWINDOW,0);
- hwnd=CreateWindowA("tvc","TvC Stars",WS_OVERLAPPEDWINDOW|WS_VISIBLE,CW_USEDEFAULT,CW_USEDEFAULT,rc.right-rc.left,rc.bottom-rc.top,0,0,wc.hInstance,0);SetWindowTextW(hwnd,TVC_CREDIT);
+ hwnd=CreateWindowA("tvc","TvC Stars",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,rc.right-rc.left,rc.bottom-rc.top,0,0,wc.hInstance,0);SetWindowTextW(hwnd,TVC_CREDIT);
+ if(cfg_fullscreen)toggle_fs();   /* before the renderer: its first swapchain is already the fullscreen one (no window bigger than a 640x480 screen) */
+ ShowWindow(hwnd,SW_SHOWNORMAL);SetForegroundWindow(hwnd);{RECT c;GetClientRect(hwnd,&c);winw=c.right;winh=c.bottom;}
  {const char*e=getenv("TVC_RENDERER");int want=e?atoi(e):cfg_renderer;rb=0;
   if(want==1){if(rb_vk.init(hwnd,scale,cfg_msaa))rb=&rb_vk;else fprintf(stderr,"[r] Vulkan no disponible: uso OpenGL\n");}
   if(want==2){if(rb_dx.init(hwnd,scale,cfg_msaa))rb=&rb_dx;else fprintf(stderr,"[r] Direct3D 11 no disponible: uso OpenGL\n");}
   if(!rb){if(!rb_gl.init(hwnd,scale,cfg_msaa)){MessageBoxA(hwnd,"No se pudo iniciar OpenGL 4.3 ni Vulkan 1.3.","TvC",MB_ICONERROR);ExitProcess(1);}rb=&rb_gl;}}
- if(cfg_fullscreen)toggle_fs();
  fprintf(stderr,"[r] %s: %s\n",rb->name,rb->gpu());menu_set_gpu(rb->gpu());{void hires_init(void);hires_init();}}
 /* ---------- vertex decoding ---------- */
 static Vtx*vb;static uint32_t vcap;static uint32_t*ib;static uint32_t icap;

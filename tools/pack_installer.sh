@@ -12,15 +12,22 @@ python - "$TMP" "$HT" "$OUTEXE" <<'PY'
 import os,sys,zipfile,struct,shutil
 tmp,ht,out=sys.argv[1:4];root=os.path.join(tmp,'TvC Stars');n=0
 z=os.path.join(tmp,'p.zip')
+# not needed to build, and the longest paths of the package (Windows stops at 260 characters in all)
+import re
+SKIP=re.compile(r'__pycache__|/site-packages/pip|\.dist-info/sboms/|/share/cmake-[^/]*/(Help/|Modules/Platform/Linker/WindowsKernel)|/CMakeExtraGen|/c\+\+/v1/__cxx03/|/toolchain/lib/cmake/|-mingw32/lib/cmake/')
+kept=[]
 with zipfile.ZipFile(z,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as f:
     for base,arc in((root,'TvC Stars'),(ht,'TvC Stars/herramientas')):
         for d,_,fs in os.walk(base):
             for x in fs:
-                p=os.path.join(d,x);f.write(p,arc+'/'+os.path.relpath(p,base).replace(os.sep,'/'));n+=1
+                p=os.path.join(d,x);a=arc+'/'+os.path.relpath(p,base).replace(os.sep,'/')
+                if SKIP.search(a): continue
+                f.write(p,a);kept.append(a);n+=1
 with open(out,'wb') as o:
     o.write(open(os.path.join(tmp,'stub.exe'),'rb').read());off=o.tell()
     with open(z,'rb') as i: shutil.copyfileobj(i,o,1<<20)
     o.write(struct.pack('<QII',off,n,0x53435654))
+m=max(kept,key=len);print('longest path:',len(m)-len('TvC Stars/'),m)
 print(out,os.path.getsize(out)//1048576,'MB,',n,'files')
 # SHA256SUMS.txt next to the installer: upload it with every GitHub release (the launcher checks itself and its downloads against it)
 import hashlib

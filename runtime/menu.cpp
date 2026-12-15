@@ -261,8 +261,8 @@ void r_set_vsync(int on);
 int r_is_fullscreen(void);
 }
 enum { oScale, oFull, oAspect, oVsync, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oLang, oP2, oJoy1, oJoy2, oIcons, oApply, oQuit, oRenderer, oBso, oUiLang, oUnlock, oCount };
-static const int kOrder[] = {oScale, oFull, oAspect, oVsync, oRenderer, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oLang, oBso, oP2, oJoy1, oJoy2, oIcons, oUnlock, oUiLang, oApply, oQuit};
-static const int kTabStart[] = {0, 4, 11, 18};
+static const int kOrder[] = {oScale, oFull, oAspect, oVsync, oRenderer, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oBso, oP2, oJoy1, oJoy2, oIcons, oUnlock, oUiLang, oApply, oQuit};
+static const int kTabStart[] = {0, 4, 11, 17};   // oLang is not listed: the PAL disc only has English text
 static const wchar_t* const kTabs[] = {L"Pantalla", L"Gráficos", L"Juego", L"Sistema"};
 static bool is_action(int id) { return id == oApply || id == oQuit; }   // buttons; every other row is a setting
 static const int kTabs_n = 4, kCount = int(sizeof kOrder / sizeof kOrder[0]);
@@ -296,7 +296,7 @@ static void change(int id, int d) {
     static const int sharp[] = {0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100}, outl[] = {0, 25, 50, 75, 100, 125, 150, 175, 200}, joys[] = {-1, 0, 1, 2, 3};
     switch (id) {
     case oScale: cfg_scale = step(scales, 6, cfg_scale, d); cfg_set("scale", cfg_scale); break;
-    case oFull: r_set_fullscreen(!r_is_fullscreen()); cfg_fullscreen = r_is_fullscreen(); cfg_set("fullscreen", cfg_fullscreen); break;
+    case oFull: cfg_fullscreen = !r_is_fullscreen(); r_set_fullscreen(cfg_fullscreen);   /* the switch itself is posted to the window: do not read it back here */ cfg_set("fullscreen", cfg_fullscreen); break;
     case oAspect: cfg_widescreen = !cfg_widescreen; cfg_set("widescreen", cfg_widescreen); break;
     case oVsync: cfg_vsync = !cfg_vsync; r_set_vsync(cfg_vsync); cfg_set("vsync", cfg_vsync); break;
     case oMsaa: cfg_msaa = step(msaa, 4, cfg_msaa, d); cfg_set("msaa", cfg_msaa); break;
