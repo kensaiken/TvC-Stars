@@ -57,9 +57,9 @@ for fn in sorted(glob.glob(os.path.join(G,'rc_*.c'))):
     # runs there, so apply face group 7 (default) right after mesh-group setup f_8003CCC4
     kh='void f_8003CCC4(Ctx*c){g_lastfn=0x8003CCC4u;'
     if kh in s and 'f_8003CCC4_body' not in s:
-        s=s.replace(kh,'void f_8003CCC4_body(Ctx*c);void f_80040B1C(Ctx*c);unsigned rt_chr_alias(unsigned);'
+        s=s.replace(kh,'void f_8003CCC4_body(Ctx*c);void f_80040B1C(Ctx*c);int rt_chr_modded(unsigned);'
           +'void f_8003CCC4(Ctx*c){uint32_t o=c->r[3];f_8003CCC4_body(c);'
-          +'if(o&&rt_chr_alias(ld32(o+20))!=ld32(o+20)){Ctx s=*c;c->r[3]=o;c->r[4]=7;c->r[5]=0;c->r[6]=1;c->lr=0x8003CCC8u;f_80040B1C(c);uint32_t r3=s.r[3];*c=s;c->r[3]=r3;}}'
+          +'if(o&&rt_chr_modded(ld32(o+20))){Ctx s=*c;c->r[3]=o;c->r[4]=7;c->r[5]=0;c->r[6]=1;c->lr=0x8003CCC8u;f_80040B1C(c);uint32_t r3=s.r[3];*c=s;c->r[3]=r3;}}'
           +'void f_8003CCC4_body(Ctx*c){g_lastfn=0x8003CCC4u;',1)
     k9='void f_800F59EC(Ctx*c){g_lastfn=0x800F59ECu;'   # chr op group 0x3f: remember last op word for crash log
     if k9 in s and 'g_chrop' not in s:s=s.replace(k9,k9+'{extern uint32_t g_chrop,g_chrobj;g_chrop=c->r[5];g_chrobj=c->r[3];}',1)

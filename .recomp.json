@@ -1,0 +1,10 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+  "system": "Wii",
+  "type": "recomp",
+  "original": { "region": "Europe", "serial": "STKP08" },
+  "project": "TvC Stars",
+  "status": "released",
+  "targets": ["Windows"]
+}

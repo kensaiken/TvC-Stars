@@ -58,6 +58,8 @@ int g_newchar9;   /* a mod fills id 9 (JP Hakushon's id, EU unused 'ts2'): show 
 int rt_ring_skip9(void){return g_newchar9?-100:8;}
 static uint8_t g_chr_alias[64];static char g_chr_aname[64][4];
 static void alog(const char*k,unsigned id){extern uint32_t g_frames;static uint32_t seen[256];static int ns;if(!getenv("TVC_ALOG"))return;{extern Ctx*g_curc;uint32_t key=(g_curc?g_curc->lr:0)^id<<28;for(int i=0;i<ns;i++)if(seen[i]==key)return;if(ns<256)seen[ns++]=key;}{extern Ctx*g_curc;fprintf(stderr,"[alog] %s id=%u fn=%08X lr=%08X f=%u\n",k,id,g_lastfn,g_curc?g_curc->lr:0,g_frames);}}
+/* character comes from a mod (also when it keeps its own id, alias 9 -> 9) */
+int rt_chr_modded(unsigned id){return id<64&&g_chr_alias[id]!=0;}
 unsigned rt_chr_alias(unsigned id){alog("alias",id);return (id<64&&g_chr_alias[id])?g_chr_alias[id]:id;}
 #define CHR_NAME_TBL 0x80369510u   /* EU table of char name pointers, indexed by id */
 unsigned rt_chr_namep(unsigned id,unsigned p){alog("name",id);

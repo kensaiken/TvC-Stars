@@ -49,7 +49,10 @@ int si_cfg(const char*k,const char*v){if((k[0]!='p'&&k[0]!='P')||(k[1]!='1'&&k[1
  return 0;}
 /* PlayStation / Nintendo pads without XInput (no Steam/DS4Windows): player N uses the N-th such pad found through winmm */
 static volatile int ajx[2]={-1,-1},ajv[2];
-static DWORD WINAPI joy_scan(LPVOID p){(void)p;SetThreadPriority(GetCurrentThread(),THREAD_PRIORITY_LOWEST);for(;;){int n=0,x[2]={-1,-1},v[2]={0,0};UINT nd=joyGetNumDevs();
+/* winmm enumeration can stall every input read for ~80 ms with some pads: scan only after the HID device list changes */
+static uint64_t hid_hash(void){UINT n=0;if(GetRawInputDeviceList(0,&n,sizeof(RAWINPUTDEVICELIST))||!n)return 1;n+=8;RAWINPUTDEVICELIST*l=malloc(n*sizeof*l);if(!l)return 1;uint64_t h=1;
+ UINT r=GetRawInputDeviceList(l,&n,sizeof*l);if(r!=(UINT)-1)for(UINT i=0;i<r;i++)if(l[i].dwType==RIM_TYPEHID)h+=((uint64_t)(uintptr_t)l[i].hDevice+1)*0x9E3779B97F4A7C15ull;free(l);return h;}
+static DWORD WINAPI joy_scan(LPVOID p){uint64_t hl=0;int again=0;(void)p;SetThreadPriority(GetCurrentThread(),THREAD_PRIORITY_LOWEST);for(;;){uint64_t hh=hid_hash();if(hh!=hl){hl=hh;again=2;}else if(again>0)again--;else{Sleep(2000);continue;}int n=0,x[2]={-1,-1},v[2]={0,0};UINT nd=joyGetNumDevs();
  for(UINT i=0;i<nd&&i<16&&n<2;i++){JOYCAPSA c;JOYINFO ji;if(joyGetDevCapsA(i,&c,sizeof c)||joyGetPos(i,&ji))continue;if(c.wMid!=0x054C&&c.wMid!=0x057E)continue;x[n]=(int)i;v[n]=c.wMid;n++;}
  for(int k=0;k<2;k++){ajv[k]=v[k];ajx[k]=x[k];}Sleep(2000);}}
 static int auto_joy(int ch){static int st;if(!st){st=1;CreateThread(0,0,joy_scan,0,0,0);}return ajx[ch];}
