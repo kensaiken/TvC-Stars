@@ -248,6 +248,7 @@ static const wchar_t* const kI18n[][UL_N] = {
     {L"Mejorando las ilustraciones de los personajes…", L"Mejorando las ilustraciones de los personajes…", L"Enhancing the character illustrations…", L"Amélioration des illustrations des personnages…", L"Miglioramento delle illustrazioni dei personaggi…", L"Charakterillustrationen werden verbessert…", L"キャラクターイラストを高画質化中…", L"Millorant les il·lustracions dels personatges…", L"Mellorando as ilustracións dos personaxes…"},
     {L"Alrededor de un minuto.", L"Alrededor de un minuto.", L"About a minute.", L"Environ une minute.", L"Circa un minuto.", L"Etwa eine Minute.", L"約1分かかります。", L"Al voltant d'un minut.", L"Arredor dun minuto."},
     {L"No se encuentran los datos del juego:", L"No se encuentran los datos del juego:", L"The game data was not found:", L"Les données du jeu sont introuvables :", L"Dati del gioco non trovati:", L"Die Spieldaten wurden nicht gefunden:", L"ゲームデータが見つかりません：", L"No es troben les dades del joc:", L"Non se atopan os datos do xogo:"},
+    {L"Mostrar en «Agregar o quitar programas» de Windows", L"Mostrar en «Agregar o quitar programas» de Windows", L"Show in Windows “Add or remove programs”", L"Afficher dans « Ajouter ou supprimer des programmes »", L"Mostra in «Installazione applicazioni» di Windows", L"In Windows „Programme hinzufügen/entfernen“ anzeigen", L"Windows の「プログラムの追加と削除」に表示", L"Mostra a «Afegeix o suprimeix programes» de Windows", L"Mostrar en «Engadir ou quitar programas» de Windows"},
 };
 // Windows UI language -> UL_*
 static inline int ui_lang_auto() {

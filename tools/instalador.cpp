@@ -51,7 +51,7 @@ static HWND hwnd; static float S = 1;
 static wstring iso, iso_info, dest, inst_dir, inst_ver, me;
 static int iso_ok = -1;                 // -1 none, 0 not supported, 1 ok
 static uint64_t pay_off; static uint32_t pay_files;
-enum { IDLE, WORK, DONE, FAIL } mode = IDLE; static bool want_hd = true;
+enum { IDLE, WORK, DONE, FAIL } mode = IDLE; static bool want_hd = true, want_arp = true;   // want_arp: entry in Windows "Add or remove programs" (#22)
 static bool want_bso; static wstring jp_iso;   // optional Japanese soundtrack (Cross Generation of Heroes disc)
 static std::mutex mu; static wstring st_title, st_detail; static float prog = -1;   // -1 = indeterminate
 static std::atomic<HANDLE> child{0}; static std::atomic<bool> cancel{false};
@@ -227,8 +227,9 @@ static void finish_install() {
     wstring stub = dest + L"\\TvC Stars Setup.exe";
     if (pay_off && _wcsicmp(me.c_str(), stub.c_str())) { FILE* f = _wfopen(me.c_str(), L"rb"); FILE* o = 0; for (int i = 0; i < 50 && !(o = _wfopen(stub.c_str(), L"wb")); i++) Sleep(100); if (f && o) { static char b[1 << 16]; uint64_t left = pay_off; while (left) { size_t c = fread(b, 1, left > sizeof b ? sizeof b : (size_t)left, f); if (!c) break; fwrite(b, 1, c, o); left -= c; } } if (f) fclose(f); if (o) fclose(o); }
     inst_dir = dest; inst_ver = VER; if (_wgetenv(L"TVC_SETUP_TEST")) return;   // test runs: no registry / shortcuts
-    HKEY k; if (RegCreateKeyExW(HKEY_CURRENT_USER, REG, 0, 0, 0, KEY_WRITE, 0, &k, 0) == ERROR_SUCCESS) { reg_set(k, L"InstallDir", dest); reg_set(k, L"Version", VER); RegCloseKey(k); }
-    if (RegCreateKeyExW(HKEY_CURRENT_USER, REG_UN, 0, 0, 0, KEY_WRITE, 0, &k, 0) == ERROR_SUCCESS) { reg_set(k, L"DisplayName", L"TvC Stars"); reg_set(k, L"DisplayVersion", VER); reg_set(k, L"Publisher", L"ilesraider");
+    HKEY k; if (RegCreateKeyExW(HKEY_CURRENT_USER, REG, 0, 0, 0, KEY_WRITE, 0, &k, 0) == ERROR_SUCCESS) { reg_set(k, L"InstallDir", dest); reg_set(k, L"Version", VER); DWORD na = !want_arp; RegSetValueExW(k, L"NoArp", 0, REG_DWORD, (BYTE*)&na, 4); RegCloseKey(k); }
+    if (!want_arp) RegDeleteTreeW(HKEY_CURRENT_USER, REG_UN);
+    else if (RegCreateKeyExW(HKEY_CURRENT_USER, REG_UN, 0, 0, 0, KEY_WRITE, 0, &k, 0) == ERROR_SUCCESS) { reg_set(k, L"DisplayName", L"TvC Stars"); reg_set(k, L"DisplayVersion", VER); reg_set(k, L"Publisher", L"ilesraider");
         reg_set(k, L"InstallLocation", dest); reg_set(k, L"DisplayIcon", dest + L"\\TvC_Stars\\tvc.exe"); reg_set(k, L"UninstallString", L"\"" + stub + L"\" /uninstall"); reg_set(k, L"URLInfoAbout", URL_GH);
         DWORD one = 1; RegSetValueExW(k, L"NoModify", 0, REG_DWORD, (BYTE*)&one, 4); RegSetValueExW(k, L"NoRepair", 0, REG_DWORD, (BYTE*)&one, 4); RegCloseKey(k); }
     wstring desk = known(FOLDERID_Desktop), sm = known(FOLDERID_Programs) + L"\\TvC Stars", out = dest + L"\\TvC_Stars", ico = out + L"\\tvc.exe";
@@ -402,7 +403,7 @@ static void text(Graphics& g, const wstring& s, Font* f, Color c, RectF r, Strin
 static void text_wrap(Graphics& g, const wstring& s, Font* f, Color c, RectF r) {   // several lines, cut only if they do not fit
     StringFormat sf; sf.SetTrimming(StringTrimmingEllipsisWord); sf.SetFormatFlags(StringFormatFlagsLineLimit); SolidBrush b(c); g.DrawString(s.c_str(), -1, f, r, &sf, &b); }
 
-enum { B_MIN, B_CLOSE, B_ISO, B_DIR, B_INSTALL, B_UPDATE, B_UNINST, B_GH, B_TW, B_PT, B_LOG, B_FOLDER, B_BACK, B_VIDEO, B_HD, B_BSO, B_N };
+enum { B_MIN, B_CLOSE, B_ISO, B_DIR, B_INSTALL, B_UPDATE, B_UNINST, B_GH, B_TW, B_PT, B_LOG, B_FOLDER, B_BACK, B_VIDEO, B_HD, B_BSO, B_ARP, B_N };
 static bool bso_job;   // the WORK/DONE/FAIL screen belongs to a launcher soundtrack install
 struct Btn { RectF r; bool on; };
 static Btn bt[B_N];
@@ -414,7 +415,7 @@ static void layout() {
     bt[B_INSTALL] = {RectF(48, 440, 300, 58), mode != WORK}; bt[B_UPDATE] = {RectF(364, 440, 246, 58), idle}; bt[B_UNINST] = {RectF(626, 440, 246, 58), idle};
     const bool dn = mode == DONE && !inst_dir.empty(); const float cw = dn ? (508 - 32) / 3.f : 246;   // the buttons right of the main one always end at the margin
     bt[B_LOG] = {RectF(364, 440, cw, 58), mode == FAIL && !logpath.empty()}; bt[B_FOLDER] = {RectF(364, 440, cw, 58), dn};
-    bt[B_BACK] = {RectF(364 + cw + 16, 440, cw, 58), mode == DONE || mode == FAIL}; bt[B_VIDEO] = {RectF(872 - cw, 440, cw, 58), dn}; bt[B_HD] = {RectF(48, 520, 400, 26), idle && pay_off}; bt[B_BSO] = {RectF(464, 520, 408, 26), idle && pay_off};
+    bt[B_BACK] = {RectF(364 + cw + 16, 440, cw, 58), mode == DONE || mode == FAIL}; bt[B_VIDEO] = {RectF(872 - cw, 440, cw, 58), dn}; bt[B_HD] = {RectF(48, 508, 400, 26), idle && pay_off}; bt[B_BSO] = {RectF(464, 508, 408, 26), idle && pay_off}; bt[B_ARP] = {RectF(48, 536, 824, 26), idle && pay_off};
     if (launcher() && idle) {
         bt[B_INSTALL] = {RectF(48, 342, 264, 78), true}; bt[B_UPDATE] = {RectF(328, 342, 264, 78), true}; bt[B_UNINST] = {RectF(608, 342, 264, 78), true};   // 3 equal columns
         bt[B_FOLDER] = {RectF(48, 436, 264, 42), true}; bt[B_VIDEO] = {RectF(328, 436, 264, 42), true}; bt[B_BSO] = {RectF(608, 436, 264, 42), true};
@@ -475,11 +476,12 @@ static void paint(HDC dc) {
         draw_btn(g, B_INSTALL, !pay_off ? T(L"INSTALAR") : (!inst_dir.empty() && !_wcsicmp(inst_dir.c_str(), dest.c_str())) ? T(L"REINSTALAR") : T(L"INSTALAR"), 0, can_install());
         draw_btn(g, B_UPDATE, T(L"Actualizar"), 1, !inst_dir.empty()); draw_btn(g, B_UNINST, T(L"Desinstalar"), 1, !inst_dir.empty());
         if (pay_off) {
-            auto check = [&](int id, bool on, const wstring& label) { float x = bt[id].r.X + 2; RectF b(x, 524, 18, 18); SolidBrush bb(C(on ? 0xF2542D : 0x1A1D30)); fill_rr(g, b, 4, bb); Pen bp(C(hot == id ? 0xFFFFFF : 0x6B7199), 1.2f); line_rr(g, b, 4, bp);
-                if (on) { Pen ck(C(0xFFFFFF), 2.2f); g.DrawLine(&ck, x + 4, 533.f, x + 8, 537.f); g.DrawLine(&ck, x + 8, 537.f, x + 14, 528.f); }
-                text(g, label, fSmall, C(0xC9CDE6), RectF(x + 28, 522, bt[id].r.Width - 30, 22), StringAlignmentNear); };
+            auto check = [&](int id, bool on, const wstring& label) { float x = bt[id].r.X + 2, y = bt[id].r.Y + 4; RectF b(x, y, 18, 18); SolidBrush bb(C(on ? 0xF2542D : 0x1A1D30)); fill_rr(g, b, 4, bb); Pen bp(C(hot == id ? 0xFFFFFF : 0x6B7199), 1.2f); line_rr(g, b, 4, bp);
+                if (on) { Pen ck(C(0xFFFFFF), 2.2f); g.DrawLine(&ck, x + 4, y + 9, x + 8, y + 13); g.DrawLine(&ck, x + 8, y + 13, x + 14, y + 4); }
+                text(g, label, fSmall, C(0xC9CDE6), RectF(x + 28, y - 2, bt[id].r.Width - 30, 22), StringAlignmentNear); };
             check(B_HD, want_hd, T(L"Vídeos HD con IA al terminar (30-90 min, puedes jugar)"));
-            check(B_BSO, want_bso, want_bso ? F(L"Hakushon y BSO japonesa: %ls", jp_iso.substr(jp_iso.find_last_of(L'\\') + 1).c_str()) : T(L"Hakushon y BSO japonesa (opcional, tu disco japonés)")); }
+            check(B_BSO, want_bso, want_bso ? F(L"Hakushon y BSO japonesa: %ls", jp_iso.substr(jp_iso.find_last_of(L'\\') + 1).c_str()) : T(L"Hakushon y BSO japonesa (opcional, tu disco japonés)"));
+            check(B_ARP, want_arp, T(L"Mostrar en «Agregar o quitar programas» de Windows")); }
         if (!pay_off) text(g, T(L"Para instalar, descarga el instalador completo desde GitHub."), fSmall, C(0x8D93B8), RectF(48, 522, W - 96, 22), StringAlignmentNear);
     } else {
         wstring ti, de; float p; { std::lock_guard<std::mutex> l(mu); ti = st_title; de = st_detail; p = prog; }
@@ -547,6 +549,7 @@ static void click(int id) {
     case B_FOLDER: ShellExecuteW(0, L"open", inst_dir.c_str(), 0, 0, SW_SHOWNORMAL); break;
     case B_BACK: mode = IDLE; bso_job = false; break;
     case B_HD: want_hd = !want_hd; break;
+    case B_ARP: want_arp = !want_arp; break;
     case B_VIDEO: ShellExecuteW(0, L"open", (inst_dir + L"\\Mejorar_videos.bat").c_str(), 0, inst_dir.c_str(), SW_SHOWNORMAL); break;
     case B_GH: ShellExecuteW(0, L"open", URL_GH, 0, 0, SW_SHOWNORMAL); break;
     case B_TW: ShellExecuteW(0, L"open", URL_TW, 0, 0, SW_SHOWNORMAL); break;
@@ -583,6 +586,7 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int) {
     int argc; wchar_t** argv = CommandLineToArgvW(GetCommandLineW(), &argc); bool want_un = false;
     bool want_rep = false, want_bso_now = false; for (int i = 1; i < argc; i++) { if (!_wcsicmp(argv[i], L"/uninstall")) want_un = true; else if (!_wcsicmp(argv[i], L"/bso") && i + 1 < argc) { jp_iso = argv[++i]; want_bso_now = want_bso = true; } else if (!_wcsicmp(argv[i], L"/install") && i + 2 < argc) { iso = argv[++i]; dest = argv[++i]; probe_iso(); auto_install = true; } else if (!_wcsicmp(argv[i], L"/repair") && i + 1 < argc) { dest = inst_dir = argv[++i]; want_rep = true; } else if (!_wcsicmp(argv[i], L"/update") && i + 1 < argc) { dest = inst_dir = argv[++i]; auto_update = true; } }
     if (_wgetenv(L"TVC_SETUP_TEST")) want_hd = false;
+    { DWORD na = 0, sz = 4; if (RegGetValueW(HKEY_CURRENT_USER, REG, L"NoArp", RRF_RT_REG_DWORD, 0, &na, &sz) == ERROR_SUCCESS) want_arp = !na; }   // keep the choice on update / reinstall
     GdiplusStartupInput gi; ULONG_PTR tok; GdiplusStartup(&tok, &gi, 0);
     { FontFamily ff(L"Bahnschrift"); bool bahn = ff.IsAvailable(); fTitle = new Font(bahn ? L"Bahnschrift" : L"Segoe UI", 76, bahn ? FontStyleBold : FontStyleBold, UnitPixel); }
     fSub = new Font(ui_font(L"Segoe UI", UL()), 18, FontStyleRegular, UnitPixel); fLabel = new Font(ui_font(L"Segoe UI Semibold", UL()), 12, FontStyleRegular, UnitPixel); fText = new Font(ui_font(L"Segoe UI", UL()), 16, FontStyleRegular, UnitPixel);
