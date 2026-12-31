@@ -18,7 +18,7 @@
 02de40943894392c	4e couleur : {48}Tekkaman{49}
 02de7456a75a6aee	L'exercice chasse la colère et la\ntristesse. Tu te sens mieux, non ?
 02f8dc8e1ac2314c	Il faut de tout pour faire un monde. Des\nhéros de tout genre aussi, apparemment.
-030034c570d28f42	 \n \nAccès impossible à la mémoire de la console Wii.\nConsultez le mode d'emploi Wii.
+030034c570d28f42	 \n \nAccès impossible aux données sauvegardées.\nVérifiez le dossier d'installation de TvC Stars.
 038afcc4480a87ed	Vous êtes flippante, vous savez. Y\naura pas de second rendez-vous !
 03ac0fe5fc626ec4	Hé, vous ! C'est dangereux de se\npromener avec deux grandes épées !
 03c1824f61e6d56b	Désolé, je dois filer. À plus tard !
@@ -113,7 +113,7 @@
 104a3ca9143e04ce	Jun le Cygne\n{41}On a enfin gagné... Les armées de Galactor\n ne menaceront plus jamais ce monde.{41}
 1051cfb25e39cf2d	L'icône {48}Yo-Yo{49}\na été ajoutée à vos réglages.
 106c755a769e3159	MegaMan\n{41}Roll sera ravie de voir un\n objet aussi précieux !{41}
-1073f86203bfa049	 \n \nLa mémoire de la console Wii est endommagée.\nConsultez le mode d'emploi Wii.
+1073f86203bfa049	 \n \nLe dossier de sauvegarde est endommagé.\nVérifiez le dossier d'installation de TvC Stars.
 107c8eca2d8fb408	Fiona\n{41}Aaaah !{41}
 1097fe6f3590f5fa	Tu as l'air si triste... Pourquoi te bats-tu ?
 10d57e7a39f68c16	Avec ce niveau, je te confierais\nmême pas mon lycée, alors la Terre...
@@ -222,7 +222,7 @@
 1e53a87699d3808f	L'icône {48}Z-Saber{49}\na été ajoutée à vos réglages.
 1e8d274896a53d42	Jaquette
 1e9f0c67d8c202d5	Tu crois qu'il suffit de cran pour\ngagner ? Reviens un peu sur terre.
-1eb2ca1a40c582ac	 \n \n \nVérification de la mémoire Wii...
+1eb2ca1a40c582ac	 \n \n \nVérification des données sauvegardées...
 1ee89c38149b8503	Ton armure est si faible que je l'écrase comme\ndu raisin ! Voilà pourquoi tu as perdu !
 1f2fd86b710c2bc6	{48}Temple Daigo (cerisiers){49} à voir\ndans la galerie des stages.
 1f3be1ba040c4648	Ken l'Aigle\n{41}Eh bien... C'est... euh... tu vois...{41}
@@ -287,7 +287,7 @@
 29225c1d3c317a3e	Tu es aussi fort qu'un humain peut l'être.\nMais pas assez pour un Neoroider.
 2928e54f68b507ad	Si vous avez une place, appelez-moi !\nHibou, hirondelle ou condor, je fais l'affaire !
 294c7767865633b2	Ton Tekset est de fabrication humaine.\nC'est bien, mais inutile contre les Radam.
-29902f2a5ca33ba9	 \n \nErreur d'accès à la mémoire de la console Wii.\nConsultez le mode d'emploi Wii.
+29902f2a5ca33ba9	 \n \nErreur d'accès aux données sauvegardées.\nVérifiez le dossier d'installation de TvC Stars.
 29aa4feafa43fa91	Quel soulagement de perdre toutes\nses croyances. Comme une peau\nqu'on ôte, couche par couche.
 29adf26b1199b9f9	Aah ! Mon fusil est cassé !? Pourra-t-on\nle réparer pour le prochain combat...?
 29af6117fb05421d	Égalités
@@ -766,7 +766,7 @@
 70754b39ab072f58	Tu ne verras jamais ces serres d'aigle\nfantôme avant qu'elles te déchirent !
 707fb6fe59ec60e2	4e couleur : {48}Jun le Cygne{49}
 708e058e172c354e	... Je sens une brise agréable...\n... venue de tes poings...
-70d7559e85f0ae79	 \n \nLa mémoire de la console Wii est pleine.\nConsultez le mode d'emploi Wii.
+70d7559e85f0ae79	 \n \nEspace libre insuffisant sur votre PC.\nLibérez de la place sur le disque et réessayez.
 70e1b96ba91debcd	Hewie\n{41}Ouaf, ouaaaaaf !{41}
 70f39f84d112381a	Des infos spéciales sur {48}Gold Lightan{49}\ndans la galerie des personnages.
 710f0ac9c633cf3f	Ouah ! Tu es fort, {4801}{1}. Je retire\ncertaines choses que j'ai dites !
@@ -954,7 +954,7 @@
 897ec4ee1dccd0dd	Fiona\n{41}Hein ? Quoi ?{41}
 89825e6dec804724	Tekkaman\n{41}Ne sois pas timide. Tu as\n été géniale. Quel combat !{41}
 8992cc78ee09aef4	Tu vas t'enrhumer avec si... si peu de\nvêtements. Tu n'as pas une veste ?
-8a04ad5a7bae5561	 \n \nLa mémoire de la console Wii est endommagée.\nConsultez le mode d'emploi Wii.
+8a04ad5a7bae5561	 \n \nLe dossier de sauvegarde est endommagé.\nVérifiez le dossier d'installation de TvC Stars.
 8a1fced9d4b38019	On craignait jadis les mousquets.\nCe ne sont plus que bruit et lumière.
 8a33f9536c57eb90	Super ! Le tir au pigeon a fini par servir !
 8a55382466b4b403	{48}Désert en flammes{49} à voir\ndans la galerie des stages.
@@ -1163,7 +1163,7 @@ a6f31544ab5a1989	Yami\n{41}Gyaaargh ! Yaaarghhh...!{41}
 a711ad99345fb613	Centre commercial Willamette
 a72c91b47fb09833	Mon sang bout ! Es-tu de lignée démoniaque !?
 a72cc58560fe068e	La clé de la victoire : connaître les\nforces et faiblesses de l'ennemi.
-a73fb446709e37f6	Espace insuffisant\ndans la mémoire de la console Wii.\nLibérez 1 bloc en déplaçant\ndes données sur une carte SD\nou en les effaçant.
+a73fb446709e37f6	 \n \nEspace libre insuffisant sur votre PC.\nLibérez de la place sur le disque et réessayez.
 a743de50ace93909	Mon art martial ? Je n'en suis\naucun. J'improvise en combattant.
 a77e26102d69ddcf	Si tu répètes tes erreurs, tu n'iras nulle part.
 a781d4725d38290b	{6af}{6b0}:Personnage {6b9}:Défiler {6b8}:Catégorie {67f}:Modèle 3D {6b6}:Retour
@@ -1684,7 +1684,7 @@ ec5478128490d755	La fin de {48}Kaijin no Soki{49}\na été ajoutée à la galeri
 ec57b37f175a66b5	La fin de {48}Viewtiful Joe{49}\na été ajoutée à la galerie.
 ece9c94beba92629	Yatterman-2\n{41}... Euh... Gan-chan ? Tu en penses quoi ?{41}
 ed00f66650628f19	{6af}{6b0}:Personnage {6b9}:Défiler {6b8}:Catégorie {6b6}:Retour
-ed327831f1b74963	 \nEspace insuffisant\ndans la mémoire de la console Wii.\nDéplacez des données sur une carte SD\nou effacez-les dans la gestion\ndes données.
+ed327831f1b74963	 \n \nEspace libre insuffisant sur votre PC.\nLibérez de la place sur le disque et réessayez.
 ed4635c121f6269f	Mes excuses, je n'ai pas de\ntemps à perdre à jouer avec toi.
 ed491cc3bfb4df6d	 \n \n \nDonnées sauvegardées.
 ed5c4b1a73a7939c	Ta volonté devient... des balles ? Ta justice,\ndes flammes...? Quelle est cette... science ?
@@ -1948,3 +1948,6 @@ Sa97d70663a7f66f	RECOMMENCER?
 S413a37fd8828c57	APPUYEZ SUR A
 S9b12ce6d4bc3777	APPUYEZ SUR a
 S6ef72d8e3aea4ef	(JOUEUR)
+ae291167479e6287	L'utilisation du réseau est restreinte.\nVérifiez les réglages de votre PC.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nEspace libre insuffisant sur votre PC.\nLibérez de la place sur le disque et réessayez.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nLe dossier de sauvegarde est endommagé.\nVérifiez le dossier d'installation de TvC Stars.

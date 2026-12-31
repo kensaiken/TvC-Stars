@@ -18,7 +18,7 @@
 02de40943894392c	Cuarta cor: {48}Tekkaman{49}
 02de7456a75a6aee	O exercicio é o mellor contra a ira e a tristeza.\nSeguro que xa te sentes mellor, verdade?
 02f8dc8e1ac2314c	Din que hai xente para todo. Pois\nsupoño que tamén hai heroes para todo.
-030034c570d28f42	 \n \nNon se puido acceder á memoria Wii.\nConsulta o manual da consola.
+030034c570d28f42	 \n \nNon se puido acceder aos datos gardados.\nRevisa o cartafol onde está instalado TvC Stars.
 038afcc4480a87ed	Dás bastante medo, sabes?\nNon haberá unha segunda cita!
 03ac0fe5fc626ec4	Eh, ti! Non sabes que é perigoso ir por\naí con dúas espadas tan grandes?
 03c1824f61e6d56b	Síntoo, colega, teño que marchar. Xa nos veremos!
@@ -113,7 +113,7 @@
 104a3ca9143e04ce	Jun o Cisne\n{41}Por fin gañamos... Os exércitos de Galactor\n non volverán ameazar este mundo.{41}
 1051cfb25e39cf2d	A icona {48}Yo-Yo{49}\nengadiuse aos axustes de xogador.
 106c755a769e3159	MegaMan\n{41}Roll alegrarase de ver algo\n tan valioso coma isto!{41}
-1073f86203bfa049	 \n \nA memoria da consola Wii está danada.\nConsulta o manual da consola.
+1073f86203bfa049	 \n \nO cartafol de datos gardados está danado.\nRevisa o cartafol onde está instalado TvC Stars.
 107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
 1097fe6f3590f5fa	Pareces tan triste... Por que loitas?
 10d57e7a39f68c16	Con esa habilidade non che confiaría\nnin o meu instituto, e menos a Terra.
@@ -222,7 +222,7 @@
 1e53a87699d3808f	A icona {48}Z-Saber{49}\nengadiuse aos axustes de xogador.
 1e8d274896a53d42	Portada
 1e9f0c67d8c202d5	Cres que só fan falta galadas para gañar?\nAlguén necesita poñer os pés na terra.
-1eb2ca1a40c582ac	 \n \n \nComprobando a memoria Wii...
+1eb2ca1a40c582ac	 \n \n \nComprobando os datos gardados...
 1ee89c38149b8503	A túa armadura é tan débil que é como\nesmagar uvas cun martelo! Por iso perdiches!
 1f2fd86b710c2bc6	Mira {48}Templo Daigo (cerdeiras){49}\nna galería de escenarios.
 1f3be1ba040c4648	Ken a Aguia\n{41}Ben... É que... .... eh... .... verás...{41}
@@ -287,7 +287,7 @@
 29225c1d3c317a3e	Es todo o forte que pode ser un humano\nnormal. Non es rival para un Neoroider.
 2928e54f68b507ad	Eh, se vos queda un oco, chamádeme!\nBufo, andoriña ou ata cóndor, eu dou a talla!
 294c7767865633b2	Así que o teu Tekset fixérono humanos. Está\nben, pero contra os Radam non serve de nada.
-29902f2a5ca33ba9	 \n \nErro ao acceder á memoria Wii.\nConsulta o manual da consola.
+29902f2a5ca33ba9	 \n \nErro ao acceder aos datos gardados.\nRevisa o cartafol onde está instalado TvC Stars.
 29aa4feafa43fa91	Debe de ser un alivio verte despoxado das\ntúas crenzas. É como mudar a pel capa a capa.
 29adf26b1199b9f9	Ah! Rompeume o rifle? A ver se mo\narranxan para o próximo combate...
 29af6117fb05421d	Empates
@@ -766,7 +766,7 @@
 70754b39ab072f58	Nin verás vir estas garras de aguia\npantasma antes de que te estraguen!
 707fb6fe59ec60e2	Cuarta cor: {48}Jun o Cisne{49}
 708e058e172c354e	... Sinto unha brisa agradable...\n... que nace dos teus puños...
-70d7559e85f0ae79	 \n \nA memoria da consola Wii está chea.\nConsulta o manual da consola.
+70d7559e85f0ae79	 \n \nNon queda espazo libre no teu PC.\nFai sitio no disco e téntao de novo.
 70e1b96ba91debcd	Hewie\n{41}Guau, guaaaaau!{41}
 70f39f84d112381a	Mira datos especiais de {48}Gold Lightan{49}\nna galería de personaxes.
 710f0ac9c633cf3f	Vaia! Es moi forte, {4801}{1}. Retiro\nalgunhas cousas que dixen de ti!
@@ -954,7 +954,7 @@
 897ec4ee1dccd0dd	Fiona\n{41}Eh? Que?{41}
 89825e6dec804724	Tekkaman\n{41}Non sexas tímida. Estiveches\n xenial. Loitaches de marabilla.{41}
 8992cc78ee09aef4	Vas coller un arrefriado con tan... tan pouca\nroupa. Non tes unha chaqueta ou algo así?
-8a04ad5a7bae5561	 \n \nA memoria da consola Wii está danada.\nConsulta o manual da consola.
+8a04ad5a7bae5561	 \n \nO cartafol de datos gardados está danado.\nRevisa o cartafol onde está instalado TvC Stars.
 8a1fced9d4b38019	Outrora temíanse os mosquetes coma o\nteu, pero hoxe non son máis ca luz e ruído.
 8a33f9536c57eb90	Ben, perfecto! Ao final tanto\ntiro ao prato serviu de algo!
 8a55382466b4b403	Mira {48}Ermo en chamas{49}\nna galería de escenarios.
@@ -1163,7 +1163,7 @@ a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh...!{41}
 a711ad99345fb613	Centro comercial Willamette
 a72c91b47fb09833	Férveme o sangue! Es de liñaxe demoníaca?
 a72cc58560fe068e	A clave da vitoria é coñecer os\npuntos fortes e débiles do inimigo.
-a73fb446709e37f6	Non hai espazo suficiente\nna memoria da consola Wii.\nLibera 1 bloque pasando datos\na unha tarxeta SD\nou borrándoos.
+a73fb446709e37f6	 \n \nNon queda espazo libre no teu PC.\nFai sitio no disco e téntao de novo.
 a743de50ace93909	Que arte marcial uso? Ningún en\nconcreto. Vou improvisando mentres loito.
 a77e26102d69ddcf	Se segues repetindo os teus\nerros, non chegarás a ningures.
 a781d4725d38290b	{6af}{6b0}:Personaxe {6b9}:Mover {6b8}:Categoría {67f}:Modelo 3D {6b6}:Volver
@@ -1683,7 +1683,7 @@ ec5478128490d755	O final de {48}Kaijin no Soki{49}\nengadiuse á galería.
 ec57b37f175a66b5	O final de {48}Viewtiful Joe{49}\nengadiuse á galería.
 ece9c94beba92629	Yatterman-2\n{41}... Eh... Gan-chan? Ti que opinas?{41}
 ed00f66650628f19	{6af}{6b0}:Personaxe {6b9}:Mover {6b8}:Categoría {6b6}:Volver
-ed327831f1b74963	 \nNon hai espazo suficiente\nna memoria da consola Wii.\nPasa datos a unha tarxeta SD\nou bórraos.
+ed327831f1b74963	 \n \nNon queda espazo libre no teu PC.\nFai sitio no disco e téntao de novo.
 ed4635c121f6269f	As miñas desculpas, pero non teño\ntempo que perder xogando contigo.
 ed491cc3bfb4df6d	 \n \n \nDatos gardados.
 ed5c4b1a73a7939c	A túa vontade convértese... en balas?\nSacas lume do teu sentido da xustiza...?\nQue clase de... ciencia é esta?
@@ -1947,3 +1947,6 @@ Sa97d70663a7f66f	REINICIAR?
 S413a37fd8828c57	PREME A
 S9b12ce6d4bc3777	PREME a
 S6ef72d8e3aea4ef	(XOGADOR)
+ae291167479e6287	O uso da rede está restrinxido.\nRevisa a configuración do teu PC.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nNon queda espazo libre no teu PC.\nFai sitio no disco e téntao de novo.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nO cartafol de datos gardados está danado.\nRevisa o cartafol onde está instalado TvC Stars.

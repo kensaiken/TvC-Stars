@@ -180,7 +180,9 @@ static int fs_ioctl(uint32_t cmd,uint32_t in,uint32_t out){char hp[1024];
  fprintf(stderr,"[fs] ioctl %X\n",cmd);return 0;}
 static int fs_ioctlv(uint32_t cmd,uint32_t nin,uint32_t nio,uint32_t vec){char hp[1024];
  uint32_t v0=V(ld32(vec));
- if(cmd==0x04){hpath(hp,(const char*)MP(v0));strcat(hp,"/*");WIN32_FIND_DATAA fd;HANDLE h=FindFirstFileA(hp,&fd);uint32_t n=0,max=nin>1?ld32(V(ld32(vec+8))):0;
+ if(cmd==0x04){hpath(hp,(const char*)MP(v0));
+  {DWORD a=GetFileAttributesA(hp);if(a!=INVALID_FILE_ATTRIBUTES&&!(a&FILE_ATTRIBUTE_DIRECTORY))return -101;}   /* a file: "invalid", not "missing": NANDGetType tells files from folders by it (with -106 the game never saw its own save and asked to create it) */
+  strcat(hp,"/*");WIN32_FIND_DATAA fd;HANDLE h=FindFirstFileA(hp,&fd);uint32_t n=0,max=nin>1?ld32(V(ld32(vec+8))):0;
   uint32_t names=nin>1?V(ld32(vec+8*nin)):0,cnt=V(ld32(vec+8*(nin+nio-1)));char*o=names?(char*)MP(names):0;
   if(h==INVALID_HANDLE_VALUE)return -106;
   do{if(!strcmp(fd.cFileName,".")||!strcmp(fd.cFileName,".."))continue;if(o&&n<max){size_t l=strlen(fd.cFileName);memcpy(o,fd.cFileName,l+1);o+=l+1;}n++;}while(FindNextFileA(h,&fd));

@@ -18,7 +18,7 @@
 02de40943894392c	Quart color: {48}Tekkaman{49}
 02de7456a75a6aee	L'exercici és el millor contra la ira i la\ntristesa. Segur que ja et sents millor, oi?
 02f8dc8e1ac2314c	Diuen que hi ha gent per a tot.\nTambé hi ha herois per a tot.
-030034c570d28f42	 \n \nNo s'ha pogut accedir a la memòria Wii.\nConsulta el manual de la consola.
+030034c570d28f42	 \n \nNo s'ha pogut accedir a les dades desades.\nRevisa la carpeta on hi ha instal·lat TvC Stars.
 038afcc4480a87ed	Fas molta por, saps? Per\ndescomptat no hi haurà segona cita!
 03ac0fe5fc626ec4	Eh, tu! No saps que és perillós anar per\naquí amb dues espases tan grans!?
 03c1824f61e6d56b	Ho sento, col·lega, haig\nd'anar-me'n. Ja ens veurem!
@@ -113,7 +113,7 @@
 104a3ca9143e04ce	Jun el Cigne\n{41}Finalment hem guanyat... Els exèrcits de\n Galactor no tornaran a amenaçar aquest món.{41}
 1051cfb25e39cf2d	La icona {48}Yo-Yo{49}\ns'ha afegit als ajustos de jugador.
 106c755a769e3159	MegaMan\n{41}Roll s'alegrarà de veure una\n cosa tan valuosa com això!{41}
-1073f86203bfa049	 \n \nLa memòria de la consola Wii està malmesa.\nConsulta el manual de la consola.
+1073f86203bfa049	 \n \nLa carpeta de dades desades està malmesa.\nRevisa la carpeta on hi ha instal·lat TvC Stars.
 107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
 1097fe6f3590f5fa	Sembles tan trist... Per què lluites?
 10d57e7a39f68c16	Amb aquesta habilitat no et confiaria\nni el meu institut, i menys la Terra.
@@ -222,7 +222,7 @@
 1e53a87699d3808f	La icona {48}Z-Saber{49}\ns'ha afegit als ajustos de jugador.
 1e8d274896a53d42	Portada
 1e9f0c67d8c202d5	Creus que només fan falta coratge per guanyar?\nAlgú necessita posar els peus a terra.
-1eb2ca1a40c582ac	 \n \n \nComprovant la memòria Wii...
+1eb2ca1a40c582ac	 \n \n \nComprovant les dades desades...
 1ee89c38149b8503	La teva armadura és tan feble que és com aixafar\nraïms amb un martell! Per això has perdut!
 1f2fd86b710c2bc6	Mira {48}Temple Daigo (cirerers){49}\na la galeria d'escenaris.
 1f3be1ba040c4648	Ken l'Àguila\n{41}Molt bé... És que... eh... veuràs...{41}
@@ -287,7 +287,7 @@
 29225c1d3c317a3e	Ets tan fort com pot ser un humà\nnormal. No ets rival per a un Neoroider.
 2928e54f68b507ad	Ep, si us queda un forat, truqueu-me! Mussol,\noreneta o fins i tot còndor, jo dono la talla!
 294c7767865633b2	Així que el teu Tekset el van fer humans. Està\nbé, però contra els Radam no serveix de res.
-29902f2a5ca33ba9	 \n \nError en accedir a la memòria Wii.\nConsulta el manual de la consola.
+29902f2a5ca33ba9	 \n \nError en accedir a les dades desades.\nRevisa la carpeta on hi ha instal·lat TvC Stars.
 29aa4feafa43fa91	Deu ser un alleujament veure't\ndesposseït de les teves creences.\nÉs com canviar la pell capa a capa.
 29adf26b1199b9f9	Ah! Se m'ha trencat el rifle!? A veure si\nm'ho arreglen per al pròxim combat...
 29af6117fb05421d	Empats
@@ -766,7 +766,7 @@
 70754b39ab072f58	Ni veuràs venir aquestes urpes d'àguila\nfantasma abans que et destrossin!
 707fb6fe59ec60e2	Quart color: {48}Jun el Cigne{49}
 708e058e172c354e	... Sento una brisa agradable...\n... que naix dels teus punys...
-70d7559e85f0ae79	 \n \nLa memòria de la consola Wii és plena.\nConsulta el manual de la consola.
+70d7559e85f0ae79	 \n \nNo queda espai lliure al teu PC.\nFes lloc al disc i torna-ho a provar.
 70e1b96ba91debcd	Hewie\n{41}Guau, guaaaaau!{41}
 70f39f84d112381a	Mira dades especials de {48}Gold Lightan{49}\na la galeria de personatges.
 710f0ac9c633cf3f	Vaja! Ets molt fort, {4801}{1}. Retiro\nalgunes coses que vaig dir de tu!
@@ -954,7 +954,7 @@
 897ec4ee1dccd0dd	Fiona\n{41}Eh? Què?{41}
 89825e6dec804724	Tekkaman\n{41}No siguis tímid. Has estat\n genial. Has lluitat de meravella.{41}
 8992cc78ee09aef4	Vas a agafar un refredat amb tan... Poca\nroba. No tens una jaqueta o alguna cosa?
-8a04ad5a7bae5561	 \n \nLa memòria de la consola Wii està malmesa.\nConsulta el manual de la consola.
+8a04ad5a7bae5561	 \n \nLa carpeta de dades desades està malmesa.\nRevisa la carpeta on hi ha instal·lat TvC Stars.
 8a1fced9d4b38019	Abans es temien els mosquets com el teu,\nperò avui no són més que llum i soroll.
 8a33f9536c57eb90	Bé, perfecte! Al final tant tir al\nplat ha servit d'alguna cosa!
 8a55382466b4b403	Mira {48}Erm en flames{49}\na la galeria d'escenaris.
@@ -1163,7 +1163,7 @@ a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh!{41}
 a711ad99345fb613	Centre comercial Willamette
 a72c91b47fb09833	Em bull la sang! Ets de llinatge demoníac!?
 a72cc58560fe068e	La clau de la victòria és conèixer\nels punts forts i febles de l'enemic.
-a73fb446709e37f6	No hi ha prou espai\na la memòria de la consola Wii.\nAllibera 1 bloc passant dades\na una targeta SD\no esborrant-les.
+a73fb446709e37f6	 \n \nNo queda espai lliure al teu PC.\nFes lloc al disc i torna-ho a provar.
 a743de50ace93909	Quin art marcial faig servir? Cap en\nconcret. Vaig improvisant mentre lluito.
 a77e26102d69ddcf	Si segueixes repetint els teus\nerrors, no arribaràs enlloc.
 a781d4725d38290b	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {67f}:Model 3D {6b6}:Torna
@@ -1683,7 +1683,7 @@ ec5478128490d755	El final de {48}Kaijin no Soki{49}\ns'ha afegit a la galeria.
 ec57b37f175a66b5	El final de {48}Viewtiful Joe{49}\ns'ha afegit a la galeria.
 ece9c94beba92629	Yatterman-2\n{41}... Eh... Gan-chan? Tu què opines?{41}
 ed00f66650628f19	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {6b6}:Torna
-ed327831f1b74963	 \nNo hi ha prou espai\na la memòria de la consola Wii.\nPassa dades a una targeta SD\no esborra-les.
+ed327831f1b74963	 \n \nNo queda espai lliure al teu PC.\nFes lloc al disc i torna-ho a provar.
 ed4635c121f6269f	Les meves disculpes, però no tinc\ntemps per perdre jugant amb tu.
 ed491cc3bfb4df6d	 \n \n \nDades desades.
 ed5c4b1a73a7939c	La teva voluntat es converteix... I amb bales?\nTreus foc del teu sentit de la justícia...? Quina\nclasse de... La ciència és això?
@@ -1947,3 +1947,6 @@ Sa97d70663a7f66f	REINICIAR?
 S413a37fd8828c57	PREM A
 S9b12ce6d4bc3777	PREM a
 S6ef72d8e3aea4ef	(JUGADOR)
+ae291167479e6287	L'ús de la xarxa està restringit.\nRevisa la configuració del teu PC.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nNo queda espai lliure al teu PC.\nFes lloc al disc i torna-ho a provar.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nLa carpeta de dades desades està malmesa.\nRevisa la carpeta on hi ha instal·lat TvC Stars.

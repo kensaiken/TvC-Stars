@@ -1,5 +1,5 @@
 /* Translation of the game's own texts (the PAL disc only has English), following the language of the F1 menu.
-   Every message of the game takes its text in f_8013809C; rt_text swaps it for the translated one, found by the hash of the original
+   en.txt only has the few messages that talk about the Wii (also used in Japanese). Every message of the game takes its text in f_8013809C; rt_text swaps it for the translated one, found by the hash of the original
    letters in idiomas/<code>.txt next to tvc.exe (dist/idiomas; hash TAB text, nothing of the original text is stored). The disc files are never touched.
    Accented letters are drawn over the 36 unused cells ('@') of the game's font when it is loaded, from its own plain letters. */
 #include "ppc.h"
@@ -32,7 +32,7 @@ typedef struct{uint64_t h;uint32_t at;unsigned short n;uint32_t src;}Ent;   /* a
 static Ent*ent;static int nent;static unsigned short*pool;static int cur=-2;
 static int by_h(const void*a,const void*b){uint64_t x=((const Ent*)a)->h,y=((const Ent*)b)->h;return x<y?-1:x>y;}
 static uint64_t hash(uint32_t g,int n){uint64_t h=1469598103934665603ull;for(int i=0;i<2*n;i++){h^=ld8(g+i);h*=1099511628211ull;}return h;}
-static void load(int lang){static const char*nm[]={"es","es","","fr","it","de","ja","ca","gl"};free(ent);free(pool);ent=0;pool=0;nent=0;sys_load(0,0);if(lang<0||lang>8||!nm[lang][0])return;
+static void load(int lang){static const char*nm[]={"es","es","en","fr","it","de","en","ca","gl"};free(ent);free(pool);ent=0;pool=0;nent=0;sys_load(0,0);if(lang<0||lang>8||!nm[lang][0])return;
  char p[MAX_PATH+32];GetModuleFileNameA(0,p,MAX_PATH);char*s=strrchr(p,'\\');if(!s)return;sprintf(s+1,"idiomas\\%s.txt",nm[lang]);FILE*f=fopen(p,"rb");if(!f)return;
  fseek(f,0,SEEK_END);long L=ftell(f);fseek(f,0,SEEK_SET);char*b=malloc(L+1);L=(long)fread(b,1,L,f);b[L]=0;fclose(f);int lines=1;for(long i=0;i<L;i++)lines+=b[i]=='\n';
  ent=calloc(lines,sizeof*ent);pool=malloc(2*(L+8));uint32_t at=GBASE+256,q=0;

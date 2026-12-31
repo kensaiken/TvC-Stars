@@ -18,7 +18,7 @@
 02de40943894392c	Quarto colore: {48}Tekkaman{49}
 02de7456a75a6aee	L'esercizio scaccia rabbia e\ntristezza. Ora va meglio, vero?
 02f8dc8e1ac2314c	Il mondo è bello perché è vario.\nE anche gli eroi, a quanto pare.
-030034c570d28f42	 \n \nImpossibile accedere alla memoria Wii.\nConsulta il manuale della console.
+030034c570d28f42	 \n \nImpossibile accedere ai dati salvati.\nControlla la cartella in cui è installato TvC Stars.
 038afcc4480a87ed	Fa davvero paura, sa? Non ci\nsarà un secondo appuntamento!
 03ac0fe5fc626ec4	Ehi, tu! È pericoloso andare\nin giro con due spadoni!
 03c1824f61e6d56b	Scusa, devo scappare. A dopo!
@@ -113,7 +113,7 @@
 104a3ca9143e04ce	Jun il Cigno\n{41}Finalmente ce l'abbiamo fatta... Le armate di\n Galactor non minacceranno più questo mondo.{41}
 1051cfb25e39cf2d	L'icona {48}Yo-Yo{49}\nè ora nelle impostazioni giocatore.
 106c755a769e3159	MegaMan\n{41}Roll sarà felicissima di vedere\n un oggetto così prezioso!{41}
-1073f86203bfa049	 \n \nLa memoria della console Wii è danneggiata.\nConsulta il manuale della console.
+1073f86203bfa049	 \n \nLa cartella dei dati salvati è danneggiata.\nControlla la cartella in cui è installato TvC Stars.
 107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
 1097fe6f3590f5fa	Hai l'aria così triste... Perché combatti?
 10d57e7a39f68c16	Con quel livello non ti affiderei\nla mia scuola, figurati la Terra...
@@ -222,7 +222,7 @@
 1e53a87699d3808f	L'icona {48}Z-Saber{49}\nè ora nelle impostazioni giocatore.
 1e8d274896a53d42	Copertina
 1e9f0c67d8c202d5	Credi che basti il fegato per\nvincere? Torna con i piedi per terra.
-1eb2ca1a40c582ac	 \n \n \nControllo della memoria Wii...
+1eb2ca1a40c582ac	 \n \n \nControllo dei dati salvati...
 1ee89c38149b8503	La tua armatura è così debole che la\nschiaccio come uva! Ecco perché hai perso!
 1f2fd86b710c2bc6	Guarda {48}Tempio Daigo (ciliegi){49}\nnella galleria degli stage.
 1f3be1ba040c4648	Ken l'Aquila\n{41}Beh... È... ehm... vedi...{41}
@@ -287,7 +287,7 @@
 29225c1d3c317a3e	Sei forte quanto può esserlo un umano.\nMa non basta contro un Neoroider.
 2928e54f68b507ad	Se avete un posto libero, chiamatemi!\nGufo, rondine o condor, mi va bene tutto!
 294c7767865633b2	Il tuo Tekset è opera dell'uomo. Va\nbene, ma è inutile contro i Radam.
-29902f2a5ca33ba9	 \n \nErrore di accesso alla memoria Wii.\nConsulta il manuale della console.
+29902f2a5ca33ba9	 \n \nErrore durante l'accesso ai dati salvati.\nControlla la cartella in cui è installato TvC Stars.
 29aa4feafa43fa91	Che sollievo perdere ogni convinzione.\nCome togliersi la pelle, strato dopo strato.
 29adf26b1199b9f9	Aah! Il fucile si è rotto!? Si potrà\nriparare per il prossimo scontro...?
 29af6117fb05421d	Pareggi
@@ -766,7 +766,7 @@
 70754b39ab072f58	Non vedrai questi artigli d'aquila\nfantasma finché non ti squarceranno!
 707fb6fe59ec60e2	Quarto colore: {48}Jun il Cigno{49}
 708e058e172c354e	... Sento una brezza gradevole...\n... nata dai tuoi pugni...
-70d7559e85f0ae79	 \n \nLa memoria della console Wii è piena.\nConsulta il manuale della console.
+70d7559e85f0ae79	 \n \nSpazio libero insufficiente sul PC.\nLibera spazio sul disco e riprova.
 70e1b96ba91debcd	Hewie\n{41}Bau, baaaaau!{41}
 70f39f84d112381a	Informazioni speciali su {48}Gold Lightan{49}\nnella galleria dei personaggi.
 710f0ac9c633cf3f	Uau! Sei forte, {4801}{1}. Ritiro alcune cose che ho detto!
@@ -954,7 +954,7 @@
 897ec4ee1dccd0dd	Fiona\n{41}Eh? Cosa?{41}
 89825e6dec804724	Tekkaman\n{41}Non essere timida. Sei\n stata grande. Che battaglia!{41}
 8992cc78ee09aef4	Ti raffredderai con così... così\npochi vestiti. Non hai una giacca?
-8a04ad5a7bae5561	 \n \nLa memoria della console Wii è danneggiata.\nConsulta il manuale della console.
+8a04ad5a7bae5561	 \n \nLa cartella dei dati salvati è danneggiata.\nControlla la cartella in cui è installato TvC Stars.
 8a1fced9d4b38019	Un tempo si temevano i moschetti.\nOra sono solo luce e rumore.
 8a33f9536c57eb90	Evviva! Il tiro al piattello è servito a qualcosa!
 8a55382466b4b403	Guarda {48}Landa in fiamme{49}\nnella galleria degli stage.
@@ -1163,7 +1163,7 @@ a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh...!{41}
 a711ad99345fb613	Centro commerciale Willamette
 a72c91b47fb09833	Mi ribolle il sangue! Sei di stirpe demoniaca!?
 a72cc58560fe068e	La chiave della vittoria: conoscere\nforze e debolezze del nemico.
-a73fb446709e37f6	Spazio insufficiente\nnella memoria della console Wii.\nLibera 1 blocco spostando i dati\nsu una SD Card\no eliminandoli.
+a73fb446709e37f6	 \n \nSpazio libero insufficiente sul PC.\nLibera spazio sul disco e riprova.
 a743de50ace93909	La mia arte marziale? Non ne seguo\nnessuna. Improvviso mentre combatto.
 a77e26102d69ddcf	Se ripeti gli stessi errori, non\nandrai da nessuna parte.
 a781d4725d38290b	{6af}{6b0}:Personaggio {6b9}:Scorri {6b8}:Categoria {67f}:Modello 3D {6b6}:Indietro
@@ -1683,7 +1683,7 @@ ec5478128490d755	Il finale di {48}Kaijin no Soki{49}\nè stato aggiunto alla gal
 ec57b37f175a66b5	Il finale di {48}Viewtiful Joe{49}\nè stato aggiunto alla galleria.
 ece9c94beba92629	Yatterman-2\n{41}... Ehm... Gan-chan? Che ne pensi?{41}
 ed00f66650628f19	{6af}{6b0}:Personaggio {6b9}:Scorri {6b8}:Categoria {6b6}:Indietro
-ed327831f1b74963	 \nSpazio insufficiente\nnella memoria della console Wii.\nSposta i dati su una SD Card\no eliminali.
+ed327831f1b74963	 \n \nSpazio libero insufficiente sul PC.\nLibera spazio sul disco e riprova.
 ed4635c121f6269f	Le mie scuse, non ho tempo\nda perdere a giocare con te.
 ed491cc3bfb4df6d	 \n \n \nDati salvati.
 ed5c4b1a73a7939c	La tua volontà diventa... proiettili? La tua\ngiustizia, fiamme...? Che... scienza è questa?
@@ -1947,3 +1947,6 @@ Sa97d70663a7f66f	RICOMINCIARE?
 S413a37fd8828c57	PREMI A
 S9b12ce6d4bc3777	PREMI a
 S6ef72d8e3aea4ef	(GIOCAT.)
+ae291167479e6287	L'uso della rete è limitato.\nControlla le impostazioni del PC.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nSpazio libero insufficiente sul PC.\nLibera spazio sul disco e riprova.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nLa cartella dei dati salvati è danneggiata.\nControlla la cartella in cui è installato TvC Stars.

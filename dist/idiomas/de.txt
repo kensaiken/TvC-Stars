@@ -18,7 +18,7 @@
 02de40943894392c	4. Farbe: {48}Tekkaman{49}
 02de7456a75a6aee	Bewegung vertreibt Wut und\nTrauer. Geht's dir jetzt besser?
 02f8dc8e1ac2314c	Es gibt eben solche und solche.\nDas gilt wohl auch für Helden.
-030034c570d28f42	 \n \nKein Zugriff auf den Wii-Systemspeicher.\nSiehe Wii-Bedienungsanleitung.
+030034c570d28f42	 \n \nKein Zugriff auf die Speicherdaten.\nPrüfe den Ordner, in dem TvC Stars installiert ist.
 038afcc4480a87ed	Du bist echt gruselig, weißt du\ndas? Ein zweites Date gibt's nicht!
 03ac0fe5fc626ec4	Hey, du! Es ist gefährlich, mit zwei\ngroßen Schwertern herumzulaufen!
 03c1824f61e6d56b	Sorry, ich muss los. Bis dann!
@@ -113,7 +113,7 @@
 104a3ca9143e04ce	Jun der Schwan\n{41}Endlich haben wir es geschafft... Galactors\n Armeen bedrohen diese Welt nie wieder.{41}
 1051cfb25e39cf2d	Das Symbol {48}Yo-Yo{49}\nist jetzt in den Spieleroptionen.
 106c755a769e3159	MegaMan\n{41}Roll wird sich über so ein\n wertvolles Stück riesig freuen!{41}
-1073f86203bfa049	 \n \nDer Wii-Systemspeicher ist beschädigt.\nSiehe Wii-Bedienungsanleitung.
+1073f86203bfa049	 \n \nDer Ordner mit den Speicherdaten ist beschädigt.\nPrüfe den Ordner, in dem TvC Stars installiert ist.
 107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
 1097fe6f3590f5fa	Du siehst so traurig aus... Warum kämpfst du?
 10d57e7a39f68c16	Bei dem Niveau würd ich dir nicht mal meine\nSchule anvertrauen, geschweige denn die Erde...
@@ -222,7 +222,7 @@
 1e53a87699d3808f	Das Symbol {48}Z-Saber{49}\nist jetzt in den Spieleroptionen.
 1e8d274896a53d42	Packungsmotiv
 1e9f0c67d8c202d5	Glaubst du, Mumm allein reicht zum\nSieg? Komm auf den Boden zurück.
-1eb2ca1a40c582ac	 \n \n \nWii-Speicher wird geprüft...
+1eb2ca1a40c582ac	 \n \n \nSpeicherdaten werden überprüft...
 1ee89c38149b8503	Deine Rüstung zerdrücke ich wie\neine Traube! Darum hast du verloren!
 1f2fd86b710c2bc6	Sieh dir {48}Daigo-Tempel (Kirschblüte){49}\nin der Stage-Galerie an.
 1f3be1ba040c4648	Ken der Adler\n{41}Na ja... Es ist... äh... weißt du...{41}
@@ -287,7 +287,7 @@
 29225c1d3c317a3e	Du bist so stark, wie ein Mensch sein kann.\nGegen einen Neoroider reicht das nicht.
 2928e54f68b507ad	Habt ihr einen Platz frei, ruft mich! Eule,\nSchwalbe oder Kondor, ich mach alles!
 294c7767865633b2	Dein Tekset ist Menschenwerk. Nicht\nschlecht, aber gegen die Radam nutzlos.
-29902f2a5ca33ba9	 \n \nFehler beim Zugriff auf den Wii-Speicher.\nSiehe Wii-Bedienungsanleitung.
+29902f2a5ca33ba9	 \n \nFehler beim Zugriff auf die Speicherdaten.\nPrüfe den Ordner, in dem TvC Stars installiert ist.
 29aa4feafa43fa91	Wie befreiend, allen Glauben zu verlieren. Wie\nHaut, die man Schicht für Schicht ablegt.
 29adf26b1199b9f9	Aah! Mein Gewehr ist kaputt!? Ist es\nbis zum nächsten Kampf repariert...?
 29af6117fb05421d	Unentschieden
@@ -766,7 +766,7 @@
 70754b39ab072f58	Diese Phantomadlerkrallen siehst\ndu erst, wenn sie dich zerreißen!
 707fb6fe59ec60e2	4. Farbe: {48}Jun der Schwan{49}
 708e058e172c354e	... Ich spüre eine sanfte\nBrise... ... aus deinen Fäusten...
-70d7559e85f0ae79	 \n \nDer Wii-Systemspeicher ist voll.\nSiehe Wii-Bedienungsanleitung.
+70d7559e85f0ae79	 \n \nNicht genug freier Speicher auf deinem PC.\nSchaffe Platz und versuche es erneut.
 70e1b96ba91debcd	Hewie\n{41}Wuff, wuuuuuff!{41}
 70f39f84d112381a	Besondere Infos zu {48}Gold Lightan{49}\nin der Figurengalerie.
 710f0ac9c633cf3f	Wow! Du bist stark, {4801}{1}. Ich\nnehme ein paar Dinge zurück!
@@ -954,7 +954,7 @@
 897ec4ee1dccd0dd	Fiona\n{41}Hä? Was?{41}
 89825e6dec804724	Tekkaman\n{41}Nicht so schüchtern. Du\n warst toll. Was für ein Kampf!{41}
 8992cc78ee09aef4	Du erkältest dich noch mit so... so\nwenig an. Hast du keine Jacke?
-8a04ad5a7bae5561	 \n \nDer Wii-Systemspeicher ist beschädigt.\nSiehe Wii-Bedienungsanleitung.
+8a04ad5a7bae5561	 \n \nDer Ordner mit den Speicherdaten ist beschädigt.\nPrüfe den Ordner, in dem TvC Stars installiert ist.
 8a1fced9d4b38019	Einst fürchtete man Musketen.\nHeute sind sie nur Licht und Lärm.
 8a33f9536c57eb90	Juhu! Das Tontaubenschießen\nwar doch zu was gut!
 8a55382466b4b403	Sieh dir {48}Brennendes Ödland{49}\nin der Stage-Galerie an.
@@ -1163,7 +1163,7 @@ a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh...!{41}
 a711ad99345fb613	Willamette-Einkaufszentrum
 a72c91b47fb09833	Mein Blut kocht! Bist du von\ndämonischer Abstammung!?
 a72cc58560fe068e	Der Schlüssel zum Sieg: Stärken und\nSchwächen des Feindes kennen.
-a73fb446709e37f6	Nicht genug freier Platz\nim Wii-Systemspeicher.\nSchaffe 1 freien Block:\nVerschiebe Daten auf eine SD Card\noder lösche sie.
+a73fb446709e37f6	 \n \nNicht genug freier Speicher auf deinem PC.\nSchaffe Platz und versuche es erneut.
 a743de50ace93909	Meine Kampfkunst? Ich folge keiner.\nIch improvisiere beim Kämpfen.
 a77e26102d69ddcf	Wer seine Fehler wiederholt, kommt nirgendwohin.
 a781d4725d38290b	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {67f}:3D-Modell {6b6}:Zurück
@@ -1683,7 +1683,7 @@ ec5478128490d755	Das Ende von {48}Kaijin no Soki{49}\nist jetzt in der Galerie.
 ec57b37f175a66b5	Das Ende von {48}Viewtiful Joe{49}\nist jetzt in der Galerie.
 ece9c94beba92629	Yatterman-2\n{41}... Äh... Gan-chan? Was meinst du?{41}
 ed00f66650628f19	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {6b6}:Zurück
-ed327831f1b74963	 \nNicht genug freier Platz\nim Wii-Systemspeicher.\nVerschiebe Daten auf eine SD Card\noder lösche sie.
+ed327831f1b74963	 \n \nNicht genug freier Speicher auf deinem PC.\nSchaffe Platz und versuche es erneut.
 ed4635c121f6269f	Verzeih, ich habe keine Zeit für Spiele mit dir.
 ed491cc3bfb4df6d	 \n \n \nDaten gespeichert.
 ed5c4b1a73a7939c	Dein Wille wird... zu Kugeln? Deine Gerechtigkeit\nzu Flammen...? Was ist das für... Wissenschaft?
@@ -1947,3 +1947,6 @@ Sa97d70663a7f66f	NEU STARTEN?
 S413a37fd8828c57	A DRÜCKEN
 S9b12ce6d4bc3777	a DRÜCKEN
 S6ef72d8e3aea4ef	(SPIELER)
+ae291167479e6287	Die Nutzung des Netzwerks ist eingeschränkt.\nPrüfe die Einstellungen deines PCs.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nNicht genug freier Speicher auf deinem PC.\nSchaffe Platz und versuche es erneut.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nDer Ordner mit den Speicherdaten ist beschädigt.\nPrüfe den Ordner, in dem TvC Stars installiert ist.

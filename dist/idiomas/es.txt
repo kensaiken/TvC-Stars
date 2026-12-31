@@ -20,7 +20,7 @@
 02de40943894392c	Cuarto color: {48}Tekkaman{49}
 02de7456a75a6aee	El ejercicio es lo mejor contra la ira y la tristeza.\nSeguro que ya te sientes mejor, ¿verdad?
 02f8dc8e1ac2314c	Dicen que hay gente para todo. Pues\nsupongo que también hay héroes para todo.
-030034c570d28f42	 \n \nNo se pudo acceder a la memoria de la consola Wii.\nConsulta el manual de la consola.
+030034c570d28f42	 \n \nNo se pudo acceder a los datos guardados.\nRevisa la carpeta donde está instalado TvC Stars.
 038afcc4480a87ed	Das bastante miedo, ¿sabes?\n¡Desde luego no habrá segunda cita!
 03ac0fe5fc626ec4	¡Eh, tú! ¿¡No sabes que es peligroso ir\npor ahí con dos espadas tan grandes!?
 03c1824f61e6d56b	Lo siento, colega, tengo\nque irme. ¡Ya nos veremos!
@@ -120,7 +120,7 @@
 104a3ca9143e04ce	Jun el Cisne\n{41}Por fin hemos ganado... Los ejércitos de\n Galactor no volverán a amenazar este mundo.{41}
 1051cfb25e39cf2d	El icono {48}Yo-Yo{49}\nse ha añadido a los ajustes de jugador.
 106c755a769e3159	MegaMan\n{41}¡Roll se alegrará de ver algo\n tan valioso como esto!{41}
-1073f86203bfa049	 \n \nLa memoria de la consola Wii está dañada.\nConsulta el manual de la consola.
+1073f86203bfa049	 \n \nLa carpeta de datos guardados está dañada.\nRevisa la carpeta donde está instalado TvC Stars.
 107c8eca2d8fb408	Fiona\n{41}¡Aaaah!{41}
 1097fe6f3590f5fa	Pareces tan triste... ¿Por qué luchas?
 10d57e7a39f68c16	Con esa habilidad no te confiaría\nni mi instituto, y menos la Tierra.
@@ -134,7 +134,7 @@
 11513d54c6f2f7a0	¿Esa es tu ropa de trabajo? Pobrecita.\nCreía que solo tenías un gusto raro.
 1169c1d09369fbf2	{4a01}{1}\n{4701}{1} \n{32}¡Brrrum, brrrum! ¡Crac!{32}\n
 11702bc9d45bdfb7	Vídeo de apertura 2
-11be5653dbfc29cc	No se puede usar la Conexión Wi-Fi\nde Nintendo porque no se puede guardar\nen la memoria de la consola Wii.
+11be5653dbfc29cc	No se puede usar la Conexión Wi-Fi\nde Nintendo porque no se puede guardar\nen tu PC.
 11c297a6c35486c9	Me ofende que creas que esos ataques\ntan flojos pueden herir a Tekkaman Blade.
 11dd76bf02cd69ef	??\n{41}Grr... ¡Eh! ¿¡Estás bien!?{41}
 11e5109e15693c02	¿Por qué a los críos de hoy solo les interesa\nluchar por la justicia? ¡Me dan arcadas!
@@ -234,7 +234,7 @@
 1e53a87699d3808f	El icono {48}Z-Saber{49}\nse ha añadido a los ajustes de jugador.
 1e8d274896a53d42	Portada
 1e9f0c67d8c202d5	¿Crees que solo hacen falta agallas para ganar?\nAlguien necesita poner los pies en la tierra.
-1eb2ca1a40c582ac	 \n \n \nComprobando la memoria de la consola Wii...
+1eb2ca1a40c582ac	 \n \n \nComprobando los datos guardados...
 1ee89c38149b8503	¡Tu armadura es tan débil que es como aplastar\nuvas con un martillo! ¡Por eso has perdido!
 1f2fd86b710c2bc6	Mira {48}Templo Daigo (cerezos){49}\nen la galería de escenarios.
 1f3be1ba040c4648	Ken el Águila\n{41}Bueno... Es que... eh... verás...{41}
@@ -305,7 +305,7 @@
 29225c1d3c317a3e	Eres todo lo fuerte que puede ser un humano\nnormal. No eres rival para un Neoroider.
 2928e54f68b507ad	¡Eh, si os queda un hueco, llamadme! ¡Búho,\ngolondrina o hasta cóndor, yo doy la talla!
 294c7767865633b2	Así que tu Tekset lo hicieron humanos. Está\nbien, pero contra los Radam no sirve de nada.
-29902f2a5ca33ba9	 \n \nError al acceder a la memoria de la consola Wii.\nConsulta el manual de la consola.
+29902f2a5ca33ba9	 \n \nError al acceder a los datos guardados.\nRevisa la carpeta donde está instalado TvC Stars.
 29aa4feafa43fa91	Debe de ser un alivio verte despojado de tus\ncreencias. Es como mudar la piel capa a capa.
 29adf26b1199b9f9	¡Ah! ¿¡Se me ha roto el rifle!? A ver si me\nlo arreglan para el próximo combate...
 29af6117fb05421d	Empates
@@ -486,7 +486,7 @@
 457d57af903ac2ba	Yatterman{3c}1\n{41}¡Si alguna vez estás en\n apuros, yo iré a salvarte!{41}
 45b8d9989f40602e	... Nunca había visto un demonio así...\n... El mal adopta muchas formas...
 45e1c52b9056e830	Cuarto color: {48}Batsu{49}
-45e9cde6126aa080	código de error:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nLa memoria de la consola Wii está dañada.\nConsulta el manual de la consola.
+45e9cde6126aa080	código de error:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nLa carpeta de datos guardados está dañada.\nRevisa la carpeta donde está instalado TvC Stars.
 460073c776fee337	Boyacky\n{41}¡Oh, sí! ¡Estoy segurísimo! ¡Hace\n un momento recibía aquí mismo\n la señal de la Piedra Calavera!{41}
 46108ef35067254f	Puedes elegir el tercer color de\n{48}Doronjo{49} en la selección de personaje.
 4632c90613911bbd	¿Un mundo donde humanos y robots\nvivan en armonía? Me cuesta creerlo...
@@ -683,7 +683,7 @@
 5e70e92131c9cc78	{4a01}{1}\nJun y sus amigos volvieron a su mundo.\nAl llegar, atacaron la fortaleza principal\nde Galactor y la aplastaron por completo.\n
 5e861d51a9251ff8	Si solo has venido a vengarte...\nPues bien, ¡te detendré!
 5e92fb29e5c83949	Bilstein Fantasma\n{41}Gyooor... ¡Aaaaaaggh...!{41}
-5f3c013681ec2470	No se puede usar la Conexión Wi-Fi\nde Nintendo porque no se puede guardar\nen la memoria de la consola Wii.
+5f3c013681ec2470	No se puede usar la Conexión Wi-Fi\nde Nintendo porque no se puede guardar\nen tu PC.
 5f3d9aa375ae0720	¡Así tiene que ser una heroína! ¿Le\ncambias el sitio a Silvia? ...¿No? Jo.
 5f42656c7a6d3538	Cuarto color: {48}Joe el Cóndor{49}
 5f5e1ad722cd50ed	Lucha contra la máquina\ny vence al jefe final para ver\nun final especial.
@@ -808,7 +808,7 @@
 70754b39ab072f58	¡Ni verás venir estas garras de águila\nfantasma antes de que te destrocen!
 707fb6fe59ec60e2	Cuarto color: {48}Jun el Cisne{49}
 708e058e172c354e	... Siento una brisa agradable...\n... que nace de tus puños...
-70d7559e85f0ae79	 \n \nNo queda espacio en la memoria de la consola Wii.\nConsulta el manual de la consola.
+70d7559e85f0ae79	 \n \nNo queda espacio libre en tu PC.\nHaz sitio en el disco y vuelve a intentarlo.
 70e1b96ba91debcd	Hewie\n{41}¡Guau, guaaaaau!{41}
 70f39f84d112381a	Mira datos especiales de {48}Gold Lightan{49}\nen la galería de personajes.
 710f0ac9c633cf3f	¡Vaya! Eres muy fuerte, {4801}{1}. ¡Retiro\nalgunas cosas que dije de ti!
@@ -1003,7 +1003,7 @@
 89825e6dec804724	Tekkaman\n{41}No seas tímida. Has estado\n genial. Has luchado de maravilla.{41}
 8992cc78ee09aef4	Vas a coger un resfriado con tan... tan poca\nropa. ¿No tienes una chaqueta o algo?
 89fb942164a37a87	Jugador registrado\nen tu lista de rivales.
-8a04ad5a7bae5561	 \n \nLa memoria de la consola Wii está dañada.\nConsulta el manual de la consola.
+8a04ad5a7bae5561	 \n \nLa carpeta de datos guardados está dañada.\nRevisa la carpeta donde está instalado TvC Stars.
 8a1fced9d4b38019	Antaño se temían los mosquetes como el\ntuyo, pero hoy no son más que luz y ruido.
 8a33f9536c57eb90	¡Bien, perfecto! ¡Al final tanto\ntiro al plato ha servido de algo!
 8a55382466b4b403	Mira {48}Páramo en llamas{49}\nen la galería de escenarios.
@@ -1223,7 +1223,7 @@ a6f31544ab5a1989	Yami\n{41}¡Gyaaargh! ¡Yaaarghhh...!{41}
 a711ad99345fb613	Centro comercial Willamette
 a72c91b47fb09833	¡Me hierve la sangre! ¿¡Eres de linaje demoníaco!?
 a72cc58560fe068e	La clave de la victoria es conocer los\npuntos fuertes y débiles del enemigo.
-a73fb446709e37f6	No hay espacio suficiente\nen la memoria de la consola Wii.\nLibera 1 bloque pasando datos\na una tarjeta SD o borrándolos\nen la pantalla de gestión de datos.
+a73fb446709e37f6	 \n \nNo queda espacio libre en tu PC.\nHaz sitio en el disco y vuelve a intentarlo.
 a743de50ace93909	¿Qué arte marcial uso? Ninguno en\nconcreto. Voy improvisando mientras lucho.
 a77e26102d69ddcf	Si sigues repitiendo tus errores,\nno llegarás a ninguna parte.
 a781d4725d38290b	{6af}{6b0}:Personaje {6b9}:Mover {6b8}:Categoría {67f}:Ver modelo 3D {6b6}:Volver
@@ -1281,7 +1281,7 @@ ad16e490900e6540	Cuarto color: {48}Ken el Águila{49}
 ad49ed58fda162bf	¡Descansa de los combates\ny pégate unos tiros!
 ad5fd89422c42a9c	... Esta ciudad ya tiene protector...\n... No necesito tu ayuda...
 ad999b79e9e96038	Como siempre, tu técnica es asombrosa.\nMe alegra que sigas entrenando.
-ae291167479e6287	El uso de la red está restringido.\nRevisa el control parental\nen las opciones de Wii.
+ae291167479e6287	El uso de la red está restringido.\nRevisa la configuración de tu PC.
 ae2bc8eb482fa845	Lo siento, pero no puedo perder. ¡Si no\nvuelvo a excavar, nos arruinaremos!
 ae48ba5460d9b1ce	No puedes contenerte en pleno\ncombate. Recuerda esa regla, {4801}{1}.
 ae7104a19922be8b	{41}Grrr... ¡¡Graaargh!!{41}
@@ -1547,7 +1547,7 @@ cc681de203bee3bd	¡Creía que era una lanza normal, pero vaya\nsi corta! ¡Un go
 cc9e386804f26c52	El tercer color de {48}Ken el Águila{49}\nya está a la venta en la tienda.
 ccb46658a0597771	...Es la técnica de compresión de energía de tipo\nProcyon, que aún no... ...¿¡Eh!? ¡N-N-Nada, nada!
 ccbfe2efd3d93226	Washinkyo, Amehon
-ccd667d3738dbfcb	código de error:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nNo hay espacio suficiente en la memoria de la consola Wii.\nApaga la consola o vuelve al menú de Wii.
+ccd667d3738dbfcb	código de error:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nNo queda espacio libre en tu PC.\nHaz sitio en el disco y vuelve a intentarlo.
 cceb0a659376c260	Jessie\n{41}Lo gracioso es que pareces uno\n de ellos. Y dime, señor fotógrafo,\n ¿ya tiene título esa foto?{41}
 cd092efe7c1519d2	¡Es la primera vez que veo un ataque así!\nEste mundo nunca deja de sorprenderme.
 cd0a48fc14a62d07	Saki\n{41}¡Oh... eh... Gracias, Jun!{41}
@@ -1783,7 +1783,7 @@ ec5478128490d755	El final de {48}Kaijin no Soki{49}\nse ha añadido a la galerí
 ec57b37f175a66b5	El final de {48}Viewtiful Joe{49}\nse ha añadido a la galería.
 ece9c94beba92629	Yatterman-2\n{41}... Eh... ¿Gan-chan? ¿Tú qué opinas?{41}
 ed00f66650628f19	{6af}{6b0}:Personaje {6b9}:Mover {6b8}:Categoría {6b6}:Volver
-ed327831f1b74963	 \nNo hay espacio suficiente\nen la memoria de la consola Wii.\nPasa datos a una tarjeta SD\no bórralos en la pantalla\nde gestión de datos.
+ed327831f1b74963	 \n \nNo queda espacio libre en tu PC.\nHaz sitio en el disco y vuelve a intentarlo.
 ed4635c121f6269f	Mis disculpas, pero no tengo\ntiempo que perder jugando contigo.
 ed491cc3bfb4df6d	 \n \n \nDatos guardados.
 ed5c4b1a73a7939c	¿Tu voluntad se convierte... en balas?\n¿Sacas fuego de tu sentido de la justicia...?\n¿Qué clase de... ciencia es esta?

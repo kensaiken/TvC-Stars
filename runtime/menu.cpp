@@ -232,7 +232,7 @@ bool host_menu_bitmap(const MenuPage& pg, int w, int h, uint32_t* out) {
 // ------------------------------------------------------------------ logic
 extern "C" {
 extern "C" int cfg_unlock_all, g_net; extern "C" void rt_unlock_all(int);
-extern int cfg_renderer, cfg_scale, cfg_fullscreen, cfg_widescreen, cfg_lang, cfg_vsync, cfg_aniso, cfg_msaa, cfg_outline, cfg_p2, cfg_filter, cfg_sharp, cfg_hires, cfg_padicons, cfg_bso, cfg_texup;
+extern int cfg_renderer, cfg_scale, cfg_fullscreen, cfg_widescreen, cfg_lang, cfg_vsync, cfg_aniso, cfg_msaa, cfg_outline, cfg_p2, cfg_filter, cfg_sharp, cfg_hires, cfg_padicons, cfg_bso, cfg_texup, cfg_softsh;
 void cfg_set(const char* k, int v);
 int si_cfg(const char*, const char*);
 void r_set_fullscreen(int on);
@@ -241,9 +241,9 @@ int r_scale_auto(void);
 int r_is_fullscreen(void);
 int si_map_step(void); int si_mapped(int); void si_map_cmd(int); void si_map_start(int); void si_map_name(int, char*); unsigned si_menu_bits(int, int*);
 }
-enum { oScale, oFull, oAspect, oVsync, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oLang, oP2, oJoy1, oJoy2, oIcons, oApply, oQuit, oRenderer, oBso, oUiLang, oUnlock, oTexUp, oCount };
-static const int kOrder[] = {oScale, oFull, oAspect, oVsync, oRenderer, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oTexUp, oBso, oP2, oJoy1, oJoy2, oIcons, oUnlock, oUiLang, oApply, oQuit};
-static const int kTabStart[] = {0, 4, 12, 18};   // oLang is not listed: the PAL disc only has English text
+enum { oScale, oFull, oAspect, oVsync, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oLang, oP2, oJoy1, oJoy2, oIcons, oApply, oQuit, oRenderer, oBso, oUiLang, oUnlock, oTexUp, oShadows, oCount };
+static const int kOrder[] = {oScale, oFull, oAspect, oVsync, oRenderer, oMsaa, oAniso, oFilter, oSharp, oOutline, oHires, oTexUp, oShadows, oBso, oP2, oJoy1, oJoy2, oIcons, oUnlock, oUiLang, oApply, oQuit};
+static const int kTabStart[] = {0, 4, 13, 19};   // oLang is not listed: the PAL disc only has English text
 static const wchar_t* const kTabs[] = {L"Pantalla", L"Gráficos", L"Juego", L"Sistema"};
 static bool is_action(int id) { return id == oApply || id == oQuit || id == oJoy1 || id == oJoy2; }   // buttons; every other row is a setting
 static const int kTabs_n = 4, kCount = int(sizeof kOrder / sizeof kOrder[0]);
@@ -259,7 +259,7 @@ static int* var(int id) {
     switch (id) {
     case oScale: return &cfg_scale; case oAspect: return &cfg_widescreen; case oVsync: return &cfg_vsync; case oMsaa: return &cfg_msaa; case oRenderer: return &cfg_renderer;
     case oAniso: return &cfg_aniso; case oFilter: return &cfg_filter; case oSharp: return &cfg_sharp; case oOutline: return &cfg_outline;
-    case oHires: return &cfg_hires; case oTexUp: return &cfg_texup; case oLang: return &cfg_lang; case oP2: return &cfg_p2; case oIcons: return &cfg_padicons; case oBso: return &cfg_bso; case oUiLang: return &cfg_ui_lang; case oUnlock: return &cfg_unlock_all;
+    case oHires: return &cfg_hires; case oTexUp: return &cfg_texup; case oShadows: return &cfg_softsh; case oLang: return &cfg_lang; case oP2: return &cfg_p2; case oIcons: return &cfg_padicons; case oBso: return &cfg_bso; case oUiLang: return &cfg_ui_lang; case oUnlock: return &cfg_unlock_all;
     }
     return nullptr;
 }
@@ -289,6 +289,7 @@ static void change(int id, int d) {
     case oOutline: cfg_outline = step(outl, 9, cfg_outline, d); cfg_set("outline", cfg_outline); break;
     case oHires: cfg_hires = !cfg_hires; cfg_set("hires", cfg_hires); break;
     case oTexUp: cfg_texup = !cfg_texup; cfg_set("texup", cfg_texup); break;
+    case oShadows: cfg_softsh = !cfg_softsh; cfg_set("shadows", cfg_softsh); break;
     case oLang: cfg_lang = step(langs, 5, cfg_lang, d); cfg_set("language", cfg_lang); break;
     case oP2: cfg_p2 = !cfg_p2; cfg_set("p2", cfg_p2); break;
     case oUnlock: if (g_net) break; cfg_unlock_all = !cfg_unlock_all; cfg_set("unlock_all", cfg_unlock_all); rt_unlock_all(cfg_unlock_all); break;
@@ -326,7 +327,7 @@ static const wchar_t* value_of(int id) {
 static const wchar_t* label_of(int id) {
     static const wchar_t* L_[] = {L"Resolución interna", L"Pantalla completa (sin bordes)", L"Formato de imagen", L"Sincronización vertical", L"Antialiasing", L"Filtrado anisotrópico",
         L"Filtro de pantalla", L"Intensidad de nitidez", L"Grosor del contorno", L"Texturas HD", L"Idioma", L"Jugador 2", L"Configurar mando J1", L"Configurar mando J2",
-        L"Iconos de botones", L"Aplicar cambios", L"Salir del juego", L"Motor gráfico", L"Banda sonora", L"Idioma del menú", L"Desbloquear todo", L"Suavizar texturas"};
+        L"Iconos de botones", L"Aplicar cambios", L"Salir del juego", L"Motor gráfico", L"Banda sonora", L"Idioma del menú", L"Desbloquear todo", L"Suavizar texturas", L"Sombras suaves"};
     return T(L_[id]);
 }
 static const wchar_t* help_of(int id) {
@@ -352,7 +353,8 @@ static const wchar_t* help_of(int id) {
         L"Música de los escenarios: la europea o la original japonesa (Cross Generation of Heroes). La japonesa se instala opcionalmente con el disco japonés. Requiere reiniciar.",
         L"Idioma de este menú, del lobby online y del launcher. Automático usa el de Windows.",
         L"Personajes extra (Tekkaman Blade, Joe the Condor, Yatterman-2, Zero y Frank West), galería y demás extras disponibles desde el principio. No cambia tu partida guardada: al desactivarlo todo vuelve a como estaba.",
-        L"Amplía las texturas originales de la Wii para que retratos, efectos y escenarios se vean menos pixelados. Usa más memoria de la gráfica."};
+        L"Amplía las texturas originales de la Wii para que retratos, efectos y escenarios se vean menos pixelados. Usa más memoria de la gráfica.",
+        L"Las sombras de los personajes se funden poco a poco en vez de cortarse de golpe, sobre todo en la cara y los brazos. Desactivado: como en la Wii."};
     return T(H[id]);
 }
 extern "C" int lobby_is_open(void); extern "C" void lobby_open(void); extern "C" int g_net; extern "C" void lobby_nav(int vk); extern "C" const uint32_t* lobby_frame(int, int, int*, int*, int*, int*);
@@ -447,12 +449,12 @@ extern "C" const uint32_t* menu_frame(int winw, int winh, int* pw, int* ph, int*
     if (w != lw || h != lh) { free(buf); buf = (uint32_t*)malloc(size_t(w) * h * 4); lw = w; lh = h; }
     snap();
     const int t = tab_of(mSel);
-    static MenuRow rows[8];
+    static MenuRow rows[kCount];
     int n = 0;
     for (int i = kTabStart[t]; i < (t + 1 < kTabs_n ? kTabStart[t + 1] : kCount); ++i) {
         const int id = kOrder[i]; MenuRow& r = rows[n++]; r = MenuRow();
         r.label = label_of(id);
-        if (id == oFull || id == oAspect || id == oVsync || id == oHires || id == oTexUp || id == oP2 || id == oUnlock) {
+        if (id == oFull || id == oAspect || id == oVsync || id == oHires || id == oTexUp || id == oShadows || id == oP2 || id == oUnlock) {
             r.kind = MenuRow::Toggle;
             r.on = id == oFull ? r_is_fullscreen() != 0 : *var(id) != 0;
             if (id == oAspect) { r.kind = MenuRow::Choice; r.value = value_of(id); }

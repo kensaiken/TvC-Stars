@@ -201,6 +201,7 @@ void r_flush(void){if(!bi){bv=0;return;}uint32_t cnt=bv,n=bi;g_nvtx+=n;bv=bi=0;u
  for(int st=0;st<ns;st++){uint32_t ord=g_bp[0x28+st/2]>>((st&1)*12);uint32_t ks=g_bp[0xF6+st/2];
   u.tev[st][0]=g_bp[0xC0+st*2];u.tev[st][1]=g_bp[0xC1+st*2];u.tev[st][2]=ord&0x3FF;u.tev[st][3]=(st&1)?(((ks>>14)&31)|((ks>>19)&31)<<5):(((ks>>4)&31)|((ks>>9)&31)<<5);
   if((u.tev[st][2]>>6)&1)bind_tex(&d,ord&7);}
+ {void tex_draw(const uint32_t*,int);uint32_t id[8];int n=0;for(int i=0;i<8;i++)if(d.tmask>>i&1)id[n++]=d.tex[i];if(n>1)tex_draw(id,n);}   /* before the indirect ones: those are data, not pictures */
  {int ni=(g_bp[0]>>16)&7;for(int i=0;i<ni&&i<4;i++)bind_tex(&d,(g_bp[0x27]>>(6*i))&7);}
  uint64_t T3=rt_tb();g_pt[2]+=T3-T2;
  for(int i=0;i<4;i++)for(int t=0;t<2;t++){uint32_t ra=g_tevr[t][2*i],bg=g_tevr[t][2*i+1];int*q=t?u.kreg[i]:u.creg[i];

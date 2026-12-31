@@ -55,24 +55,36 @@ static void tex_decode_mt(uint32_t*out,const uint8_t*s,int w,int h,int fmt,int t
  tex_decode(j[0].out,j[0].s,w,j[0].h,fmt,tlo,tlf);while(left>0)SwitchToThread();
  {static int ck=-1;if(ck<0)ck=getenv("TVC_MTCHECK")!=0;if(ck){uint32_t*t=malloc((size_t)w*h*4);tex_decode(t,s,w,h,fmt,tlo,tlf);static int nc,nb2;nc++;if(memcmp(t,out,(size_t)w*h*4)){nb2++;fprintf(stderr,"[mtdec] MISMATCH %dx%d f%d\n",w,h,fmt);}if(nc%20==0)fprintf(stderr,"[mtdec] %d checked %d bad\n",nc,nb2);free(t);}}}
 /* cache */
-typedef struct{uint32_t addr,key,hash,tl;uint32_t id;uint32_t used,chk;}TC;static int dm[2048];extern uint32_t g_frames;static TC tc[4096];static uint32_t tick;
+typedef struct{uint32_t addr,key,hash,tl;uint32_t id;uint32_t used,chk;int own,tlo,tlf;}TC;static int dm[2048];extern uint32_t g_frames;static TC tc[4096];static uint32_t tick;
 static uint32_t hash(const uint8_t*p,uint32_t n){uint32_t h=2166136261u;for(uint32_t i=0;i<n;i+=4){uint32_t v;memcpy(&v,p+i,4);h=(h^v)*16777619u;}return h;}
 uint32_t efb_lookup(uint32_t);
 uint64_t g_tex_tb;uint64_t rt_tb(void);static uint32_t tex_get_(uint32_t addr,int w,int h,int fmt,int tlo,int tlf,int nl,int *fresh);
+/* what a texture id is: the light strip of the characters / a character's own texture, already sent to be softened */
+enum{K_RAMP=1,K_CHR=2};static uint8_t kind[1<<17];
+void texup_queue(uint32_t,uint32_t,uint32_t,const uint32_t*,int,int,int,int,int);
+/* light of the characters: a strip of 256 tones from shade to lit, with a hard step in the game (the shadows look like stuck-on layers).
+   shadows=1 spreads the step over about 100 tones */
+static void ramp_soft(uint32_t*p){for(int t=0;t<2;t++){int q[256][3];for(int k=0;k<3;k++)for(int x=0;x<256;x++){int v=0;for(int i=-26;i<=26;i++){int z=x+i;z=z<0?0:z>255?255:z;v+=p[z]>>(8*k)&255;}q[x][k]=(v+26)/53;}
+ for(int x=0;x<256;x++)p[x]=(p[x]&0xFF000000u)|(uint32_t)q[x][0]|(uint32_t)q[x][1]<<8|(uint32_t)q[x][2]<<16;}}
 uint32_t tex_get(uint32_t addr,int w,int h,int fmt,int tlo,int tlf,int nl,int *fresh){uint64_t t=rt_tb();uint32_t r=tex_get_(addr,w,h,fmt,tlo,tlf,nl,fresh);g_tex_tb+=rt_tb()-t;return r;}
 static uint32_t tex_get_(uint32_t addr,int w,int h,int fmt,int tlo,int tlf,int nl,int *fresh){tick++;
- {int rt_lang(void);static int lg=-2;extern int cfg_texup;int l=rt_lang()+cfg_texup*100;if(l!=lg){if(lg!=-2)for(int i=0;i<4096;i++){tc[i].hash=~tc[i].hash;tc[i].chk=0;tc[i].addr=~0u;}lg=l;}}   /* language changed: load the textures again, the signs are drawn in the new one */
+ {int rt_lang(void);static int lg=-2;extern int cfg_texup;extern int cfg_softsh;int l=rt_lang()+cfg_texup*100+cfg_softsh*200;if(l!=lg){if(lg!=-2)for(int i=0;i<4096;i++){tc[i].hash=~tc[i].hash;tc[i].chk=0;tc[i].addr=~0u;}lg=l;}}   /* language changed: load the textures again, the signs are drawn in the new one */
  {uint32_t t=efb_lookup(addr);if(t){*fresh=2;return t;}}uint32_t n=0;for(int l=0;l<nl;l++){int lw=w>>l,lh=h>>l;n+=tex_size(lw?lw:1,lh?lh:1,fmt);}const uint8_t*s=MP(addr|0x80000000u);
  uint32_t key=(uint32_t)w|(uint32_t)h<<11|(uint32_t)fmt<<22|(uint32_t)nl<<26,tl=(fmt>=8&&fmt<=10)?(hash(g_tmem+tlo,fmt==8?32:512)^(uint32_t)tlf):0;
  uint32_t slot=((addr>>5)^key^(tl*2654435761u))&2047;{TC*q=&tc[dm[slot]];if(q->id&&q->addr==addr&&q->key==key&&q->tl==tl&&q->chk==g_frames){q->used=tick;*fresh=0;return q->id;}}
  uint32_t hv=hash(s,n);
  int lru=0;for(int i=0;i<4096;i++){if(tc[i].id&&tc[i].addr==addr&&tc[i].key==key&&tc[i].hash==hv&&tc[i].tl==tl){tc[i].used=tick;tc[i].chk=g_frames;dm[slot]=i;*fresh=0;return tc[i].id;}if(tc[i].used<tc[lru].used)lru=i;}
  {extern uint32_t g_texnew,g_texpx;g_texnew++;g_texpx+=w*h;}TC*e=&tc[lru];if(getenv("TVC_HRLOG"))fprintf(stderr,"[tex] %08X %dx%d f%d tlo=%X tlf=%d\n",addr,w,h,fmt,tlo,tlf);uint32_t*px=malloc((size_t)w*h*4);tex_decode_mt(px,s,w,h,fmt,tlo,tlf);{static int dt=-1;static int nd;if(dt<0)dt=getenv("TVC_DUMPTEX")!=0;if(dt&&h==1&&nd<40){char fn[64];sprintf(fn,"tex_%02d_%08X_%dx%d_f%d_t%d.raw",nd++,addr,w,h,fmt,tlf);FILE*f=fopen(fn,"wb");if(f){fwrite(px,4,(size_t)w*h,f);fclose(f);}}}
- {int hires_apply(const uint8_t*,int,int,int,int,int,int,const uint32_t*,uint32_t*);if(!hires_apply(s,w,h,fmt,nl,tlo,tlf,px,&e->id)){e->id=rb->tex_alloc(e->id,w,h,nl,0);rb->tex_upload(e->id,0,w,h,px,0,0);
+ extern int cfg_softsh;if(w==256&&h==1&&cfg_softsh)ramp_soft(px);
+ {int hires_apply(const uint8_t*,int,int,int,int,int,int,const uint32_t*,uint32_t*);e->own=hires_apply(s,w,h,fmt,nl,tlo,tlf,px,&e->id);if(!e->own){e->id=rb->tex_alloc(e->id,w,h,nl,0);rb->tex_upload(e->id,0,w,h,px,0,0);
  {uint32_t off=tex_size(w,h,fmt);for(int l=1;l<nl;l++){int lw=w>>l,lh=h>>l;lw=lw?lw:1;lh=lh?lh:1;tex_decode_mt(px,s+off,lw,lh,fmt,tlo,tlf);rb->tex_upload(e->id,l,lw,lh,px,0,0);off+=tex_size(lw,lh,fmt);}
-  }extern int cfg_texup;if(cfg_texup){void texup_queue(uint32_t,uint32_t,uint32_t,const uint32_t*,int,int,int,int);if(nl>1)tex_decode_mt(px,s,w,h,fmt,tlo,tlf);texup_queue(e->id,hv^tl,addr,px,w,h,fmt,nl>1);}}}free(px);
- e->addr=addr;e->key=key;e->hash=hv;e->tl=tl;e->used=tick;e->chk=g_frames;dm[slot]=(int)(e-tc);*fresh=1;return e->id;}
+  }extern int cfg_texup;if(cfg_texup){if(nl>1)tex_decode_mt(px,s,w,h,fmt,tlo,tlf);texup_queue(e->id,hv^tl,addr,px,w,h,fmt,nl>1,0);}}}free(px);kind[e->id&0x1FFFF]=w==256&&h==1?K_RAMP:0;
+ e->addr=addr;e->key=key;e->hash=hv;e->tl=tl;e->tlo=tlo;e->tlf=tlf;e->used=tick;e->chk=g_frames;dm[slot]=(int)(e-tc);*fresh=1;return e->id;}
 void tex_load_tlut(uint32_t src,uint32_t v){uint32_t off=(v&0x3FF)<<9,cnt=((v>>10)&0x7FF)*32;if(off+cnt<=sizeof g_tmem)memcpy(g_tmem+off,MP(src|0x80000000u),cnt);}
 
-int tex_is(uint32_t id,uint32_t hv,uint32_t addr){for(int i=0;i<4096;i++)if(tc[i].id==id)return (tc[i].hash^tc[i].tl)==hv&&tc[i].addr==addr;return 0;}
+/* a draw binds n textures: with the light strip among them it is a character, soften its own pictures (texup.c, once each) */
+void tex_draw(const uint32_t*id,int n){extern int cfg_softsh;if(!cfg_softsh)return;int r=0,t=0;for(int i=0;i<n;i++){int k=kind[id[i]&0x1FFFF];r|=k==K_RAMP;t|=!k;}if(!r||!t)return;
+ for(int i=0;i<n;i++)if(id[i]&&!kind[id[i]&0x1FFFF]){kind[id[i]&0x1FFFF]=K_CHR;for(int k=0;k<4096;k++)if(tc[k].id==id[i]){TC*e=&tc[k];int w=e->key&2047,h=e->key>>11&2047,f=e->key>>22&15;
+   if((f!=14&&f!=4&&f!=5&&f!=6&&f!=8&&f!=9)||w<32||h<32||e->own)break;uint32_t*px=malloc((size_t)w*h*4);if(!px)break;tex_decode_mt(px,MP(e->addr|0x80000000u),w,h,f,e->tlo,e->tlf);texup_queue(e->id,e->hash^e->tl,e->addr,px,w,h,f,(e->key>>26)>1,1);free(px);break;}}}
+int tex_is(uint32_t id,uint32_t hv,uint32_t addr,int chr){if(!chr&&kind[id&0x1FFFF]==K_CHR)return 0;for(int i=0;i<4096;i++)if(tc[i].id==id)return (tc[i].hash^tc[i].tl)==hv&&tc[i].addr==addr;return 0;}
 void tex_reset(void){memset(tc,0,sizeof tc);memset(dm,0,sizeof dm);}   /* renderer switched: every texture id is gone */

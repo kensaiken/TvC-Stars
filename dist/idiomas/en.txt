@@ -1,0 +1,11 @@
+030034c570d28f42	 \n \nCould not access the save data.\nCheck the folder where TvC Stars is installed.
+1073f86203bfa049	 \n \nThe save data folder is damaged.\nCheck the folder where TvC Stars is installed.
+1eb2ca1a40c582ac	 \n \n \nChecking your save data...
+29902f2a5ca33ba9	 \n \nAn error occurred when accessing the save data.\nCheck the folder where TvC Stars is installed.
+45e9cde6126aa080	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nThe save data folder is damaged.\nCheck the folder where TvC Stars is installed.
+70d7559e85f0ae79	 \n \nThere is not enough free space on your PC.\nMake some room on the disk and try again.
+8a04ad5a7bae5561	 \n \nThe save data folder is damaged.\nCheck the folder where TvC Stars is installed.
+a73fb446709e37f6	 \n \nThere is not enough free space on your PC.\nMake some room on the disk and try again.
+ae291167479e6287	The use of network features has been restricted.\nPlease check the settings of your PC.
+ccd667d3738dbfcb	incident code:{4801}{1}{4801}{2}{4801}{3}{4801}{4}{4801}{5}{4801}{6}{4801}{7}{4801}{8}\nThere is not enough free space on your PC.\nMake some room on the disk and try again.
+ed327831f1b74963	 \n \nThere is not enough free space on your PC.\nMake some room on the disk and try again.

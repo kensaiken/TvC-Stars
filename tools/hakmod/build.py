@@ -9,7 +9,9 @@ NEED=['chr/hak/0000.fpk','chr/hak/0100.fpk','chr/gac/0000.fpk','chrtex/hak/512.f
 def sha(p): return hashlib.sha256(open(p,'rb').read()).hexdigest()
 def tree(d): return sorted(os.path.relpath(os.path.join(a,f),d).replace(os.sep,'/') for a,_,fs in os.walk(d) for f in fs)
 def main():
-    miss=[n for n in NEED if not os.path.exists(os.path.join(jp,n))]
+    # his name for the announcer: the European sound bank lacks it (mkvoice.py)
+    seu,sjp=os.path.join(eu,'../snd/se/us/se_csl.whd'),os.path.join(jp,'../snd/se/se_csl.whd')
+    miss=[n for n in NEED+['../snd/se/se_csl.whd'] if not os.path.exists(os.path.join(jp,n))]
     if miss: print('missing from the JP disc:',miss);return 3
     sys.path.insert(0,H);tmp=tempfile.mkdtemp(prefix='hakmod');work=out+'.tmp';shutil.rmtree(work,True)
     try:
@@ -18,6 +20,8 @@ def main():
         for k,r in(('eu',eu),('jp',jp)): open(os.path.join(tmp,k+'_gac_chr_0000.seq'),'wb').write(load(os.path.join(r,'chr/gac/0000.fpk'),'chr/gac/0000.seq'))
         print('[1/2]',flush=True);sys.argv=['mkchar.py','ts2',work,'hak'];runpy.run_path(os.path.join(H,'mkchar.py'))
         print('[2/2]',flush=True);import mkending;mkending.build('ts2',work,jp)
+        import mkvoice;d=os.path.join(work,'snd/se/us');os.makedirs(d,exist_ok=True)
+        with open(os.path.join(d,'se_csl.whd'),'wb') as f: f.write(mkvoice.build(open(seu,'rb').read(),open(sjp,'rb').read()))
         got=['%s  %s'%(sha(os.path.join(work,f)),f) for f in tree(work)];ef=os.path.join(H,'expected.txt')
         if rec: open(ef,'w',newline='\n').write('\n'.join(got)+'\n')
         bad=set(open(ef).read().split('\n')[:-1])^set(got)

@@ -35,7 +35,7 @@ namespace Gdiplus { using std::min; using std::max; }
 using namespace Gdiplus;
 using std::wstring;
 
-static const wchar_t* VER = L"0.5.4";
+static const wchar_t* VER = L"0.5.5";
 static const wchar_t* APP = L"TvC Stars";
 static const wchar_t* URL_GH = L"https://github.com/kensaiken/TvC-Stars";
 static const wchar_t* URL_TW = L"https://www.twitch.tv/ilesraider";
@@ -208,7 +208,7 @@ static bool install_bso(wstring disc) {
     for (int k = 1; k <= 18 && ok; k++) { wchar_t nm[32]; swprintf(nm, 32, L"\\s_bgm_%02d.ssd", k); ok = !!CopyFileW((src + nm).c_str(), (dst + nm).c_str(), FALSE); }
     if (!ok) { rmtree(WK); return step_fail(T(L"No se pudo copiar la música japonesa.")); }
     if (!had) ini_set(GO + L"\\tvc.ini", "bso", "1");
-    for (const wchar_t* d : {L"fpack/chr/hak", L"fpack/chr/gac", L"fpack/chrtex/hak", L"fpack/game", L"fpack/menu", L"fpack/story/cmn", L"fpack/story/hak", L"fpack/gallary/chr2d/hak", L"fpack/gallary/movie/hak"})
+    for (const wchar_t* d : {L"fpack/chr/hak", L"fpack/chr/gac", L"fpack/chrtex/hak", L"fpack/game", L"fpack/menu", L"fpack/story/cmn", L"fpack/story/hak", L"fpack/gallary/chr2d/hak", L"fpack/gallary/movie/hak", L"snd/se"})
         if (ok) ok = run0(L"\"" + HT + L"\\dolphin\\DolphinTool.exe\" extract -i \"" + disc + L"\" -o \"" + WK + L"\\jp\" -p DATA -s " + d + L" -q", L"") == 0;
     wstring fp = WK + L"\\jp\\DATA\\files\\fpack"; if (!exists(fp)) fp = WK + L"\\jp\\files\\fpack";
     set_status(T(L"Contenido japonés: creando a Hakushon Daimao…"), T(L"Unos 5 minutos."), -1);

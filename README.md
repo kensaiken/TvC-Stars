@@ -132,10 +132,11 @@ El jugador 2 usa el segundo mando o el teclado numérico. Todo se puede cambiar 
 | `pads` | `auto`, `ps`, `xbox`, `switch` (iconos de los menús) |
 | `hires` / `dumptex` | Cargar texturas HD / volcar texturas del juego |
 | `texup` | Suavizar las texturas originales ampliándolas al cargarlas (0/1) |
+| `shadows` | Sombras suaves en los personajes (1, por defecto) o con cortes duros como en la Wii (0) |
 
 ## Estado
 
-Versión 0.5.4: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
+Versión 0.5.5: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
 Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en un *issue*.
 
 ## Cómo funciona
