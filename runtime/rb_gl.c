@@ -49,7 +49,7 @@ static uint32_t rg_put(RING*r,const void*d,uint32_t n,uint32_t al){uint32_t o=(r
   if(r->f[ns]){glClientWaitSync(r->f[ns],1,~0ull);glDeleteSync(r->f[ns]);r->f[ns]=0;}r->seg=ns;}
  memcpy(r->m+o,d,n);r->ofs=o+n;return o;}
 
-static int gl_init(HWND h,int sc,int ms){hwnd=h;scale=sc;msaa=ms;hdc=GetDC(hwnd);
+static int gl_init(HWND h,int sc,int ms){hwnd=h;scale=sc;msaa=ms;rb_samples=ms;hdc=GetDC(hwnd);
  PIXELFORMATDESCRIPTOR pfd={sizeof pfd,1,PFD_DRAW_TO_WINDOW|PFD_SUPPORT_OPENGL|PFD_DOUBLEBUFFER,PFD_TYPE_RGBA,32};pfd.cDepthBits=24;
  SetPixelFormat(hdc,ChoosePixelFormat(hdc,&pfd),&pfd);HGLRC tmp=wglCreateContext(hdc);if(!tmp)return 0;wglMakeCurrent(hdc,tmp);L(wglCreateContextAttribsARB);if(!wglCreateContextAttribsARB)return 0;
  int at[]={0x2091,4,0x2092,3,0x9126,1,0};HGLRC rcx=wglCreateContextAttribsARB(hdc,0,at);if(!rcx)return 0;wglMakeCurrent(hdc,rcx);wglDeleteContext(tmp);rc2=wglCreateContextAttribsARB(hdc,rcx,at);

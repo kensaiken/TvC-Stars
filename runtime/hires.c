@@ -119,7 +119,11 @@ static int lbl_hook(const uint8_t*s,int w,int h,int fmt,const uint32_t*rgba,uint
  wfc_id=*tex;int all=1;for(int k=0;k<LS_N;k++)all&=lsrc[k]!=0;
  if(all){lbl_upload();*tex=wfc_id;return 1;}
  wfc_id=*tex=rb->tex_alloc(*tex,512,128,1,0);rb->tex_upload(*tex,0,512,128,rgba,0,0);g_wfc_tex=wfc_id;wfc_pending=1;return 1;}   /* original until all letters are loaded */
-int hires_apply(const uint8_t*s,int w,int h,int fmt,int nl,int tlo,int tlf,const uint32_t*rgba,uint32_t*tex){(void)tlf;if(lbl_hook(s,w,h,fmt,rgba,tex))return 1;
+/* signs redrawn in the language of the F1 menu (rotulos.cpp) */
+int rot_size(int w,int h),rot_find(unsigned long long h),rot_draw(int n,int K,const uint32_t*src,uint32_t*o);
+static int rot_hook(const uint8_t*s,int w,int h,int fmt,const uint32_t*rgba,uint32_t*tex){if(!rot_size(w,h))return 0;int n=rot_find(xxh64(s,tex_size(w,h,fmt),0));if(n<0)return 0;
+ uint32_t*o=malloc((size_t)w*h*16);int ok=rot_draw(n,2,rgba,o);if(ok){*tex=rb->tex_alloc(*tex,w*2,h*2,mipn(w*2,h*2),0);rb->tex_upload(*tex,0,w*2,h*2,o,1,w*2);rb->tex_mips(*tex);}free(o);return ok;}
+int hires_apply(const uint8_t*s,int w,int h,int fmt,int nl,int tlo,int tlf,const uint32_t*rgba,uint32_t*tex){(void)tlf;if(lbl_hook(s,w,h,fmt,rgba,tex))return 1;if(rot_hook(s,w,h,fmt,rgba,tex))return 1;
  if(glyph_swap(w,h,fmt,rgba,tex))return 1;
  if(fmt==14&&w==32&&h==16){static int on=-1;if(on<0)on=getenv("TVC_LILITH")!=0;if(on&&xxh64(s,tex_size(w,h,fmt),0)==0x1ea22e5c4982441eull){extern volatile int g_autolog;if(!g_autolog){g_autolog=1;fprintf(stderr,"[lilith] face texture loaded\n");}}}
  if(!hn&&!cfg_dumptex)return 0;char nm[160];mkname(nm,sizeof nm,s,w,h,fmt,nl,tlo);

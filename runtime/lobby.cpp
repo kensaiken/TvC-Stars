@@ -14,6 +14,7 @@
 #include <cstring>
 #include <cstdint>
 #include <cwchar>
+#include "gamefont.h"
 extern "C" {
 extern int g_net;
 #include "lobby_proto.h"
@@ -238,23 +239,10 @@ void rr(Gdiplus::GraphicsPath& p, float x, float y, float w, float h, float r) {
     p.AddArc(x + w - d, y + h - d, d, d, 0, 90); p.AddArc(x, y + h - d, d, d, 90, 90); p.CloseFigure();
 }
 void txt(Gdiplus::Graphics& g, const wchar_t* s, const Gdiplus::Font& f, Color c, float x, float cy, int align) {
-    Gdiplus::SolidBrush b(c); RectF r; g.MeasureString(s, -1, &f, PointF(0, 0), Gdiplus::StringFormat::GenericTypographic(), &r);
-    const float tx = align == 0 ? x : align == 1 ? x - r.Width / 2 : x - r.Width;
-    g.DrawString(s, -1, &f, PointF(tx, cy - f.GetHeight(&g) / 2), Gdiplus::StringFormat::GenericTypographic(), &b);
-}
-void frame(Gdiplus::Graphics& g, float x, float y, float w, float h, float u) {
-    Gdiplus::GraphicsPath p; rr(p, x, y, w, h, u * 1.2f);
-    Gdiplus::SolidBrush bg(Color(242, 28, 28, 32)); g.FillPath(&bg, &p);
-    Gdiplus::LinearGradientBrush lg(PointF(0, y), PointF(0, y + h), Color(255, 238, 240, 244), Color(255, 120, 124, 132));
-    Gdiplus::Pen outer(&lg, u * 0.45f); g.DrawPath(&outer, &p);
-    Gdiplus::GraphicsPath p2; rr(p2, x + u * 0.55f, y + u * 0.55f, w - u * 1.1f, h - u * 1.1f, u * 0.8f);
-    Gdiplus::Pen inner(Color(160, 200, 204, 212), u * 0.12f); g.DrawPath(&inner, &p2);
-    Gdiplus::SolidBrush stud(Color(255, 220, 222, 228));
-    const float s = u * 0.55f; const float cx[2] = {x, x + w}, cy[2] = {y, y + h};
-    for (float ax : cx) for (float ay : cy) { PointF d[4] = {PointF(ax, ay - s), PointF(ax + s, ay), PointF(ax, ay + s), PointF(ax - s, ay)}; g.FillPolygon(&stud, d, 4); }
+    gf::line(g, s, f, c, x, cy, align);
 }
 void bar(Gdiplus::Graphics& g, float x, float y, float w, float h, bool on) {
-    if (on) { Gdiplus::LinearGradientBrush b(PointF(x, 0), PointF(x + w, 0), Color(255, 46, 44, 160), Color(255, 104, 100, 210)); g.FillRectangle(&b, x, y, w, h); }
+    if (on) gf::select(g, x, y, w, h);
     else { Gdiplus::SolidBrush b(Color(70, 60, 60, 90)); g.FillRectangle(&b, x, y, w, h); }
 }
 int root_rows() { return cfg_lobby[0] ? 4 : 3; }
@@ -264,16 +252,14 @@ void draw(int W, int H, uint32_t* out) {
     Gdiplus::Graphics g(&bm); g.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias); g.SetTextRenderingHint(Gdiplus::TextRenderingHintAntiAliasGridFit);
     g.Clear(Color(0, 0, 0, 0));
     const float u = H / 30.f;
-    frame(g, u, u, W - 2 * u, H - 2 * u, u);
     Gdiplus::FontFamily ff(ui_font(L"Arial", ui_lang_resolve(cfg_ui_lang)));
-    Gdiplus::Font title(&ff, u * 1.5f, Gdiplus::FontStyleBoldItalic, Gdiplus::UnitPixel), body(&ff, u * 0.95f, Gdiplus::FontStyleBold, Gdiplus::UnitPixel),
+    Gdiplus::Font title(&ff, u * 1.9f, Gdiplus::FontStyleBoldItalic, Gdiplus::UnitPixel), body(&ff, u * 0.98f, Gdiplus::FontStyleBoldItalic, Gdiplus::UnitPixel),
         small(&ff, u * 0.75f, Gdiplus::FontStyleRegular, Gdiplus::UnitPixel), big(&ff, u * 1.25f, Gdiplus::FontStyleBold, Gdiplus::UnitPixel);
     const Color white(255, 245, 246, 250), dim(255, 160, 164, 176), cyan(255, 120, 220, 255), yellow(255, 255, 220, 110);
-    txt(g, L"ONLINE ROLLBACK", title, white, u * 2.6f, u * 3.2f, 0);
+    gf::panel(g, u, u, W - 2 * u, H - 2 * u, u * 3.6f, u * 2.6f, u * 1.6f + gf::text_width(g, L"ONLINE ROLLBACK", title) + u);
+    gf::title(g, L"ONLINE ROLLBACK", title, u * 2.6f, u * 3.15f);
     { wchar_t wn[LB_NAME + 1], nm[64]; utf8w(cfg_name, wn, LB_NAME + 1); swprintf(nm, 64, T(L"Jugador: %ls"), wn); txt(g, nm, small, dim, W - u * 2.6f, u * 3.2f, 2); }
-    Gdiplus::Pen sep(Color(120, 200, 204, 212), u * 0.08f); g.DrawLine(&sep, u * 2.4f, u * 4.6f, W - u * 2.4f, u * 4.6f);
     const float lx = u * 2.6f, lw = W - u * 5.2f, rh = u * 1.7f; float y = u * 5.6f;
-    Gdiplus::StringFormat sf; Gdiplus::SolidBrush hb(dim);
     if (st == Root || st == DEdit || st == DName) {
         for (int i = 0; i < root_rows(); ++i) {
             const bool on = i == rsel; bar(g, lx, y, lw, rh * 0.86f, on);
@@ -289,7 +275,7 @@ void draw(int W, int H, uint32_t* out) {
             : st == DName ? T(L"Escribe tu nombre (máximo 15 letras) y pulsa Intro. Con mando: arriba/abajo cambia la letra, derecha añade, izquierda borra.")
             : rsel == 0 ? T(L"Te dará un código de sala para pasárselo a tu rival. Si no conectáis, usad Radmin VPN o Hamachi y el código marcado como tal.")
             : rsel == 1 ? T(L"Escribe el código de sala de tu rival.") : rsel == 2 ? T(L"El nombre que verá tu rival.") : T(L"Lista de salas en el servidor del lobby.");
-        g.DrawString(help, -1, &small, RectF(lx, y, lw, rh * 2.4f), &sf, &hb);
+        gf::box(g, help, small, dim, RectF(lx, y, lw, rh * 2.4f), false);
     }
     if (st == DHost || st == DReply) {
         txt(g, T(L"Esperando a tu rival...  Pásale uno de estos códigos de sala:"), body, white, lx, y + rh * 0.43f, 0); y += rh * 1.2f;
@@ -306,7 +292,7 @@ void draw(int W, int H, uint32_t* out) {
     if (st == DJoin) {
         wchar_t t[128]; swprintf(t, 128, T(L"Conectando con la sala %hs..."), dip); txt(g, t, body, white, lx, y + rh * 0.43f, 0); y += rh * 1.6f;
         if (show_reply) {
-            g.DrawString(T(L"Si no conecta en unos segundos, pásale a tu rival este código de respuesta (él lo escribe en su pantalla):"), -1, &small, RectF(lx, y, lw, rh * 1.6f), &sf, &hb); y += rh * 1.3f;
+            gf::box(g, T(L"Si no conecta en unos segundos, pásale a tu rival este código de respuesta (él lo escribe en su pantalla):"), small, dim, RectF(lx, y, lw, rh * 1.3f), false); y += rh * 1.3f;
             wchar_t c[32]; swprintf(c, 32, L"%hs", my_reply); txt(g, c, big, yellow, lx + u, y + rh * 0.4f, 0);
         }
     }
@@ -327,7 +313,6 @@ void draw(int W, int H, uint32_t* out) {
     }
     if (msg[0]) txt(g, msg, body, st == Failed ? Color(255, 255, 120, 110) : white, W / 2.f, H - u * 5.0f, 1);
     if (st == Connecting) txt(g, T(L"Conectando con el servidor..."), body, white, W / 2.f, H / 2.f, 1);
-    g.DrawLine(&sep, u * 2.4f, H - u * 3.6f, W - u * 2.4f, H - u * 3.6f);
     txt(g, st == DEdit || st == DName || st == DReply ? T(L"Intro / OK: Aceptar      Esc / Atrás: Cancelar") : T(L"✚ Elegir      OK / Intro: Aceptar      Atrás / Esc: Volver"),
         small, dim, W - u * 2.6f, H - u * 2.6f, 2);
     txt(g, T(TVC_CREDIT), small, dim, u * 2.6f, H - u * 2.6f, 0);

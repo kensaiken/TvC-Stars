@@ -1,0 +1,1949 @@
+0008745aa13fa1f9	Alex\n{41}Ara dispareu a un home desarmat?\n Ja sabia que hi havia alguna cosa\n estranya en vosaltres.{41}
+001c83cebd9678f4	Hala, quin gos tan gros! Ep,\ncreus que em deixaria muntar?
+00fa31fe7d013642	Castell d'Aensland
+0101547ae3e01b4f	Amb quin propòsit empunyaràs la teva espasa?
+01210fc9d38094b7	Ken l'Àguila\n{41}Som-hi... El ninja científic!{41}
+0135e8c333e0bd7c	Doronjo\n{41}A qui li dius harpia, nenata!? Si vols\n entrar a la banda Dorombo, hauràs de\n pagar! Boyacky, cobriu-los la llicència!{41}
+01399be65fa7ac96	M'havies enganyat. Creia que eres un Pegas\nmillorat, però et controla un pilot humà.
+013b46194b18cba9	La teva fulla és tan afilada com fort és el\nmeu puny. El nostre poder és el mateix!
+013e5512bf17c3af	 \n \n{48}TATSUNOKO VS. CAPCOM{49}\nVols crear dades desades?
+014c7eb81a7e0b3c	Sobretot, protegeix els que t'importen. Amb\nvoluntat, es venç rivals de qualsevol mida!
+019c2dd5f1565d54	Quina pèrdua de temps! Per\nlluitar així, millor ni et presentis!
+01c5b63eab83155d	Què us passa als bàrbars que només\nfeu servir els punys? No deixo de\ntrobar-me amb gent com tu i Roberto.
+01cd9ea96d6df249	Vaja, ets molt més fort del que sembles!
+02027888895e2f33	Ay! Mare meva... Mai vaig pensar\nque acabaria rebent d'un heroi...
+02715cad5fac8391	Tekkaman\n{41}Qui faci mal als altres sentirà la\n meva ira! Pegas, al meu senyal!{41}
+029698b073dee1a7	Veig que fas el necessari per combatre\nel mal... Comprenc el teu calvari.
+02a7f981ac902a47	Quina càmera digital tan xula! Me l'ensenyes? No?\nÉs només per treballar? Però que insípid que ets...
+02de40943894392c	Quart color: {48}Tekkaman{49}
+02de7456a75a6aee	L'exercici és el millor contra la ira i la\ntristesa. Segur que ja et sents millor, oi?
+02f8dc8e1ac2314c	Diuen que hi ha gent per a tot.\nTambé hi ha herois per a tot.
+030034c570d28f42	 \n \nNo s'ha pogut accedir a la memòria Wii.\nConsulta el manual de la consola.
+038afcc4480a87ed	Fas molta por, saps? Per\ndescomptat no hi haurà segona cita!
+03ac0fe5fc626ec4	Eh, tu! No saps que és perillós anar per\naquí amb dues espases tan grans!?
+03c1824f61e6d56b	Ho sento, col·lega, haig\nd'anar-me'n. Ja ens veurem!
+03dbd41aabe618d9	Hala, el teu vestit és superfort i té un\ndisseny genial! Ho tenen a la meva talla?
+03eb0350aa870b63	La icona {48}Rainball{49}\ns'ha afegit als ajustos de jugador.
+0402d80b32611787	Ets realment fotògraf!? Creia que eres lluitador\nprofessional i que era el teu personatge.
+04118e6b56a84635	Els estrategs sempre us perdeu en\nels detalls. Si haguessis vingut de\nfront, hauria estat millor baralla.
+0420cb6aed442672	{4701}{1}Yami\n{41}Grrrraaar!{41}\n
+0433a8478436655a	Ets {4801}{1} de veritat? Creia que eres de primera.
+043fbe3e28bb4dc1	Amb un cos tan dur podries ser el\nproper Tekkaman... O potser no.
+045c34df5d908113	Espera, de veritat ets de la Força de Defensa\nde la Terra!? Es pensava que era un cosplay!
+0488159aa24932df	Pots triar el tercer color de\n{48}Hakushon 2{49} a la selecció de personatge.
+04efd34d97957e24	{4801}{1}:Tria {4801}{2}:Accepta {4801}{3}:Torna
+04f234392db6e0aa	Frank\n{41}Es podria dir que sí. Si algun dia\n publico un llibre amb les meves millors\n fotos, vull que estigui aquesta.{41}
+053c5a92d715bb19	Mai m'havia enfrontat a un enemic\ngairebé desarmat i tan poderós!
+054ce1800b8027ac	Un cos magnífic, una espasa gegant i\nteranyines... El kabuki s'ha tornat fascinant!
+055cbca339fe652b	Si només anheles poder, millor\nuneix-te a l'exèrcit Andro!
+05687c2220ccd5a8	{6b9}:Mou {6b8}:Categoria {6ac}:Torna
+05a57dab21a0017d	Bilstein Fantasma\n{41}Matar-matar-matar! Groooaar!{41}
+05ae010247c6bfee	...Només vas vestit d'ocell...\nPer això no tens poder...
+05f258e49af65255	Rendeix-te. No té sentit lluitar contra mi.
+05f7cf48cec157e8	Yami\n{41}Groooaarrr!{41}
+0618b75a388140e2	Les teves paraules són nobles,\nperò amb la teva mida la lluita no és\njusta. No hi ha honor a jugar brut!
+0640819b2a370f91	Vaig prometre tornar sana i salva! No perdré ara!
+065f2cb765102373	Ets tan serena i guapa! Tant de bo\nalgun dia sigui la meitat de dona que tu!
+066e6a4d5e27bb3b	Hayato\n{41}Em dic Hayato. Sóc\n caça-recompenses. Aquest tipus té\n alguna cosa a veure amb tu i amb mi!{41}
+06de554a5caaf65f	Ken l'Àguila\n(És que... se't veu la roba\n interior... La veu tothom...)
+0748256ffa76049a	La icona {48}Emblema G{49}\ns'ha afegit als ajustos de jugador.
+0756f428cca3656f	No ens fiquem en baralles de carrer.\nEl nostre deure és mantenir la pau.
+07615193c1ce1e03	Ets molt fort! De veritat ets periodista?\nEnsenyeu-nos la vostra acreditació!
+07bac0accb8f8180	Lluita en línia contra\njugadors de tot el món.
+07c9055c41adf80d	Quin geni! Això no és bo per lluitar.\nVols una infusió per calmar-te?
+083aa6dea30dad17	Xavier\n{41}Al costat dels seus homes\n de confiança, Xavier i Dave!{41}
+086d27afcc4a13c7	{4701}{3}Escolta la veu
+086f2067a8d905dd	Si us plau, prou de xerrada avorrida. Per què\nno penses només en el que et fa sentir bé?
+088ce2cac3c80161	Boyacky i Tonzura\n{41}Sí, senyora! Aúpa! Aúpa! Aúpa!{41}
+089ffa08465b826a	Chun-Li\n{41}Gràcies a tots! Junts podem fer-ho! Preparats\n per donar-los una pallissa als dolents!?{41}
+08df19b49adccd74	La icona {48}Panet de carn{49}\ns'ha afegit als ajustos de jugador.
+08edcf48f864894e	La icona {48}Bandana{49}\ns'ha afegit als ajustos de jugador.
+08fe3a7ab15afeec	Yatterman{3c}1\n{41}Vaja! Tothom té ganes de\n començar! Tu digues quan, Chun-Li!{41}
+091cfb0e7aaa5032	Si haguéssim lluitat a l'espai,\npotser hauries guanyat tu.
+0941c032a0aac488	Galeria: {48}PTX-40A{49}
+094a1a0f79160c6b	Només ataques de cara i se't veu venir.\nPerò tens esperit, que ja és alguna cosa.
+09569e486164986b	El Ninja Científic entrena contra robots gegants\ncom tu. Sabia com vèncer-te abans de començar.
+09889bb03a250ffa	Espero que aquest combat t'hagi recordat\nper què lluites. Gràcies per tornar al teu camí!
+09c79d8a854a09c8	Duu la roba del revés! Què!? És\nreversible!? Hi ha gent per a tot...
+09e65c8044cd3da3	La teva ànima s'ha entregat al mal. És un camí\nque tots temen... Tinc por que sigui el meu destí...
+09f64f5aaba3faf7	El quart color de {48}Tekkaman Blade{49}\nja és a la venda a la botiga.
+0a39240053485eae	{48}Il·lustració especial 3{49}\nja és a la venda a la botiga.
+0a3be1280488b7e4	{6c0}{6bf}:Personatge {6b9}:Mou {6b8}:Categoria {6ba}:Accepta {6bb}:Torna
+0a4ea89e33b665f7	{6b9}:Mou {6b8}:Categoria {6bb}:Torna
+0a52ae523101e29e	El quart color de {48}Batsu{49}\nja és a la venda a la botiga.
+0a5d74af54f9cf67	Què difícil... Sense en Gan-chan al meu\ncostat no aconsegueixo agafar el ritme.
+0adea1703bbcbc00	Yatterman{3c}1\n{41}El sòl! S'està obrint! Oh, no! Ai-chaaaaan!{41}
+0aef88e650e76050	Oooh, ja s'ha acabat? Que\navorrit! Vinga! Una altra vegada!
+0b01936ad5d3b01e	Dispararé a tot el que es posi davant.\nEn un combat no es perdona ningú.
+0b01d2cd4081cfac	Yatterman{3c}1\n{41}Uf... Una altra vegada la banda Dorombo...{41}
+0b65dddfaa4239fa	Perdona, {4801}{1}. Em passes aquella galleda?
+0b89da574210b0bc	Pots triar el tercer color de\n{48}Alex{49} a la selecció de personatge.
+0bfd45f19afa9892	{6b8}:Categoria {6b6}:Torna
+0c07c60038f39910	Les teves puntades impressionen per ser humana.\nSi me'n donessis una, perdria un parell de peces.
+0c2b1c1834e6637e	Pots triar el tercer color de\n{48}PTX-40A{49} a la selecció de personatge.
+0c4274fc8980516d	Galeria: {48}Hakushon 2{49}
+0c49acd3c2024fe3	La victòria és seva una altra vegada,\nDoronjo! No vam parar de guanyar!
+0c72c91296571158	Continua lluitant fins\nque et quedis sense vida.
+0c86bc2be0bcc397	M'impressiona que hagis ferit el gran\nHurricane Polimar! No està malament...\nper a un malvat samurai lladre!
+0c98aaf496f9361a	El teu atac és bo, però no tens defensa.
+0ceb611f60277dc1	No et pega ser tan impulsiu.
+0cf10ecaf3d18faf	Queda't a terra, guapa.\nTampoc esperava molt de tu.
+0cf96611f24c5959	Yatterman-2\n{41}Què se'ns oblida...?{41}
+0d19f36abbfbe508	Ho sento, senyoreta, no crec en l'ocult.\nNo m'agrada res al que no pugui disparar.
+0d657186b008d8f8	No està malament, Jun. Mantingues\naquesta intensitat en les nostres missions.
+0d752617de0ee990	Quart color: {48}Ippatsuman{49}
+0d7af6819b2894fc	Ets molt tenaç. Sort que tenim tota\nla nit perquè gastis la teva energia.
+0dc2a1d94165dc76	Ho sento, senyora, ja tinc massa dones\ngrans i sonades en la meva vida!
+0ddb17fff2c863c4	{4a01}{1}\n \n~Base de Shadaloo~\n
+0e137ada09d8ce11	Els genolls necessiten una revisió!\nUn equip dolent et pot costar la vida!
+0eb54fa329505726	Ken l'Àguila\n{41}Sí, encara que parlés pels\n descosits, és un heroi, i dels bons!{41}
+0ec4fa1ba56eab17	Tercer color: {48}Doronjo{49}
+0ec785b5d8bc7c66	Estàs al màxim! M'agrada! Així es fa!
+0ec89ebcec7ace81	{4a01}{1}\n{4701}{1} \n{32}Brrrum, brrrum!{32}\n
+0ed11aedf3f7fd51	Sóc periodista independent, amic: estic llest\nper a tot. No m'espanten ni llamps ni míssils.
+0edcebc8be39a5ba	Casshan\n{41}Era un personatge interessant.\n Potser... Ens el tornem a trobar?{41}
+0f36f8f2335c73d6	Mai havia vist una armadura com la teva. Me\nn'enduré un tros perquè el Dr. Nambu ho examini.
+0f513229487b52ec	Em recordes molt al meu germà...
+0f6377803b5d2207	Tinc armes especials per a gairebé\nqualsevol situació. Fan bons combats, oi?
+0f7ad5fe3c81a947	Galeria: {48}Frank West{49}
+0f86da7cf9af3a0f	El quart color de {48}Frank West{49}\nja és a la venda a la botiga.
+0fca6e871aebb429	Karas\n(... Yami va fer desaparèixer els límits\n entre dimensions... La barrera que\n envoltava la ciutat també s'ha esvaït...)
+10147d54bba54ffe	{6b5}:Comença {6b6}:Torna
+103fa213f4c9b83e	Tercer color: {48}Jun el Cigne{49}
+104a3ca9143e04ce	Jun el Cigne\n{41}Finalment hem guanyat... Els exèrcits de\n Galactor no tornaran a amenaçar aquest món.{41}
+1051cfb25e39cf2d	La icona {48}Yo-Yo{49}\ns'ha afegit als ajustos de jugador.
+106c755a769e3159	MegaMan\n{41}Roll s'alegrarà de veure una\n cosa tan valuosa com això!{41}
+1073f86203bfa049	 \n \nLa memòria de la consola Wii està malmesa.\nConsulta el manual de la consola.
+107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
+1097fe6f3590f5fa	Sembles tan trist... Per què lluites?
+10d57e7a39f68c16	Amb aquesta habilitat no et confiaria\nni el meu institut, i menys la Terra.
+10e7c6f32dad21dc	No es poden fer servir altres\ncomandaments amb un de GameCube\nconnectat a la presa 1.
+10f6977bc9f53166	Retirar-me!? Ni parlar-ne! Si no\nsegueixo la notícia, algú se m'avançarà!
+110258944803d1c9	Quart color: {48}Frank West{49}
+110376892746cebd	Ja pots jugar amb {48}Joe el Còndor{49}.
+11149a77235cae64	M'impressionen la teva passió i el teu\nsentit del deure. Per què no descanses\ni em deixes protegir la humanitat?
+112c6d007645562e	Batsu\n{41}Et vaig demanar que m'ensenyessis\n cops, no que em llancessis al fons\n d'una cascada! Ets el pitjor!{41}
+114779769e933861	Sekobichi\n{41}I els que més futur tenim som\n nosaltres! Atasha, Dowalski i\n Sekobichi, el trio d'elit del mal!{41}
+11513d54c6f2f7a0	Aquesta és la teva roba de treball? Pobreta.\nCreia que només tenies un gust estrany.
+1169c1d09369fbf2	{4a01}{1}\n{4701}{1} \n{32}Brrrum, brrrum! Crac!{32}\n
+11702bc9d45bdfb7	Vídeo d'obertura 2
+11c297a6c35486c9	M'ofèn que creguis que aquests atacs\ntan fluixos poden ferir Tekkaman Blade.
+11dd76bf02cd69ef	??\n{41}Grr... Eh! Estàs bé!?{41}
+11e5109e15693c02	Per què a les criatures d'avui només els interessa\nlluitar per la justícia? Em donen arcades!
+11ee101c917f09b7	No
+11f12c71f7852fa9	El final de {48}Gold Lightan{49}\ns'ha afegit a la galeria.
+1203aa1e236def31	??\n{41}...Tú... La meva millor creació...\n ...Tú... Tot el que sempre...{41}
+120f5edae0c42b4c	Meravellós, simplement meravellós, {4801}{1}!\nM'has impressionat. Pura genialitat.♥
+123d358b316f38ed	Viewtiful Joe\n{41}Creieu... Ens hem d'unir?{41}
+129d239e621a3430	Per cert, {4801}{1}, encaixaries molt bé en el Ninja Científic.\nT'uneixes a la nostra lluita contra el mal?
+12b79d0fb80155c0	{6c0}{6bf}:Personatge {6b9}:Mou {6b8}:Categoria {6bd}:Model 3D {6bb}:Torna
+12f2f209b6017f49	Qui domina una arma augmenta el seu\npotencial. Dit això, aquesta escombra\nés mortal a les teves mans.
+130e904d5fd8f1b0	Empleat del saló\n{41}Ho sento, senyora. Les normes diuen\n que, si perd, li toca al següent de la cua.{41}
+1340938f426688df	El quart color de {48}Yatterman-1{49}\nja és a la venda a la botiga.
+135aee60d8671016	Akane\n{41}Tots aquests forats semblen\n iguals... Què fem, Soki?{41}
+137a32568bd97f2d	El final de {48}Ken l'Àguila{49}\ns'ha afegit a la galeria.
+137e2d7647da3c0a	Pots triar el quart color de\n{48}Joe el Còndor{49} a la selecció de personatge.
+1385e66ecb0efc8a	Zero\n{41}I sembla que hem arribat just a temps.{41}
+13865e28b2db1b5b	És bo tenir amics que t'ajudin. Els\nmeus tampoc lluiten gens malament!
+13e42a7f43974d36	Suposo que no sóc el teu primer rival gegant.\nHa estat un combat molt dur per a mi.
+13ebfa0b89aefd98	Bloquegi o colpegi, sempre faig servir\ntota la meva força! Així és Yatterman!
+143c71e46d5fd921	Jo, m'has embrutat tot el\nvestit! No m'ho puc creure!
+143ced862cac878d	Perdona, he de comprovar que no facis\nservir aquesta càmera per al mal!
+148a7edfc2d70889	Treballes amb els Cavallers de l'Espai?\nIncreïble que hi hagi organitzacions\nde les quals no he sentit parlar...
+14b81af16f1c64be	No només lluites fatal, a més aquests\ndos pinxos teus són uns covards!
+14cff61217c6939f	Pirata de les Neus 2\n{41}S'ha acabat. Final de la partida, tio!{41}
+14e5f7d85dfa98a2	Viewtiful Joe\n{41}Nooooooooooooooo!{41} 
+14e9dfe6324de0ce	Arthur\n{41}Ha, ha, ha! Ets dels meus! Quan\n rescatem Ginebra, serà un honor\n ajudar-te contra els dimonis.{41}
+14ffcbb1d914ffd5	Deixa de saltar i malgastar energia.\nSi vols lluitar, ataca'm de cara!
+155ede6bb9263985	Pots triar el tercer color de\n{48}Yatterman-1{49} a la selecció de personatge.
+15918d756b92fadd	Manca de potència... Et vindria bé\nentrenar... Bah, tant és. Lluita com vulguis.
+1599c178b77a35dd	{6b8}:Tria {6b5}:Accepta
+15a40a0b228cc1c9	Civil\n{41}Aaaah! Els soldats de Galactor!{41}
+15b71ee81d446c51	La teva potència de foc i la teva mobilitat\nimpressionen. ...Què opinaria el Dr. Nambu?
+15cac81e2fde96f4	Tercer color: {48}Joe el Còndor{49}
+15cb499cb6f6dafa	El quart color de {48}Karas{49}\nja és a la venda a la botiga.
+15d37d726ffbef70	Ets molt estrany... Per què et costa\ntant portar-te bé amb els teus amics?
+1600471434dd6bb0	Així que ets un... ninja... Científic?\nYa. Sona a còmic barat.
+1608271c8f8ba4d8	GALERIA
+16330d8d87809e08	Tonzura\n{41}No podeu venir a ser versions millors\n de nosaltres i quedar-vos tan amples!{41}
+164883662a19550e	Pots triar el quart color de\n{48}Gold Lightan{49} a la selecció de personatge.
+165e6c9e14d3e3dc	Zero\n{41}Llest per guiar-nos?{41}
+1686938c3ac01583	El teu cos és gairebé invulnerable,\nperò les teves articulacions són\nfebles. Vaig guanyar apuntant aquí.
+169be0cfb07ec7ed	La galeria de {48}Tekkaman Blade{49}\nja és a la venda a la botiga.
+16b9ef6aedf45825	M'agraden les coses brillants, però tu ets\nmassa cridaner. Prefereixo les joies senzilles.
+16c52a76daca4560	T'ho reconec, Yatterman. Ets més\njove que jo i ja lluites pel bé!
+1723c954c7bbe62b	Aquest pesat vestit polimar no pot\namb el meu! I creies que em donaries\namb bales de plom? Vinga ara mateix!
+1777abd39ecd6fc8	Tria una il·lustració.
+1798bb14318cd7c7	Humans i robots... Viure en pau?\nNo m'hi oposo, però ho veig difícil.
+17dffd75014958d9	Quart color: {48}Yatterman-1{49}
+17ff883d4b6002fc	Tinc molta experiència amb robots grans.\nConec els seus punts cecs i els aprofito!
+1800f30aa8dd3017	La icona {48}Metralladora Gatling{49}\ns'ha afegit als ajustos de jugador.
+1804ef4701da2b09	No m'hi havia fixat, però aquesta armadura\nestà plena d'andròmines! Me'n dónes un?
+182388dc80cbaedc	La meva tecnologia és el cim de l'assoliment\nhumà! Una simple pistola no pot detenir-me!
+1882ec3909215148	Tens les articulacions plenes\nd'òxid i brutícia. Te les netejo?
+18dfd091a920e7cc	{4a01}{1}\n \n{32}Clac, clac! Zip! Bup! Bip!{32}\n
+1904c113bad8986c	... La teva forma de lluitar...\n... Fa molt de mal a la ciutat!
+190eb3a101dc8aae	{48}Vídeo d'obertura 2{49}
+1927c5064203ec62	No té res de dolent atacar de front,\nperò és fàcil contraatacarte.
+19357f4f66724c19	Brad\n{41}Parleu d'aquesta foto d'una\n festa de Halloween? La veritat\n és que les disfresses molen.{41}
+194c80000e7c9768	I què fa exactament el Ninja Científic?\nPassar-se el dia traient brillantor al casc?
+195164431d5fb62b	Quart color: {48}Doronjo{49}
+197d1d1ec83e042c	Doronjo\n{41}Ben fet, Boyacky! Sempre puc comptar amb\n tu! I tu també t'has portat molt bé, Tonzura!{41}
+19e9287a65380eca	Soldat de Galactor\n{41}Crideu tant com vulgueu! Ningú us\n ajudarà! Ningú pot plantar-nos cara!\n Galactor ho dominarà tot... Aaargh!?{41}
+1a07d811a96c362c	Sabia que la meva armadura aguantaria si\nevitava els cops directes. No em rendeixo mai!
+1a157b076d661216	He superat la vida i la mort per crear\naquest cos indestructible. Amb el\nteu poder mai podràs ferir-me!
+1a82fad97a47aad7	El tercer color de {48}Polimar{49}\nja és a la venda a la botiga.
+1a96eaa283cc874d	Ei, ho vas prometre! Vas dir que em deixaries\npujar a aquest robot gegant! Vull una foto!
+1b45b28e862a765f	Veig que ets un guerrer orgullós amb\nvoluntat de ferro. Tant de bo la propera\nvegada ens veiem com a amics.
+1b98280c29f6167f	Al principi em feias por, però no crec que siguis\ndolent... Potser no t'hauria d'haver guanyat...
+1b9ad6b7ee7e242d	Uy... No volia deixar-te tan malament.\nTranquil, t'arreglo en un tres i no res!
+1bb568c5ecd6b9f6	Llavors, enveina l'espasa. No\nvull fer mal a la teva ciutat.
+1bc95c76599dab1e	Mira dades especials de {48}Ippatsuman{49}\na la galeria de personatges.
+1bda8e95684d5056	Oooh... ♥Com més et veig, més m'agrades. Quin\ncruel destí, lluitar contra un home tan guapo!
+1c223d266139d145	M'has obligat a trepitjar-te amb força. Que\net serveixi de lliçó i deixa el mal camí.
+1c22a94a57a79212	Això és tot el que vas a donar, {4801}{1}? Seguiré\nsol. No vull que malgastis la teva vida així.
+1c34928fceef660e	Soki\n{41}Sí, jo també m'alegro de veure't, Ohatsu.\n Tenkai, pots trobar el camí a casa des d'aquí?{41}
+1c40d81fb8296678	El quart color de {48}Morrigan{49}\nja és a la venda a la botiga.
+1c4cdf3548310e8c	Ni intentis copiar els meus atacs.\nEl teu fràgil cos mai podria fer-los.
+1c541e06093bac71	Galeria: {48}Base de Galactor{49}
+1c71a2d1383d5067	Tekkaman Blade\n{41}No vaig a fugir... Qui vulgui fer mal\n a la humanitat és el meu enemic!{41}
+1c9412161418c22c	Sóc en Casshan, el Neoroider! Quedeu avisats!
+1ca424f80d84adc5	Tens un cabell fantàstic per ser un robot...\nQuin xampú i suavitzant fas servir?
+1cb6228b070bf888	CONNEXIÓ Wi-Fi DE NINTENDO
+1cc88cd53f1c7237	Gràcies per la lluita, Lightan! A en Six Majin\nli encantaria aprendre els teus cops brutals!
+1d4dc2b2e20db964	Eh, eh, eh! No agitis una cosa tan gran i perillosa!\nPodries trencar alguna cosa, i llavors què?
+1d5eef37a82fc88c	En què pensen les Forces Especials del Japó,\nconfiant la defensa del país a una noia així?
+1dbc4e5803164edf	{67f}:Torna
+1dfe4094be030bcd	Hayato\n{41}Jo me n'encarrego! Si encara pots\n moure't, marxa d'aquí de seguida!{41}
+1e19230e4262f7e4	Pots triar el tercer color de\n{48}Roll{49} a la selecció de personatge.
+1e1dac2fcdab3e75	Et vaig avisar que no em contindria. I ara, aparta!
+1e25d863b2f39ef2	Mira dades especials de {48}Ryu{49}\na la galeria de personatges.
+1e2e266ccd7ecb5e	{6af}{6b0}:Personatge {6b8}:Categoria {6b5}:Mira {6b6}:Torna
+1e53a87699d3808f	La icona {48}Z-Saber{49}\ns'ha afegit als ajustos de jugador.
+1e8d274896a53d42	Portada
+1e9f0c67d8c202d5	Creus que només fan falta coratge per guanyar?\nAlgú necessita posar els peus a terra.
+1eb2ca1a40c582ac	 \n \n \nComprovant la memòria Wii...
+1ee89c38149b8503	La teva armadura és tan feble que és com aixafar\nraïms amb un martell! Per això has perdut!
+1f2fd86b710c2bc6	Mira {48}Temple Daigo (cirerers){49}\na la galeria d'escenaris.
+1f3be1ba040c4648	Ken l'Àguila\n{41}Molt bé... És que... eh... veuràs...{41}
+1f6518d2cb10558e	{41}Som cinc guerrers units en un. Ens\n movem veloços com el vent invisible!{41}
+1f8a1178873c29b8	Quart color: {48}Roll{49}
+1ff00d3d883c3309	Perdona, he lluitat a mida completa. La propera\nvegada m'arronsaré amb el teu. Així serà just?
+201bd538c99e7eda	El tercer color de {48}MegaMan Volnutt{49}\nja és a la venda a la botiga.
+201ca21aa3db2af4	Quan tinguis temps, vine a Rainbow Village! Allà\nhi ha gent estupenda que et voldria conèixer!
+202988702ac258dd	Molt versàtil per ser un robot, però\nel teu disseny és antic. Dóna-li\nvidilla, converteix-lo en un animal...
+206bd5509e19c5bc	{41}Sííí!{41}
+20b69fd00dcf956c	Santana\n{41}Què et sembla? He reunit els\n metxes més brutals per lluitar en\n aquest Torneig de Superrobots.{41}
+20c55f5fb765937a	Saki\n{41}Us entenc, però en els meus dies\n lliures no porto ni armadura ni armes!{41}
+212d93f8a91cc1c1	El final de {48}Joe el Còndor{49}\ns'ha afegit a la galeria.
+21653724c3e95012	Ryu\n{41}...{41}
+216aaec96ecfce3d	Amb aquest kimono pots volar? Trencar\nroques? I desviar espases!? No és gens just.
+21a903dab2c167f0	HE... GUANYADOR! Aai! Encara\nem tremolen les mans de dolor!
+21d2d64532db9663	Jo... Estaves per tot arreu! Suposo que\nnecessitaves deixar anar tot aquest estrès.
+21f0cf7f5055ce96	Galeria: {48}{4c02}{37}{46}Bodega de l'Anell Orbital{4c02}{41}{46}{49}
+22196b39c06cdee1	El tercer color de {48}Casshan{49}\nja és a la venda a la botiga.
+2236befdbf272e08	Sempre dono exemple, i per això\nhe de guanyar cada combat.
+229b17b86046d237	Maneges molt bé l'espasa, però no\nés res comparat amb l'Estil Huracà!
+229c836a3d3ceb16	Vaja, Friender! El nostre\nveritable enemic ens espera!
+22b7c411640feeec	Soldat de Shadaloo A\n{41}Bloc A, tot buidat.{41}
+22c887dd29d8d402	Boyacky\n{41}Ja! I nosaltres estem farts de\n sentir-vos dir bestieses! Pagareu\n per cada ximpleria que heu dit!{41}
+236f4367f472e907	El veritable poder de Tekkaman exigeix\nun esperit serè. Fins i tot en combat,\ncal apreciar la bellesa de l'univers.
+237c24b5d90cfb57	Sense grup ni emblemes d'equip. Sembles un\nguerrer d'alta tecnologia, com el meu equip i jo...
+23c38d2b9eb95341	Contenir-se està malament. Em quedo\nquieta perquè em donis un cop de veritat?
+23c7776e2161f823	El quart color de {48}Polimar{49}\nja és a la venda a la botiga.
+23e45f0afbc66555	Pots frenar i accelerar el temps!? Jo,\nsi jo pogués, faria fotos encara millors.
+23f4defd474e94ba	Aixeca't i lluita una altra vegada!\nEncara et queden forces! Ho veig!
+240cdd524cee8a78	{48}Il·lustració especial 5{49}\nja és a la venda a la botiga.
+24651ea2356bf9c4	Com que no coneixes Hurricane Polimar!?\nSóc el protector d'en Washinkyo! Que fort!
+24d862a305a7ab1c	Galeria: {48}Gesellschaft (tempesta){49}
+2506ff0d130d4599	Sí
+2521a312f843437d	M'has sorprès. No esperava que\nningú pogués plantar-me cara.
+256005e96759e0f8	OPCIONS
+25912166d01ab69f	Que bé tenir un vestit de combat i un\ncanó així. En demanaré un al Dr. Llum!
+259adaef390a7152	No sabia que la Interpol tingués\nagents tan forts. El Ninja Científic no\npot descuidar el seu entrenament!
+25ac095bce418fee	Si us plau, no parlis de mi als teus superiors.\nSi el món sabés de mi, s'escamparia el pànic.
+25dee70c66a29f2c	Washinkyo? Vau tenir representant a la Cimera\nEspacial Internacional? Portaves la seguretat?
+2667167e9052d2b8	Tercer color: {48}Karas{49}
+267c00b275a853ff	Sempre dóna gust conèixer a algú\ntan just. M'alegra veure que els\njoves compleixen amb la seva part!
+2687e7602d75a844	El combat era tan tediós que no vaig poder\nevitar badallar mentre parava els teus atacs.
+269273ce07f725c9	La teva habilitat és impressionant... Però\nno sóc Cazador de rango SA per res.
+26b49395c4e71d65	Hauzer\n{41}GROOOAAAAAAAAARRR!{41}
+26d84ddd4e93d85d	Princesa Devilotte\n{41}Som l'autèntic trio del mal! S'ha acabat\n que guanyi el bé al final de cada episodi!\n Dominaré aquest món! Seré la reina!{41}
+271d84a71ab835e2	Raizo\n{41}Ja no ets només Batsu: ets Burning\n Batsu! Podràs seguir lluitant pel bé amb el\n teu nou poder i el teu sentit de la justícia!{41}
+274da913f84bc906	Per què mirar-me amb un objectiu?\nVine i t'ensenyaré alguna cosa que\nmai podries captar en una foto.
+275f95bc34974f65	{6b9}:Tria {6b5}:Mira {6b6}:Torna
+27779cc164ed9314	Amb {4801}{1} cobrint-me, mostrarem a\ntots el nostre veritable poder!
+27848ad93e23f3a2	Queda demostrat una altra vegada: la\npolicia no pot amb la banda Dorombo!
+278be1b67ab6194c	{6b9}:Tria {6ba}:Accepta {6bb}:Atura
+27991852587e6ff7	Ja m'he enfrontat a espases abans. No creguis\nque m'espantes amb el teu numeret de samurai.
+27af1d4834db1e28	Vector\n{41}MISSIÓ: NETEJAR BANYERA,\n COMPLETADA. BRUTÍCIA ELIMINADA{41}
+27bca654d1a7862c	Saps per què lluites? No podràs\nvèncer-me si no entrenes per a això.
+27ca2fe97988d40d	Quart color: {48}Polimar{49}
+27ccec0df6b8a232	Quin robot tan ràpid! Gairebé no et\ntrec a la foto ni amb l'objectiu ràpid.
+2832a047b13e6323	{6b5}:Comença
+285ff14a1fd197aa	Ens dóna l'espasa? Em pica\nl'esquena i no hi arribo!
+28664369442a9792	No et sents sola lluitant així? Tant de\nbo jo tingués... Eh... Res, deixa-ho!
+28b83c0048068924	Saps per què has de desembeinar l'espasa?
+29225c1d3c317a3e	Ets tan fort com pot ser un humà\nnormal. No ets rival per a un Neoroider.
+2928e54f68b507ad	Ep, si us queda un forat, truqueu-me! Mussol,\noreneta o fins i tot còndor, jo dono la talla!
+294c7767865633b2	Així que el teu Tekset el van fer humans. Està\nbé, però contra els Radam no serveix de res.
+29902f2a5ca33ba9	 \n \nError en accedir a la memòria Wii.\nConsulta el manual de la consola.
+29aa4feafa43fa91	Deu ser un alleujament veure't\ndesposseït de les teves creences.\nÉs com canviar la pell capa a capa.
+29adf26b1199b9f9	Ah! Se m'ha trencat el rifle!? A veure si\nm'ho arreglen per al pròxim combat...
+29af6117fb05421d	Empats
+29c625bf451cbbba	Roll\n{41}Serem els teus nous Cavallers de l'Espai!\n Et donarem suport en aquesta lluita!{41}
+29d15c8a4252b1cf	Tens velocitat i potència, tio,\nperò el que no tens és disciplina!
+29d7c9387882d8cb	No vols estirar-te a dormir? Deus\nestar tan cansat de tant viatjar...
+29dc9229464edc15	Sé que en el fons desitges la pau mundial, però\nhauràs d'entrenar més per ajudar a aconseguir-la.
+2a386f7ab1868a0b	Crec que aquí hi ha un gran\nreportatge. I tot gràcies a tu, {4801}{1}.
+2a3c4a8a7c28a7bf	Ets decidit i desbordes seguretat! Et\nseguiria al combat sense dubtar-ho!
+2a4e1224540481d8	Veig la frustració en els teus ulls. Em fa\nvenir esgarrifances. No paris... Segueix\nmirant-me amb aquests ulls furiosos...
+2a7e49cd9325a337	Amb tu a prop no em preocupa cap rival! Som-hi, {4801}{1}!
+2aa031026f8932c2	Ets un dels nostres? Què\nhi fas en aquest planeta?
+2aa71254f7907b17	Mira dades especials de {48}Frank West{49}\na la galeria de personatges.
+2aa745b80ffbf5a4	 \nVols desar?
+2aa8bb47096817da	Alex\n{41}Quina gràcia. Ja no estic\n cansat. Us ensenyaré el que pot\n fer un home amb mi {41}talent{41}.{41}
+2ac200390470a3b8	Un combat espectacular! Brillant!\nEspero veure't una altra vegada\nquan siguis un lluitador de veritat!
+2ad4923cdbb0fa77	{4c02}{3c}%Il·lustracions d'Ippei Kuri (Tatsunoko Production)
+2adbc868f3b0f80f	A més d'assenyat, tens presència d'heroi.\nSegur que amb això lluitaràs encara millor!
+2af0757f608562c5	Saki\n{41}Gràcies, nois! Significa molt per a mi!{41}
+2af332db9bf1251f	Compte, malfactors! Ippatsuman i {4801}{1} no\ndescansaran fins a alliberar el món de vosaltres!
+2b8c6eebaa4a537c	{4a01}{1}\n \n{32}Fiuuu!{32}\n
+2bd317eaaa0a3167	{41}Has vist això?{41}
+2bf0f5a154280a95	Frank\n{41}Mmm... Mm... D'acord, ja ho tinc.\n Si sortim d'aquesta, l'emmarcaré.{41}
+2c0a0865a772b6b0	??\n{41}...Zero... ...Zero...{41}
+2c0fe86ba93b5b16	El tercer color de {48}Tekkaman{49}\nja és a la venda a la botiga.
+2c32163de5c0bf0c	Raizo\n{41}Per què et poses així!? Hauries d'haver\n aguantat un atac com aquest! No ets tu\n el que sempre vol lluitar amb mi!?{41}
+2c39b1747b6b1e53	Com més grans, més dura és la caiguda\ndavant els meus punys! I ara aparta!
+2c4f279c15c8bf9e	Esperes que em cregui que no tens\nres a veure amb Shadaloo? Aquí hi\nha alguna cosa que no quadra...
+2c57979964fa392d	GUANYA 2P!!
+2c7a0c2cb9aac354	Tercer color: {48}Ken l'Àguila{49}
+2ce36798a1901fa4	Segur que no vas veure els meus punys tallar\nel vent! Aquest és el poder de l'Estil Huracà!
+2cf783b9d9842686	Pirata de les Neus 2\n{41}Qui ets...? Un moment! Si ni tan sols vas armat!{41}
+2d5527292e08c214	Ja pots jugar amb {48}Tekkaman Blade{49}.
+2d71647718ee3fb6	Mira dades especials de {48}Roll{49}\na la galeria de personatges.
+2d9fddbdab5f59e9	Ep, portes la roba trencada\ni esfilagarsada. Te la cuso?
+2db38f6fdecb1c3c	Sokkyu Go\n{41}M'he confiat massa al meu vestit\n i he descuidat el meu propi cos.\n He de fer alguna cosa!{41}
+2dc9a7429ef661c1	Pots veure {48}Il·lustració especial 2{49}\na la galeria d'il·lustracions.
+2dfaf7a09e7b3835	T-T-Tu ets Tekkaman!? De veritat!? Quina\npassada! Sempre et veig quan et reposen a la tele!
+2e2f5672485c4993	Ningú m'aturarà fins que\nhagi acabat amb els Radam!
+2e4217d64c2b2890	Tercer color: {48}Zero{49}
+2e5b67967ed18594	Temple Daigo (clar de lluna)
+2e6bb61c38641524	\nEl fitxer de {48}TATSUNOKO VS. CAPCOM{49}\nestà malmès i no es pot fer servir.
+2e733edababd3f2f	Doronjo\n{41}Sí! Per fi! Sense Yatterman pel mig, som els\n campions del món Tatsunoko-Capcom!{41}
+2e9b59065efc5a15	Ai, tio... Ets un autèntic lluitador.\nGràcies per les fotos i la lliçó, me'n vaig!
+2ef560e69c81adcc	Treure-li alguna cosa a algú també és una mostra\nd'amor. Ara apunta al meu cor i prem el gallet.
+2ef71b5e152ffda3	No se'm donen bé les dones com tu.\nBusca algú menys virtuós que jo.
+2efd595655f6651c	Arca de Yamato
+2f2580ee6078e2f5	És igual quantes armes tinguis,\nla Llança Tek acabarà amb tu!
+2f31628f66853911	Tercer color: {48}Polimar{49}
+2f5846c3316d27ea	Em recordes a una amiga meva... Les dues\nhauríeu de deixar de fer el bèstia tota l'estona.
+2fbacf0c96b7c6f7	Joji Minami\n{41}Vaja, acabo d'entrar i ja he de sortir una\n altra vegada? Ho sento, Pegas,\n aquestes reparacions hauran d'esperar.{41}
+2fd01368101405c8	Joe! Quan dono una ordre, es compleix! Res\nde llançar el Míssil Ocell sense el meu permís!
+2ffd12d7407d0250	Lluita contra els amics\ni demostra que n'ets de bo.
+300b185cdb4180e5	Així que tens una arma per a cada atac?\nPfff... En tinc prou amb el meu Kendamagic.
+3024496bc6994491	La icona {48}Emblema Zan{49}\ns'ha afegit als ajustos de jugador.
+302f56112ad34d39	{6b9}:Tria {6b5}:Compra {6b6}:Torna
+3050d8fe10c715cb	Tekkaman Blade\n{41}No queda més remei que aturar un ésser tan\n malvat si volem salvar la gent de l'univers!{41}
+3072b3358ee22bd8	Una robot mona que a més és\nserventa? Però també es pot exagerar.
+30828caa32e586d3	Quin bon exercici! No t'ho prenguis malament,\nperò lluites bé per ser un vell robot psíquic.
+30aeaba1b0d8ad02	Mira dades especials de {48}Viewtiful Joe{49}\na la galeria de personatges.
+30f8be537110799a	Hauzer\n{41}GRAAAAARGH!{41}
+30ff46fb46e4c9b2	... No ets el Karas d'aquesta ciutat... ...\nÉs la meva ciutat... Torna a la teva...
+310c9b3516a732fd	{6b9}:Tria {6ab}:Accepta {6ac}:Torna
+31486ee9d5616e55	{6af}{6b0}:Escenari {6b5}:Accepta {6b6}:Torna
+316016567c3376e3	La icona {48}Emblema de Yatterman 2{49}\ns'ha afegit als ajustos de jugador.
+3163aa7e7f702a30	Hakushon 2
+31a5006912519ea5	{6ab}:Comença
+3225c49946cac09a	El tercer color de {48}Ippatsuman{49}\nja és a la venda a la botiga.
+328c293a33c905f7	{4a01}{1}\n \n{32}Bip, bip!{32}\n
+329e5c432da7cec5	Ken l'Àguila? Més aviat Ken el Canari!
+32b77a958f24d9c3	S'ha acabat jugar als superherois.\nVés a casa abans de fer-te mal.
+33add1b104005135	Pots triar el tercer color de\n{48}Frank West{49} a la selecció de personatge.
+33e64fe541fbaa57	La veritable amistat neix de les cendres\ndel combat. No hi ha tresor més gran!
+34120142c2e9b67a	{6b9}:Tria {6b5}:Accepta {6b6}:Atura
+34353c5b4e56aefe	Escac i mat. T'has quedat sense jugades.
+344286f6c1e51f16	Peeeerdedor! Peeeerdedor! No t'enfadis\namb mi! Paga-ho amb els teus alienígenes!
+3457a9d6fa5edb0d	La icona {48}Emblema VS.{49}\ns'ha afegit als ajustos de jugador.
+3485206799432d28	Hi, hi! Crec que m'estàs començant a agradar.
+34d34ad8b39f5e16	Per més que ho intento, no\naconsegueixo odiar un xerraire com tu...
+34fe0f43c8cd1ff6	És igual qui siguis o com ho facis.\nLluita pel bé a la teva manera!
+3547407c56a5a2c1	El teu lloc no és el camp\nde batalla... ...Vés-te'n ja...
+35cb42e73733ab11	{4a01}{1}\n \n{4701}{1}{32}Brrrum, brrrum!{32}\n
+35e1fce98d18c3e2	{48}Il·lustració especial 5{49}
+366374eb11747f64	{6c0}{6bf}:Personatge {6b8}:Categoria {6ba}:Mira {6bb}:Torna
+3690fcfc29461537	Mmm, la família Bonne era un\nrepte més gran que vosaltres...
+3691b40f66ed7ee7	Vens a fotografiar l'excavació?\nI com ho faràs dormint a terra?
+369605a831f41335	Uf! Quin combat tan ràpid.\nEm vaig quedar sense alè!
+36ed47837a580f75	Eh... Sento ser jo qui t'ho digui, però\nno crec que lluitar sigui el teu fort.
+36eeee542bb8d2ba	Els tres sembleu dolents típics de dibuixos\nanimats. Què? No, no era un afalac!
+3729c58b5d54cd0f	No compris aquest article.
+375105a9ea2e9b8b	Esperi... Això no és un vestit, oi?\nSembla fet de components biològics!
+37634c7d02f59784	Sí... Ets fort... Per ser un aficionat.\nNo pots amb un professional com jo.
+3772390710e48dfb	Pots veure {48}Vídeo d'obertura 2{49}\na la galeria.
+37754129acb17186	El quart color de {48}Joe el Còndor{49}\nja és a la venda a la botiga.
+37ba8347b5732576	No em crec que hi hagi nens usant metralladores\ni trepants com a professionals. Quina bogeria!
+37efcc65e16e3a85	Pegas\n{41}...{41}
+38288a1fb1ec4e66	La meva armadura ha aguantat pels\npèls! He de donar-li les gràcies a Roll.
+3835c4b121d2c711	Joji Minami\n{41}Tekset!{41}
+3835ee18cf57da3f	El meu cos és gairebé invulnerable. Els teus\natacs no han deixat ni una esgarrinxada.
+3853fe2ce656c083	Hi ha alguna cosa en tu que... no encaixa.
+387b936cd47e2816	La icona {48}Logotip de CAPCOM{49}\ns'ha afegit als ajustos de jugador.
+3899c6b8d1dc0235	{48}JOC EXTRA{49} s'ha afegit\nal menú principal.
+38b12ea9c8ce2120	Mai havia vist tanta convicció amb tant de\npoder! Rivals així de forts són molt rars!
+38dcdec62f384dfa	Mare meva, no havia vist mai una\narma així pels carrers de Brooklyn!
+38f1875d49865ce7	♥Ai, mare! Quin noi tan guapo!♥Espero\nque algun dia lluitis al meu costat.
+390082fdfbd593b5	Tercer color: {48}Chun-Li{49}
+3906099739e1fcc3	Tekkaman Blade\n{41}Je... No importa el que\n siguis, vaig a acabar amb tu!{41}
+3921ad0af7af3d64	Santana\n{41}Hola! No volia espantar-te! Digue'm\n Santana. Sembla que et falta una\n mica d'acció. T'interessa un torneig?{41}
+3956902d22184f4c	I guanya l'autèntic! Ho sento, un\nimitador com tu no té res a fer!
+39d0a536154a3583	Creus que hauries d'haver guanyat?\nHo sento, però no tens el que fa falta.
+3a8388bd949b83e0	Chun-Li\n{41}Per defensar-se n'hi ha prou amb el\n kung-fu i un bon txi. No calen armes rares...{41}
+3aac7eeddd6d029a	Veig que domines aquesta arma, però tanta\npràctica no serveix de res si no encertes a ningú.
+3ab8c614e8de9fbc	Pots triar el tercer color de\n{48}MegaMan Volnutt{49} a la selecció de personatge.
+3b7790fba377ae3b	Yatterman-1\n{41}...{41}
+3bcf615eadef61bb	Mira dades especials de {48}Polimar{49}\na la galeria de personatges.
+3bd3c2ccf376e0d7	Mira {48}Base de Galactor{49}\na la galeria d'escenaris.
+3be15c82550ad101	{4a01}{1}\n \n{32}Gyaaaagh!{32}\n
+3c4d3ff4a56b02ae	Yatterman{3c}1\n{41}Quin ensurt m'has donat! Sort que estàs bé...{41}
+3c7f9195dcbb3246	La tragèdia dels perdedors és creure\nque estaven a punt de guanyar.
+3c9d6c266236690b	Ja pots jugar amb {48}Yatterman-2{49}.
+3c9fe4735d63565f	Sembla una noia que sap divertir-se.\nM'acompanyes al món dels malsons?
+3cca99903eb3f68f	Morrigan\n{41}Ay... No, no tan ràpid! Pren-te el teu temps.\n No hi ha pressa... Fem-ho a poc a poc...{41}
+3cd551d57b53550a	 \n \n \nFitxer creat.
+3d317f838ca705b9	Quart color: {48}Chun-Li{49}
+3d5cbcd3b786b7f1	Vaig deixar d'apuntar i et vaig disparar tot el\nque tenia. Per això diuen que sóc tan lògic.
+3dcb0645be9e6510	Ja ho entenc. Carregues energia en\naquest canó de mà abans de deixar-la\nanar. Quina joguina tan elegant.
+3de4cac9961b40a3	Viewtiful Joe\n{41}Eh, eh, eh! Què passa!? Es mou una altra\n vegada l'equilibri de les dimensions?{41} 
+3e07fda6d5f23212	Manabu\n{41}Ha, ha! He tornat a guanyar!♪{41}
+3e0a08016c6aa918	Ets bastant ridícul. No crec que un\npallasso com tu em pugui vèncer mai.
+3e40db7e96e5aab2	Esperant el rival.
+3e59c7bb25ba7c68	No m'hauria imaginat mai que una nena\nfos tan forta! Què gran és el món, eh?
+3eb0eae32dc96578	Els meus punys s'han polit fins a la perfecció.\nLes teves plaques d'acer trencades són la prova!
+3eb7a770c4e3bb49	Soldat de Galactor\n{41}Eh!? Qui ha estat!?{41}
+3ec5c6f0085b872d	 \n \n \nSegur que vols continuar\nsense desar ni carregar?
+3ee5c8dae0bd97ba	Mira dades especials de {48}Zero{49}\na la galeria de personatges.
+3ef74d51c09a73b3	Això era el rugit d'un huracà? Ho\nsento, no em tremolen les cames.
+3f30990b2251bd7d	El final de {48}Karas{49}\ns'ha afegit a la galeria.
+3f40368161eb510f	ARCADE
+3fe5c13c334ebbc3	Què, no estaves llest? Tanta por em tenies?
+3fecd5970421979f	Tens molt talent, per què necessites\ntrucs bruts per guanyar!?
+400ef0f30f08cb33	Gran combat. Saps utilitzar l'espasa i\nel teu estil és impecable. Espero tornar\na lluitar, senyor samurai espacial.
+406ae406cccade73	Pilot\n(Tinc un propòsit...? Alguna missió\n que complir...? No tinc res, res de res!)
+40733a37e110bed1	La icona {48}V-Watch{49}\ns'ha afegit als ajustos de jugador.
+40833ff5f68be11c	Pots triar el tercer color de\n{48}Ken l'Àguila{49} a la selecció de personatge.
+409cd37a65178f28	{4a01}{1}\n \nUna setmana després...\n
+411ed63eafe89167	Apa!♪Tímida i sexy a la vegada! Ets\nincreïble! (Silvia podria aprendre\nun parell de coses d'ella...)
+4131dd74aa55f987	Penja la llança. Parles molt, però el teu\nentrenament no s'acosta ni de lluny al nostre.
+416ec87d2adc9270	Ohatsu\n{41}Soki! Estàs viu! Quin alleujament!{41}
+4173091451a17762	Portis els raigs làser que portis, els\nesquivaré tots! Aquest és l'estil huracà!
+41902572834f9554	Relleus amb un company... Té ja! És\ncom un combat per parelles de veritat!
+41b2dce2cc1ad6aa	Veig que saps el que és lluitar pel bé. Si\nsegueixes per aquest camí, seràs encara més fort.
+422dbac7f0be16d5	{4701}{1}Karas\n{41}La meva existència està dedicada a\n protegir aquesta ciutat. Derrotar-te és\n només una de les meves moltes tasques!{41}\n
+424c0e8892ad3ec0	Síííí, nena! És molt visual!
+42708202803e6ce5	El final de {48}Zero{49}\ns'ha afegit a la galeria.
+42a3e82be9320603	La icona {48}Casc de Saki{49}\ns'ha afegit als ajustos de jugador.
+4326dbe6a74ae5a5	Només unes esgarrinxades i gairebé sense gastar\nmunició. Una victòria perfecta per estalviar!
+4336de9baa2c861a	Quina disfressa tan xulo!\nM'ho deixes provar? Porfa?
+4393284b46d26004	El tercer color de {48}Jun el Cigne{49}\nja és a la venda a la botiga.
+43efeb2e46980f20	No m'esperava que fos tan ben armat. La teva\narmadura no és gaire diferent de la meva VS.
+440efd361234269f	Morrigan\n{41}Aaah! D'acord! Doncs molt bé!{41}
+44345536848f5729	{4a01}{1}\n \n{32}Clic!{32}\n
+44526d0819fd9a69	El primer és el primer, col·lega:\napunta i després dispara! M'escoltes?
+447e7d49025699f2	Casshan\n{41}Aaah... argh!{41}
+447edc61c9ed22b2	Només em mouen l'odi i la ira contra els Radam!
+44cff0c05c735fa9	La icona {48}Mobi-Chan{49}\ns'ha afegit als ajustos de jugador.
+44d1d8f67777f868	Espero que ningú pensi que he pegat a una noia\nperquè sí. Crec que me n'hauria d'anar a casa.
+44d32b4a1f024f3e	He guanyat el combat, però sento que com\na dona he perdut contra tu. Per què serà?
+4540bef6792260ec	La galeria de {48}Zero{49}\nja és a la venda a la botiga.
+4571cb9dbe3724bf	Mira dades especials de {48}Tekkaman Blade{49}\na la galeria de personatges.
+457d57af903ac2ba	Yatterman{3c}1\n{41}Si alguna vegada tens\n problemes, jo aniré a salvar-te!{41}
+45b8d9989f40602e	... Mai no havia vist un dimoni així...\n... El mal adopta moltes formes.
+45e1c52b9056e830	Quart color: {48}Batsu{49}
+460073c776fee337	Boyacky\n{41}Oh, sí! N'estic seguríssim! Fa un moment rebia\n aquí mateix el senyal de la Pedra Calavera!{41}
+46108ef35067254f	Pots triar el tercer color de\n{48}Doronjo{49} a la selecció de personatge.
+4632c90613911bbd	Un món on humans i robots visquin\nen harmonia? Em costa creure-ho...
+4637c2494c1612e5	Tanta armadura per empassar atacs que podries\nesquivar. Tens malament les prioritats, amic.
+46916a0fb605c166	Alex\n{41}Qui dimonis sou?{41}
+4699c3429c220416	Què vol la Interpol? Segons el que\nresponguis, decidiré quant de mal et faig.
+46b1d99b4e125494	Qui intenti detenir-nos sortirà ferit.\nI això inclou els nens com tu.
+46c5b36d926faaba	MegaMan\n{41}Genial! Quants refractors! Suposo que\n això és el que protegien els Reaverbots.{41}
+4717f123df1d618a	Saps alguna cosa si més no dels plaers del\nmón fosc? Molt bé. Deixa'm ensenyar-te.
+47182bf8cb35abbd	Doronjo\n{41}Ha, ha, ha! Us heu quedat sense\n paraules! Que estrany! Doncs\n encara queden més trios malvats!{41}
+47a8eda9f558036c	... La ciutat... ... Està... està creixent...
+47d16e5d86b03c08	{41}Emergència! Emergència! S'acosta a gran\n velocitat un cos d'energia desconegut!\n Tekkaman, prepara't per al combat!{41}
+47de42ad7d62278b	No em fan pena els perdedors. En comptes\nd'odiar-me, odia els teus propis defectes.
+4851f1bfe775fbbb	 \n \n \nCreant el fitxer...
+4857364803598dbd	La icona {48}Friender{49}\ns'ha afegit als ajustos de jugador.
+487b6b1548b96751	Galeria: {48}Casshan{49}
+48b0aa9ff9aa7ece	El quart color de {48}Alex{49}\nja és a la venda a la botiga.
+48e29903d30c67d8	No puc abaixar la guàrdia contra\nalgú que em coneix tan bé!
+490298aed3ba6fdf	Hala, l'autèntic Polimar!? QUINA\nPASSADA! Em signes el casc!? Posa-hi\n{41}Per a en Joe, el meu fan número 1{41}!
+492d07e57c74a8b0	Fins i tot el remolí més violent es debilita.\nPer sort, ha valgut la pena tenir paciència.
+493cef6f0bd43fdc	Quart color: {48}Karas{49}
+494a485c54ccd9d5	He trigat més del previst. D'acord, la pròxima\nvegada no raono i vaig directa als punys!
+49618fe35b763d28	Soldat de Galactor\n{41}Oblideu-vos de la missió!\n Dispareu-li! Dispareu-li ja!{41}
+496421c0d8ce447a	Galeria: {48}Ippatsuman{49}
+497bce1c59bbb167	Mira dades especials de {48}Yatterman-1{49}\na la galeria de personatges.
+498be327bd717b88	Hem fregat el terra amb ells!♥
+49aa35e281dcfeeb	Ken l'Àguila\n{41}Ha estat gràcies a tu. Has salvat la\n realitat. Tots t'estem molt agraïts.{41}
+49b3022bb3475a12	Odio admetre-ho, però ets\nfort, {4801}{1}. M'ho has posat difícil.
+49df83bb36415efe	Bon combat. Ja que estem només noies,\npodríem parlar dels nostres exnòvios.
+49eb346cde31a51c	El final de {48}Chun-Li{49}\ns'ha afegit a la galeria.
+49f0ff6ba9da1baa	{41}ROOAAARRR!!{41}
+4a0b26c2f2292b32	Vaja, vaja... Em sembla que\nhas estat gandulejant, Ken.
+4a1728a634764add	Que mono i que educat que ets!♪Potser\npodrem entrenar una altra vegada algun dia.
+4a2bf08f74909532	Mira {48}Bodega de l'Anell Orbital{49}\na la galeria d'escenaris.
+4a4be5c7bf6705bc	M'has donat una lliçó. He conegut centenars de\ngrans lluitadors, però mai un que fos fotògraf!
+4a4d465552af3b20	Lightan\n(Hem de trobar la forma! La\n trobaré! Em faré més forta!)
+4a57300e5c24ec3a	Ets policia o alguna cosa així? Senyora,\nm'agradaria saber què dimonis passa aquí!
+4a5877281cad74f6	Si vols ser com jo, has de\nperfeccionar el teu esgrima.
+4a706b3df90c4f05	Els cops fan molt més mal que\nles bales i els làsers... Ai, ai, ai!
+4a750727ce68fa6b	Terres verges de la Xina
+4a7556b83624d6b7	Galeria: {48}Yatterman-1{49}
+4a76214abc9899d6	{6b9}:Tria {6ab}:Accepta {6ac}:Atura
+4aa9fe1dffc3f117	Argh! M'has trencat els servos! Quina\npunteria tens, noia, d'això no hi ha dubte!
+4ab22cf210d5dc6e	Mira {48}Gesellschaft (tempesta){49}\na la galeria d'escenaris.
+4ae9fde974da4d42	Soldat de Shadaloo B\n{41}Bloc B, tot buidat. Revisem el perímetre.{41}
+4af980642e31dc4f	{6b9}:Tria {6ba}:Accepta {6bb}:Torna
+4b45a2286c7432c5	El Ninja Científic s'aixeca sobre els fonaments\nindestructibles del nostre treball en equip!
+4b51900c72920ece	Soldat de Galactor\n{41}Ha, ha, ha! Agafeu el que vulgueu\n i després acabeu amb tots!{41}
+4b6f63d72fba4efc	No sabia que et podies convertir en\ntrepant! Apa! Gairebé em fas mal!
+4b91d6eb454cb9a5	... La teva presència és un mal presagi per\na la ciutat... ... Destruiré tots els dimonis!
+4b95d0d96f062f85	Yatterman{3c}2\n{41}... Eh...?{41}
+4bad2ed0ad3d7323	Crec que ja basta per avui. No vull\nembrutar aquesta cara tan maca.
+4bfabb8d9ec789da	Ho admeto, ets molt atractiva... I què?
+4c06526661f8ee24	Quart color: {48}Ryu{49}
+4c336445ea46f84b	Jo em jugo la vida cada dia. Els teus cops\nde puny són de qui mai ha pegat a ningú.
+4c388fb7768caa4b	No havia vist mai puntades tan fortes.\nNomés em vas donar algunes perquè\nencara no m'havia fet a la teva velocitat.
+4c70b0114679b465	Et dono la revenja quan vulguis.\nCom, a l'espai? Serà un honor!
+4c7906ba53e9ca9f	Morrigan\n{41}Perquè jugues brut! Hum! Aaah! Odio\n perdre! Podries ser més tou! Per què\n no puc guanyar ni una vegada!?{41}
+4c9c95c7db89dfc7	Galeria: {48}Chun-Li{49}
+4d0f5d185e704fae	{41}Gyaaarrgh!!{41}
+4d2b5c9a607f6cf1	Els meus motius no són tan nobles com\nels teus, però... No puc permetre'm perdre.
+4d50c38375f3be0c	El final de {48}Tekkaman Blade{49}\ns'ha afegit a la galeria.
+4d6374b83aa568a0	 \n \n \nNo hi ha dades desades.
+4d67cd7e396b00fb	Ken l'Àguila
+4d67e0ff686ada52	Tonzura\n{41}No anava a perdre representant\n a l'equip Tatsunoko!{41}
+4d8ce94773787e02	Galeria: {48}Terres verges de la Xina{49}
+4dbf8d72fd4eeae3	Princesa Milenjo\n{41}Acabar amb vosaltres, santurons,\n ens acostarà a l'Ocell de Foc! La\n princesa Milenjo així ho decreta!{41}
+4e009cc977ba5d26	Aaah... Feia temps que no m'exercitava\naixí. Demà tindré agulletes.
+4e1781677add23e1	Em costa creure que algú lluiti tan bé\nsense cap arma acoblada. M'impressiona.
+4e298ac5a2150eee	Takeshi Yoroi\n{41}D'acord! No me'n contindré!{41}
+4e328faf589c194a	X\n{41}Zero! Que bé! Has despertat!{41}
+4e3a46035d556722	Pots triar el quart color de\n{48}Batsu{49} a la selecció de personatge.
+4e6abb71ccd11a3e	Portada (una altra versió)
+4e8d9ccb4a1edae1	No vull fer res dolent a la teva\nciutat. Només persegueixo la banda\nDorombo. Em deixes passar?
+4ef15b7ca0bd0a49	Pots triar el quart color de\n{48}Hakushon 2{49} a la selecció de personatge.
+4f0c016f66de4c9a	Takeshi Yoroi\n{41}Jo sempre vaig pensar que entrenava\n per lluitar millor contra els dolents, però...{41}
+4f0f595c08407a69	D'acord, {4801}{1}! Hora del posat de la\nvictòria! Yatter! Yatter! Yatterman!
+4f133b7a310e96e6	Et sents gran amb aquesta pistoleta?\nCreies que podries tocar-me amb això?
+4f382330cd6ab657	El final de {48}PTX-40A{49}\ns'ha afegit a la galeria.
+4f480beca1602a6b	Aguantes bé els cops, i te n'emportes\nmolts perquè hi ha molt on donar-te.
+4f63e265a83e2c3c	D'acord... Això és el que hi ha. Tu i aquests dos\nidiotes teniu tres segons per desaparèixer.
+4fb784900c5cc3a5	Si alguna cosa et preocupa,\net puc donar algun consell!
+4fbd5eff10b1bba0	Ken l'Àguila\n{41}No ens rendirem! Llestos tots?\n Nom científic: Torbellino!!{41}
+503df78b61b9107e	Morrigan\n{41}D'acord, una més! Si us plau? Juro per\n la meva vida que aquesta la guanyo!{41}
+504684f276a8c576	Recordo quan jo era l'única lluitadora.\nS'ha d'entrenar per seguir a dalt!
+505f7381d481b31d	Què? No vols que vegi què hi ha dins de\nl'armadura? Això em dóna encara més ganes.
+50635abb6abae4a2	Els teus atacs són dolents perquè ho dónes tot\na la disfressa. Què ets, un artista de carrer?
+5079447330c2785c	Manabu\n{41}...{41}
+50a7d1829fd747f0	La icona {48}Emblema de Dorombo{49}\ns'ha afegit als ajustos de jugador.
+50b39ebce0b83c27	Yatterman{3c}2\n{41}Eh? Aaaaaaah!{41}
+50da5cd2ad27404c	De veritat creia que eres un vilà. No sabia que\neres d'una organització secreta. Culpa meva.
+51a2c4dfb154af79	No enganyaràs ningú amb el meu nom!\nEts un impostor i faré que et detinguin!
+51af70f2d955c752	La icona {48}Emblema Ninja Científic{49}\ns'ha afegit als ajustos de jugador.
+51c509ebb7ae0c31	Chun-Li\n{41}Ja m'esperava unes defenses\n així de bones. Per sort...{41}
+51c9ffbb10f1c28e	Si vas a vestir-te com jo, hauràs de pagar-me\nla llicència. No s'imita gratis una famosa!
+51d08da0bc6fb19a	Vaja, Pegas! El futur de la\nhumanitat depèn de nosaltres!
+529364cc70796356	Llanço aquestes plomes shuriken a la velocitat\ndel so. Ets lent com un cargol. Està xuclat.
+52b51e7e38690d2c	Joe el Còndor\n{41}Calma, Jun! Per molt malament\n que es posin les coses, només\n podem fer una cosa. Veritat, Ken?{41}
+52dcadc3466802f9	El final de {48}Roll{49}\ns'ha afegit a la galeria.
+530579f0f9c8fa9c	Ho sento, senyora, estic en una\nmissió per la humanitat. No tinc\ntemps per a les seves temptacions.
+5319ccec018fb739	La pròxima vegada porta els\nteus companys al combat!
+53295f6bbc3ee892	El quart color de {48}Viewtiful Joe{49}\nja és a la venda a la botiga.
+5374579c2c6f9146	Què se sent al caure? És tan\nagradable com pensaves?
+53893c642a32e728	Per cert, {4801}{1}, encaixaries molt bé en el Ninja Científic.\nT'uneixes a la nostra lluita contra el mal?
+542db9a74d6dfba6	Mira dades especials de {48}Alex{49}\na la galeria de personatges.
+54442cc2c4e5631d	Aquesta fotografia es dirà {41}Misteriós karateka\nmanejant ones d'energia{41}. Què et sembla?
+545b81dc8945cd4f	Tens un cor bondadós. Tant de bo\nmai et trobis amb ningú que t'ho robi!
+545fcd2004ad1e93	Vaja! No està malament, {4801}{1}! Aquest\núltim l'he notat de veritat!
+54664282231307cd	Sens dubte ets fort! Però vas\nperdre part de la teva humanitat per\naconseguir-ho, i això et fa feble.
+547f13c6ec926d16	... Aquest home... No és del tot humà!...\nHi ha sang de dimoni a les seves venes!
+54890e1a3ac66a28	És fàcil lluitar contra algú que sempre ataca\nde front. Canvia de tàctica de tant en tant.
+549646f55accfaaf	Hala... ♥Quina dona tan madura\ni forta! Ets un exemple per a mi!
+54a3db9e5e305ffb	Els tres no sou tan dolents com\nsembleu. I si canviem de vida?
+54bdf8a2d4eaf137	El quart color de {48}Saki{49}\nja és a la venda a la botiga.
+54efac18695da699	Zero\n{41}X...? ...Ah... He tornat...{41}
+55147e1fbad52afe	Hi, hi! La banda Dorombo guanya una\naltra vegada! Que bé que has lluitat, {4801}{1}!
+556343c13e620367	Què patètic... Torno a la base!
+5584ed86aab1f540	{4a01}{1}\n \n{32}Brrrum, brrrum!{32}\n
+559aeb16605981c6	Aquest VS no es va fer per lluitar amb\nhumans. Però com que no em continc,\na tots els encanta lluitar amb mi.
+55a47bd554b25277	VERSUS
+55e8ede39b6a7bea	La icona {48}Retrat de zombi{49}\ns'ha afegit als ajustos de jugador.
+55eb425f1215d0a2	No crec que posar {41}Lluitador de\ncarrer de veritat{41}en el currículum\nt'aconsegueixi moltes entrevistes.
+55fdbbe102b30371	Tekkaman\n{41}La vostra primera missió és expulsar\n l'invasor anomenat Pylon. Llestos\n per a la vostra primera missió!?{41}
+560768ce78b90805	Raizo\n{41}Tranquil, fill. És la força del\n teu esperit, que està bullint!{41}
+562f24d08aab8711	{48}Il·lustració especial 2{49}
+564c02842db315df	Sé que véns d'un planeta llunyà, però no siguis\ntímid. T'he portat molt plom de benvinguda.
+566e87167c791edd	Yatterman{3c}1\n{41}Cal sortir d'aquí a corre-cuita!\n Tremola fins al teixit de l'espai!{41}
+56b7f56a9d370368	Hala, un fals jo! Però quin nivell de\ndetall! Suposo que imitar SÍ és afalagar.
+56d346bf947cbc9d	Protegiré aquest planeta i lluitaré\ncontra qui vulgui danyar-lo!
+57543dd7b0870fb3	Sóc Soki, flagell de dimonis, destructor\nde la foscor! Sóc l'Oni de les Cendres!
+57ce950d94c36093	Joe el Còndor\n{41}Ho sento, no hi ha temps. Els\n sensors han detectat una altra\n organització malvada. Me'n vaig!{41}
+57e2ef0a2c71576b	Jun el Cigne\n{41}Crec que tornaré a ser una noia normal.{41}
+5804a3a49a73e295	... No ets més que un pollet... ...\nOblida tot això i torna al teu niu...
+58313dd1662de9c8	{6b8}:Tria {6b5}:Accepta {6b6}:Torna
+5837e51716c382ed	Yatterman{3c}1\n{41}Yatter-Wan! Reuneix a\n tots i posa'ls fora de perill!{41}
+5851774a7d4d7e24	Ets massa impulsiu per lluitar bé. Planeja\nels teus atacs abans de llançar-te.
+58791b22f6714771	{48}Il·lustració especial 4{49}\nja és a la venda a la botiga.
+58955454ef5cab0d	Si et passes el dia fent fotos,\nés clar que et guanyaré!
+58a2002037410ac0	Quart color: {48}MegaMan Volnutt{49}
+58a395f0ea32f60a	Creus que pots amb mi amb aquests atacs tan\npatètics!? Posa-hi cor i ànima si vols guanyar-me!
+58dbc12b370aa996	Apa! Ets un professional!\nM'ensenyes a moure bé els peus!?
+59094b1f0bb09b80	La icona {48}Escombra{49}\ns'ha afegit als ajustos de jugador.
+5912bd33520f0404	Si ja has acabat de saltar\ncom un conill, surt del mig.
+591c8f371c956d1e	La icona {48}Cinturó negre{49}\ns'ha afegit als ajustos de jugador.
+591e7134d881b85c	Si alguna vegada estàs en dificultats,\ntruca a Yatterman i allà estaré!♪
+595a8486e9b4a5ba	Mira dades especials de {48}Tekkaman{49}\na la galeria de personatges.
+5995d98c1edfb067	{4a01}{1}\n{4701}{1} \n{32}Brrrum, brrrum{32}\n
+5998819016902bf2	Entenc que perdre així la teva família t'ompli\nd'odi. Però un cor ple d'odi no et farà més fort.
+599c354d5cfcb9b3	Takeshi Yoroi\n{41}Quan lluito amb tu i amb l'Alex, sento\n que teniu un objectiu més alt. Hi ha\n alguna cosa pura en els vostres punys.{41}
+59f6da20f1b5dd91	Mmm... És karate estil Shimazu, no?\nSembla que avui dia el fa servir tothom.
+59f849dfa204568f	Mira {48}Temple Daigo (clar de lluna){49}\na la galeria d'escenaris.
+59f9c8ee89d907d8	Em sorprèn que sàpigues fer la teva\nfeina. Amb aquesta actitud\ndespreocupada no protegiràs la Terra.
+59fd9580d351be06	Canvia la configuració del joc.
+5a018d69e93b2ce4	Derrotaré jo mateix a tot el\nmal del món! Hurricaaaane!
+5a5be0e96af461a0	Pots triar el quart color de\n{48}PTX-40A{49} a la selecció de personatge.
+5ac723e4882e1e27	Yatterman{3c}1\n{41}Ho has aconseguit, Saki! Lluitar\n al teu costat és molt divertit!{41}
+5afccd08701be4a4	Mmm... No es mou. Vosaltres dos! Traieu el pilot\ni afegiu aquest robot a la nostra col·lecció!
+5b27ab76d14a196b	{6b2}{6b1}:Personatge {6b9}:Mou {6b8}:Categoria {6ab}:Veu {6ae}:Model 3D {6ad}:Color {6ac}:Torna
+5b4ecb6c3eda43a6	... Acabaré amb tu... ... No tornaràs\na estendre la teva immundícia...
+5b81aed04e17ed11	Així que sou ninjes que fan servir la ciència?\nNo ho entenc. Què voleu aconseguir?
+5b9f9cacc462ca84	No portis una espasa a un tiroteig.\nCrec que has après la lliçó, no?
+5ba7dd7004f024b5	Soldat de Galactor\n{41}De debò vol passar-se la vida perseguint\n un estúpid lluitador de carrer japonès?{41}
+5bb13e7d822ace63	He lluitat amb tants robots sonats que\nun encenedor gegant no n'hi ha per tant.
+5be7bf24f1f336a4	Galeria: {48}Les Vagas{49}
+5bfc7f33c5a9633e	Galeria: {48}Kaijin no Soki{49}
+5c063247f2f76827	Tant de bo m'enganyessin uns\natacs tan vulgars i previsibles...
+5c414b59e644d314	Veïns\n{41}Aaaah! Un monstre! Socors!{41}
+5c6e04f61f849d89	Has acabat de jugar a superheroïna,\nnena? Vés a casa abans de fer-te mal.
+5c85a5c3f58e1ac2	Tú...! No ets humana! Què ets!?
+5cb01dd3e923b092	El veritable poder no ve de la velocitat ni de la\nforça. Creia que tu, precisament, ho sabries.
+5d0681c5258fc004	Casshan\n{41}Ungh! No aguantaré gaire més. He de\n trobar la manera d'acabar aquest combat...{41}
+5d13237b36ac7887	Estàs bé, {4801}{1}? La propera vegada\nquedeu-vos darrere meu.
+5d52660404c24a76	Que fort que ets! T'interessa un treball a\njornada completa protegint el planeta?
+5d9102845ea779ef	Mira dades especials de {48}Chun-Li{49}\na la galeria de personatges.
+5dac81c3d2f0fe2b	Analitzo totes les possibilitats i no em\nrendeixo mai. Així visc com a excavador!
+5ddf50479d99cbc4	Soki\n{41}Com que no sabem quin\n és, caldrà provar-los tots!{41}
+5e29111fdcd9732d	Si no et lliures de la teva ira,\nacabaràs fent mal als qui estimes.
+5e3f2591ca72156e	El quart color de {48}MegaMan Volnutt{49}\nja és a la venda a la botiga.
+5e4293dbd3d4b4d7	Els robots gegants i les explosions estan\nmolt bé, però no us passeu una mica?
+5e5953577fbc3bc5	Batsu\n{41}Eh... Què...? Estic en un hospital? Com\n vols que em trobi? Escolta! Eh...!?{41}
+5e619728b4726210	Aquesta capa mola molt! Encara que no\ndestorba? Potser començo a portar gavardina...
+5e6ca73e994c9f37	Pots triar el tercer color de\n{48}Hakushon{49} a la selecció de personatge.
+5e70e92131c9cc78	{4a01}{1}\nJun i els seus amics van tornar al seu món.\nEn arribar, van atacar la fortalesa principal\nde Galactor i la van aixafar per complet.\n
+5e861d51a9251ff8	Si només has vingut a\nvenjar-te... Doncs bé, t'aturaré!
+5e92fb29e5c83949	Bilstein Fantasma\n{41}Gyooor... Aaaaaaggh!{41}
+5f3d9aa375ae0720	Així ha de ser una heroïna! Li\ncanvies el lloc a la Silvia? ...No? Jo.
+5f42656c7a6d3538	Quart color: {48}Joe el Còndor{49}
+5f5e1ad722cd50ed	Lluita contra la màquina\ni venç el cap final per veure\nun final especial.
+5f7e00388d084804	{4701}{1}Roll\n{41}Kyaaaah!{41}
+5fbb4a85abf7341a	No ets tu...? Ja veig... No vols que et\ndescobreixin. Sort amb la teva missió.
+5fbedac062d99862	Soki\n{41}Akane? Però què? I Ohatsu,\n i Roberto, i també Tenkai!{41}
+5fcd32da715cca2b	M'alegra veure joves com tu protegint el món.\nPer desgràcia per tu, no puc perdre amb ningú!
+5fcfbee903e05da8	Veig que ets periodista. Necessito que\nexpliquis a tots el malvada que és Galactor.
+5feaa00bc3dbbc46	Pots veure {48}Il·lustració especial 1{49}\na la galeria d'il·lustracions.
+600cf761bbc255f9	Ningú pot aturar Viewtiful Joe!\nMolt bé... Excepte Silvia, potser...
+600efc3e6a0d12a5	Ken l'Àguila\n{41}Sí, senyora! El Ninja Científic està llest.\n La força de combat més poderosa del\n món està a les teves ordres!{41}
+606c448650ac685a	Pots triar el quart color de\n{48}Ken l'Àguila{49} a la selecció de personatge.
+607d98a715fcaecf	 \n \n \nDesat automàtic desactivat.
+609e5f1d91cd78ac	Jun, torna'm la càmera! T'he dit que ja vaig\nesborrar les fotos de la teva roba interior!
+60b76fdbabc600d9	... Creï... Crec que... ... Acabo\nde recordar alguna cosa...
+60c00e60778089bc	Lightan\n(Si alguna cosa com Yami\n torna a desequilibrar-la...)
+60ed7c4916c38f8a	Quant he de retrocedir perquè\nsurti sencer a la foto?
+60f888bf977b7f24	Chun-Li\n{41}Per fi us he trobat... Shadaloo!{41}
+60f9c5ede6179775	Casshan\n{41}El que ens fa humans és la força de les\n nostres creences! Aquesta és la diferència\n entre l'exèrcit Andro i un Neoroider!{41}
+610708f6d60f928d	Yatterman{3c}2\n{41}Gan-chan... ♥{41}
+610a1377dcda74a3	Pots triar el quart color de\n{48}Chun-Li{49} a la selecció de personatge.
+6154ec2a97920203	La icona {48}La G de Gold Lightan{49}\ns'ha afegit als ajustos de jugador.
+6161ab9f86465fe2	{680}:Comença
+61629179cb127a17	Continua sense desar ni carregar
+61680ec336d11c8e	Boyacky\n{41}Un d'ells fins i tot m'imita la veu!{41}
+61993c463b51605e	Pots triar el quart color de\n{48}Kaijin no Soki{49} a la selecció de personatge.
+61bdd261df8d9400	La icona {48}Emblema de Yatterman 1{49}\ns'ha afegit als ajustos de jugador.
+61c067f05454828a	Em recordes com era jo. Si et consumeix la\nvenjança, no podràs protegir la humanitat.
+61d6313626cf4532	Gan-chan, desperta! No és hora de dormir!
+61fa7b192f21fc2f	Jun el Cigne\n{41}I si et dediques a l'espionatge? Quin\n és l'armament mínim per a això?{41}
+622b83fd12660e10	Ja no tinc temps per jugar. No\ntens cap possibilitat contra mi.
+6245116a9b2ac408	El quart color de {48}PTX-40A{49}\nja és a la venda a la botiga.
+62ff4e4815e71531	La icona {48}Emblema V{49}\ns'ha afegit als ajustos de jugador.
+63045112da64ce29	Tekkaman\n{41}Ya... Pot... Ya...{41}
+6362baa08800c6a8	La icona {48}Míssil Ocell{49}\ns'ha afegit als ajustos de jugador.
+63bccf09f4bc17e9	... Es pot no cridar tant? Els meus\nmicros exteriors són molt sensibles.\nCrec que m'has rebentat un timpà.
+63c290745a836a60	M'és igual la teva organització\nninja secreta. Disparar míssils aquí\nés perillós. Ho sap el teu cap?
+6425aaaec6e5fd28	{4701}{1}Karas\n{41}Yami... La Júlia m'ha parlat de tu.\n Ets un ésser maligne del món fosc.{41}\n
+6464c55764ed4fde	Pots triar el quart color de\n{48}Viewtiful Joe{49} a la selecció de personatge.
+64e775b14ca1096f	... Un Karas té el seu deure... ... Res més importa...
+650e304673237506	Sokkyu Go\n{41}Són molt forts, però no porten vestits\n de combat i cap pilota un robot gegant.{41}
+6517a6cdcea1b26f	Pel teu bé, rendeix-te abans\nque et facis mal de veritat.
+65272dcbf7116504	Frank\n{41}Mare meva... Espero que per fi puguem\n deixar enrere tota aquesta bogeria.{41}
+657d2300f5934689	Bodega de l'Anell Orbital
+6598438cec9d4d5e	El que has viscut s'assembla al que\nés meu, però això no ens fa amics.
+65a2af3d66a12002	Galeria: {48}Joe el Còndor{49}
+65b3d6f3d42a1c82	No sabia que les espases conduïen\naixí l'electricitat... Perdona...
+65eabeaafc157398	No tremolis de por. Allibera el teu\npoder i deixa entrar la foscor!
+65f4377fcf0ab939	Com has abonyegat la meva armadura només a\npuntades de peu? Hi ha Akrid amb menys força!
+6615c67d7aa0fc76	{41}Quina tonteria! A qui se li\n acut que això estigui bé!?{41}
+665160444b91b2e9	Què pesat... Per què no et fas actor\nsi tant t'agrada cridar l'atenció?
+666ccf8367d7664b	Oh, perdoneu. Tots tres em\nrecordeu molt a uns coneguts.
+6678e71d4b22e5ab	Hayato\n{41}D'acord, vols lluitar amb mi? Per mi,\n perfecte. No m'has dit el teu nom.{41}
+667ae57c635aa5e3	Amb la força de Tonzura, el cervell de\nBoyacky, els atacs de {4801}{1} i la meva bellesa,\naquesta nova banda Dorombo és imbatible!
+66a894d28a75eb8a	Bon combat. Sé que puc confiar que\nlluitaràs per la pau del món, igual que jo!
+66de2ae26cc34405	Crec que ens espera una\nvetllada encantadora, {4801}{1}. Som-hi?
+66e14ac81cbf845e	Tranquils! La Força de\nDefensa de la Terra és aquí!
+6735c4aad1635e71	Me recuerdas mucho a X... En\nquina unitat de Caçadors estàs?
+673aad137f96dc74	Roll\n{41}Bona feina! D'acord, tu talla la gespa i\n tu treu les escombraries del laboratori!{41}
+6780611c9a8ead2f	Alex\n{41}Necessitareu tota l'ajuda possible. Us\n picaré abans que pugueu disparar!{41}
+6793004cbaa95272	No tinc pressa per acabar. Si seguim,\ncrec que trobarem les respostes.
+67c2a7d1f67dbe3d	Zero\n{41}Oblida-ho. Estic bé. Marxem d'aquí.{41}
+6805054e21eb3654	Ho sento. M'encantaria xerrar, però estic en\nplena missió. Una altra vegada serà, d'acord?
+68154fdf0c73abaa	Doronjo\n{41}Escolta, Boyacky, de debò creus que és aquí?\n No veig la marca de la calavera per enlloc...{41}
+687ccf74a7401cd3	E-E-E-Eh! Que hi pot haver nens mirant! És\nque no tens ni mica de decència? Controla't!
+68ac71eed245d8ad	{4a01}{1}\nEls herois del món es van alegrar\nen veure-ho. No obstant això,\nLightan faltava en la celebració.\n
+68b12bf045fd8432	El tercer color de {48}Alex{49}\nja és a la venda a la botiga.
+68c40e10fd676946	Missió complerta. Envieu les\ncoordenades del meu proper objectiu.
+68d52d277bf929b9	{48}Vídeo extra{49}\nja és a la venda a la botiga.
+69151b43ca538880	Mira totes les imatges\nque has aconseguit.
+69258c60995f632b	Jun el Cigne\n{41}No puc deixar-ho ara. Sóc del Ninja Científic!\n El meu deure és lluitar contra el mal!{41}
+692f11bbaef49d64	És que no suporto els homes\nfoscos i melancòlics! Els odio!
+696e7f4d17ecb6f0	Ryu\n{41}Je... Ho sento, però no sé què respondre't.\n Encara em queda molt per aprendre.{41}
+696ec1f99d1a2cb2	El tercer color de {48}Joe el Còndor{49}\nja és a la venda a la botiga.
+69997f8cdd5ba001	Pots triar el tercer color de\n{48}Polimar{49} a la selecció de personatge.
+699ac4610412d2b0	La icona {48}Guant de Ryu{49}\ns'ha afegit als ajustos de jugador.
+69cbc727d7bafddb	No pots guanyar si no saps\nquin és el veritable Polimar!
+6a2683b2f59ec1ac	Raizo\n{41}El teu gran desig de protegir els teus\n amics s'ha convertit en aquesta flama!{41}
+6a54e5eef5acfded	La icona {48}Cor Yatter{49}\ns'ha afegit als ajustos de jugador.
+6a68500e07944663	Només em caben les ganyes i la justícia! No\ntinc temps per a llibres ni per anar a classe!
+6a69c388e480b460	Erm en flames
+6a923c0eb26d93c9	{48}Hakushon{49}
+6a9fef247a83209f	{4701}{3}Canvia el tipus
+6ad99dd9a00eb505	No confonguis el meu io-io del Ninja Científic amb\nuna simple joguina. T'emportaries una sorpresa!
+6b0328a81c0fb579	Pirata de les Neus 1\n{41}Vols que sortim corrent!? I tu què!?{41}
+6b7b776dc8af0f7f	El quart color de {48}Chun-Li{49}\nja és a la venda a la botiga.
+6bca660f8c2bc8e5	Avui he après alguna cosa. No tot\nés poder. També fa falta punteria.
+6bdd397f535e0946	Galeria: {48}Tekkaman{49}
+6c12e6b0a18a471e	La icona {48}Escut de l'institut Taiyo{49}\ns'ha afegit als ajustos de jugador.
+6c3669fce444db13	Armadura negra! Ulls brillants! I mai crides\nel teu nom! Segur que no ets un vilà?
+6c3bbc4ef700e788	Així que pots volar amb això?\nPodries fer fotos aèries tu sol.
+6c4b64052032c81c	Gràcies! He après molt\nentrenant amb el Ninja Científic!
+6c9e72c45a963339	Molt bé, Yatter-Wan! Us heu\nguanyat un aperitiu d'oli!
+6ca1f3f561fe4add	Has de ser més fort si vols\nguanyar-te el nom d'Àguila.
+6cbf6ffe2612ab7b	Je... Objectiu eliminat. Vaig a les\ncoordenades de la propera missió.
+6cc78bae07c1e2b7	Vaja... Una armadura que no s'abonyega ni a\ntrets. Potser me n'hauria de buscar una així...
+6cd4ea0a285e30d0	Ves a la gestió de dades
+6cd6ba60532353a1	Què!? És una espasa de veritat!? Creia que\nera de joguina! I jo tan tranquil! Ai, mare!
+6ce57440570372e0	T'he omplert el casc d'aigua! L-Ho sento...
+6d01d77b3d6009d0	Yatterman-2\n{41}Això, això! I no té per què ser un\n robot gegant. Una noia normal pot\n portar, què sé jo, un bastó, no?{41}
+6d54117930cf7b73	Ets tan lent que llegeixo\ncadascun dels teus moviments...
+6d5e8a4d07b15630	No creia que et veuria aquí, Ryu. Suposo que\nhaig de donar les gràcies per aquesta ocasió!
+6d8ffffd1093838c	Eh, eh, tortuga! No pots\nbloquejar el que no pots seguir!
+6dd7765da6d2728b	{4a01}{1}\n \n{32}Fiuuu!{32}\n
+6e14e7edda2de278	He guanyat fins i tot sense la teva ajuda, {4801}{1}.\nSuposo que t'he d'agrair el suport moral...
+6e3c7c318813909e	Galeria: {48}Viewtiful Joe{49}
+6e4b3410877de79a	Saki\n{41}Jun, Tekkaman, tots... No us fallaré!{41}
+6e525e7c483d5478	Roll\n{41}Ja sé el que puc fer!{41}
+6e7119e5cc989185	Sembla que has de tornar al gimnàs,\nsi és que pots tornar al teu món!
+6e7824b8bee27669	Presumeixes de protegir la Terra i de ser el cim\nde la ciència. No serveix de res si et tomben!
+6f1816e092f011c3	En velocitat, estil i bogeria et guanyo sempre!
+6fa4d188bd07c694	La icona {48}Guant d'Alex{49}\ns'ha afegit als ajustos de jugador.
+6fb299712de8a1a0	X\n{41}Tranquil. Et portaré a reparar. Et fa mal?{41}
+703847820080150c	Com acabes de veure, no em continc.\nFins i tot a l'aire et puc ballar a la cara!
+7049d71a3cc7ce6d	Mira dades especials de {48}Casshan{49}\na la galeria de personatges.
+704dc7c9869062fb	Així que se't dóna molt bé\nnetejar i això? Ens ensenyes?
+70576472d58c3354	Aquesta zona és perillosa per als\ncivils. Vine, et portaré a un lloc segur.
+70673f774bcba3c4	Entens que l'heroi ha de donar-li la volta\nal final! Crec que podríem ser bons amics.
+70754b39ab072f58	Ni veuràs venir aquestes urpes d'àguila\nfantasma abans que et destrossin!
+707fb6fe59ec60e2	Quart color: {48}Jun el Cigne{49}
+708e058e172c354e	... Sento una brisa agradable...\n... que naix dels teus punys...
+70d7559e85f0ae79	 \n \nLa memòria de la consola Wii és plena.\nConsulta el manual de la consola.
+70e1b96ba91debcd	Hewie\n{41}Guau, guaaaaau!{41}
+70f39f84d112381a	Mira dades especials de {48}Gold Lightan{49}\na la galeria de personatges.
+710f0ac9c633cf3f	Vaja! Ets molt fort, {4801}{1}. Retiro\nalgunes coses que vaig dir de tu!
+713117e8ab3463de	Tant me fa per què lluites o per què creus que\nhas de guanyar. Si t'interposas, et destrossaré.
+71773dd2b70ff374	Pots triar el quart color de\n{48}Yatterman-2{49} a la selecció de personatge.
+717cdc5a687591ff	La icona {48}Kendamagic{49}\ns'ha afegit als ajustos de jugador.
+71a2f726e0e9c6ec	Deixa d'enganyar-te. Tots els teus combats\njunts no es poden comparar ni amb un dels meus.
+71a484534354c56d	Crec que ja n'hi ha prou d'entrenar per\navui. Millores cada vegada més, Jun!
+71b5f0b6b42f90d5	El final de {48}Ryu{49}\ns'ha afegit a la galeria.
+71dde476b3073a3c	Carai, ets un paio dur. Tots\nels fotògrafs són com tu?
+71de55083da31da8	... Dius que protegeixes el planeta... ... El teu\npoder no està a l'altura de la teva ambició...
+71ebf9fde1a75003	Quina decepció que les teves ambicions\nno estiguin a l'altura de la teva mida.
+72136cd7706da51d	El final de {48}MegaMan Volnutt{49}\ns'ha afegit a la galeria.
+724a17333803e4ad	Pots triar el tercer color de\n{48}Tekkaman Blade{49} a la selecció de personatge.
+7257a4b8348642e9	Yaaargh! Vinga! Tekkaman és\naquí per posar-te al teu lloc!
+729e9293457a7db5	{41}...?{41}
+729f8f3196e9e652	Si necessites desfogar-te, segueix venint. No\nm'importa atonyinar-vos fins que l'enxampeu.
+72beacc2fe108853	{4a01}{1}\n \n{32}Zas! Cop de puny! Puntada de peu!{32}\n
+72c6c32b0e8a8f58	Ja! Creies que un aneguet com tu podria\nguanyar a la gran i bella Doronjo!?
+72d67ff2938f9e9d	M'agradaria veure't sense aquesta tosca\naparença per conèixer el teu veritable jo.
+72e200039c105137	{4701}{1}Karas\n{41}No es pot permetre que\n existeixi un mal com tu...{41}\n
+72eb3c711bae97d6	Només et demano que no em destorbis\nen el proper combat. Entesos, {4801}{1}?
+72ebd573390c1bdd	Tekkaman\n{41}Eh? Què hi feu vosaltres aquí?{41}
+738a8e09ca269684	Mira dades especials de {48}Yatterman-2{49}\na la galeria de personatges.
+738cee0fce8a7854	La icona {48}Yami{49}\ns'ha afegit als ajustos de jugador.
+73c926605b2b5f1d	Frank\n{41}Aquesta foto es diu Ultimate\n All-Stars! Què et sembla?{41}
+73f92c8b987525ab	Primer zombis i ara aquests suposats\nherois. Els ensenyaré el que és un heroi!
+744e1f539946389a	Astaroth\n{41}Què és aquest escàndol infernal!?{41}
+745e0da3a5866140	No tinguis por, {4801}{1}, no oblidaré el combat d'avui.
+747cbb5a1ee90b58	El tercer color de {48}Yatterman-2{49}\nja és a la venda a la botiga.
+747e7dba30a385e9	Percentatge de victòries
+748d8f8563e15124	{4701}{1}{41}...ro... Zero!{41}\n
+74f1af2e30adeaa0	Pots triar el tercer color de\n{48}Tekkaman{49} a la selecció de personatge.
+751b8a5510c76105	Apa! Ets una mena d'androide?\nHe d'explicar-ho a en Gan-chan!
+7541518bedfa7f76	Quin homenet tan estrany i recargolat!\nCrec que et vendré a un circ.
+754d045881257216	Aquesta noia és una ferreteria\ni una armeria tot en un!
+75758a731ea93223	{48}Frank West{49}
+75b47872bfdf0406	No ha estat malament... Si tornem a lluitar, potser\ntinguis opcions si comences de debò. Potser sí.
+75cabfdd9470af1b	{41}Som els guardians de l'espai,\n els protectors de la justícia!{41}
+75e17c24f761426b	Em va sorprendre veure aparèixer\nuna il·lusió, però vaig saber que era\nfalsa quan va cridar el verdader.
+75e2f51b017ac6cf	EMPAT
+75fc2a82f291a4e7	Roll\n{41}Hola, Tekkaman! Venim a ajudar-te!{41}
+7678b6c082a59328	 \n \n \nCarregant
+7697d19582a33353	He de tornar al laboratori abans que s'acabi\nel dia. Demà passen a per les escombraries!
+76dd4b8d83f16293	Els dos hem de protegir la Terra,\naixí que no deixis d'entrenar!
+7701a688c7bb4153	Pirates de les Neus 1 i 2\n{41}...!?{41}
+7720d1b2849d1038	Doronjo\n{41}Aquesta no és manera de parlar als teus\n superiors! Vosaltres dos! Lliureu-vos\n d'aquests perdedors de tercera!{41}
+775a9e0d268aca09	Jun el Cigne
+775ffd735c0d01c8	Yatterman{3c}2\n{41}Estic bé. Gràcies. Creia que no ho contava.{41}
+7776325fbb096438	De què serveix ser invulnerable\nsi perds una i altra vegada?
+77863760fa840034	Tercer color: {48}Batsu{49}
+77b1c4bdf65e9189	Mira dades especials de {48}Hakushon{49}\na la galeria de personatges.
+77de856cab0dd5f6	Quart color: {48}Yatterman-2{49}
+7875b661b5defeb9	Vols comprar aquest article?
+7888f93edce12ec0	{41}Groaaaarrr!!{41}
+78c6caf58736a217	{4a01}{1}\n \nPrimera reunió de la Societat\nper Crear Dones Normals\n
+78e02ceff350ba4a	Mira dades especials de {48}Kaijin no Soki{49}\na la galeria de personatges.
+78fc75b8c2bdbf90	Tercer color: {48}Kaijin no Soki{49}
+790b5b4078481762	Vaja, que dur que ets! Sort que anava\nal màxim, si no estaria acabada!
+792a623048ae77f1	Fins i tot els millors tiradors fallen. El\nque compta és encertar el següent!
+79496a615768d3f1	Seràs un cavaller de l'espai, perquè\naquestes pintes no triomfarien al Bronx!
+7961df582d4af963	La teva passió competeix amb la de\nqualsevol estrella de l'univers. Gairebé\nvaig dubtar a lluitar contra tu...
+796952a468c02016	El tercer color de {48}Gold Lightan{49}\nja és a la venda a la botiga.
+79b7375a80c8141f	??\n{41}... Fill meu...{41}
+79d4bb90d8f38756	Pilot\n{41}...{41}
+79ee4762f7af4a87	El mal no podrà amagar-se en\nun món amb Yatterman i Yatter-{4801}{1}!
+7a129409d29e2dfc	Ho sento, {4801}{1}! Quan et vas fer enemic de\nViewtiful Joe, el destí va decidir que perdries!
+7a41cef4dc94e6c0	Netejar és per als febles, no per a les\nguapes. Sigues bona i agafa el pal de\nfregar. Aquí fa falta una neteja.♥
+7a51a9463bd1a703	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {6b5}:Veu {67f}:Model 3D {680}:Color {6b6}:Torna
+7aa14cfd8999f2a4	Ei, he guanyat...? Doncs sí que\nha servit entrenar el cos a cos!
+7aaca9adc1c2ba8b	Ho sabia. Aquesta roba està de moda avui dia, oi?
+7b0a69bdc9aab74f	Pilot\n{41}Q-Qui ets!? Què fas!?{41}
+7b781c68cb94d1d3	Sembla que carregues amb un gran pes. Has\nprovat de parlar-ne amb els teus amics?
+7b7cd7b407784f60	Estàs bé, {4801}{1}? Descansa i\ndeixa'm a mi el proper combat!
+7b877a652af22b00	A veure si ho entenc, ets guàrdia de\nseguretat... L'espasa te la dóna l'empresa?
+7ba57b596db1e906	No ha estat tan divertit com creia. I si\nintentem relaxar-nos una mica, eh?
+7bad50461bd14823	Quart color: {48}Hakushon{49}
+7bb646b0413a5f86	He vist suficients vilanes atractives\ncom per saber què esperar! Per cert,\nguanyes Doronjo de carrer.
+7bcb8b4553aa55e0	Oh, no, tens la capa feta esquinçalls!\nJo te l'arr... Esperi... És així?
+7bd5a9115c3fa833	La banda Dorombo... com els\ncriminals més inútils de la història!
+7c66c4730ed5bf5f	{6c0}{6bf}:Personatge {6b9}:Mou {6b8}:Categoria {6ba}:Veu {6bd}:Model 3D {6bc}:Color {6bb}:Torna
+7c77b2271047e0bd	Ara ja saps que mai podràs vèncer\nl'invencible Hurricane Polimar!
+7ca51153114aa64e	Allibera tota la passió que portes tancada.\nEnsenya'm el que hi ha en el teu interior...
+7cd24230a713558d	{4a01}{1}\nBona sort, Ippatsuman! El món compta amb tu!\n
+7ce21985fcf5aa15	Un líder ha de tenir calma, però també passió per\ninspirar el seu equip. Aprèn a respectar el teu.
+7cedff10232c161e	Ets un tipus bregat com jo, però mai\nt'havien sacsat com a un ninot, eh?
+7d61f07b5c840e7a	{4701}{1}Lightan\n{41}La dimensió s'està redreçant... La\n realitat hauria de tornar a la normalitat.{41}
+7d630783eee3939a	{41}Tatsumaki Senpukyaku!{41}
+7dce75ebdb534bfb	M'és igual que siguis l'Oni Blau o l'Oni Morat!\nNo suporto impertinències a ningú! Entès!?
+7de0baae0f7498eb	Esforcem-nos al màxim per\nprotegir la Terra del perill!
+7dee9c9dc7840f8f	Pilot\n(Per què... Per què sóc aquí? Quin sentit té?)
+7e0bdf08348d75fc	Tercer color: {48}Roll{49}
+7e1d2dc0b777ea3c	Pots veure {48}Il·lustració especial 3{49}\na la galeria d'il·lustracions.
+7e6276232d3aa563	Conèixer-te és l'exclusiva\nmés gran de la meva vida!
+7e9ce1e4f67df2eb	Estic molt habituat a persones estranyes\ncom tu! Vine quan vulguis! Hyaagh!
+7ebfdf238bcfefff	La meva feina és destruir materials\nperillosos, i vostè, senyor, és un perill errant!
+7ec8cb0cd93bc462	Encara que no m'hi pugui acostar, Friender\nem cobreix! Et vencerem encara que fugis!
+7edb80d38089d3f5	Ets fort per ser tan prim,\nCasshan. No et continguis!
+7ee72ad83089df82	Et rendiràs per les bones o t'he de tornar a pegar?
+7eedd9da0435e09b	No puc imaginar el que sents... ...haver de\ndonar caça als teus amics i la teva família...
+7f031f41ff310731	Es nota que no et prens seriosament la lluita.\nEls teus rivals fins ara devien ser molt fluixos.
+7f149202cd28a814	Tonzura\n{41}No creureu... No se'ns haurà avançat algú?{41}
+7f3b3aca9ff9e5d0	Tú... Pots gestionar el llamp...? Per un\nmoment vaig creure que eres un dimoni!
+7f3e55210f999762	Roll\n{41}D'acord! Bona feina! A veure què més podeu\n fer... D'acord, tots a escombrar el laboratori!{41}
+7f8262b3445421df	Encara no sóc prou bo... He de seguir millorant!
+7fdd39646400d61e	No sé què t'ha passat, però sembla\nque t'ho has passat molt malament,\namic. Molta sort en la teva lluita.
+7ffe7c984e646bfe	Viu per derrotar els Radam. Em van\nprendre la meva família i la meva vida.\nNo descansaré fins a vèncer-los.
+800cc646537dca36	El destí no és el més important. El que\nimporta és seguir el teu propi camí!
+80359f00faeb226d	Karas\n(La ciutat necessita un Karas...\n Sense ciutat, no hi ha Karas!)
+803d6455034ef60c	Casshan\n{41}Alguna cosa ha canviat dins meu. Sé que puc\n seguir lluitant! Amb voluntat, ningú té límits!{41}
+808b76e0004664de	Galeria: {48}Ryu{49}
+80f98187894f28bd	Fora de la meva vista! No perdo el\ntemps amb un brut i pudent farsant!
+810d94063759ad10	Jun el Cigne\n{41}Què!?{41}
+8153f666537ff541	Temple Daigo (cirerers)
+81a05cd230b21438	Ben fet, Yatter-{4801}{1}! Què? Que deixi\nd'anomenar-te així? Per què?
+81e9d1cfcfeab70d	Semblaves molt enfadat i la teva roba\nés una mica lletja. Creia que eres de\nla banda Dorombo. No ho ets, oi?
+81f05ce485a9d75d	Sokkyu Go\n{41}Em pregunto... Quant podria\n millorar entrenant cos i ment?{41}
+8219d91e92ea0165	Els teus canons són forts, però lents.\nLlàstima que els meus punys siguin un llamp!
+822e6beb218c0f41	{6b9}:Tria {6ab}:Mira {6ac}:Torna
+823c4534e27d69f4	La icona {48}VS Caliber{49}\ns'ha afegit als ajustos de jugador.
+8251b5d594efdf78	Sokkyu Go\n{41}D'acord, decidit. Vaig a entrenar seriosament!\n I així Ippatsuman serà encara més fort!{41}
+82a61a9839cc7bef	{4a01}{1}\n{4600}\n{4701}{1}{32}BZZZZZZ!{32}\n{4701}{2}\n
+82c34079dc4c1e11	Polimar\n{41}Hyaah! Ki-yah! Hi-yaah!{41}
+82e8606b732f4c60	Quart color: {48}Alex{49}
+834dce07ef7fb58e	Galeria: {48}Karas{49}
+835cd01fcb448d17	Galeria: {48}Saki{49}
+83d47cefdee5ef86	Encara que un no sigui humà, si té\nesperit... ...suposo que encara pot ser fort...
+84007c3107ba8cce	Dave\n{41}...{41} (Malvats que us sentiu exclosos\nde la conquesta del món,\nveniu i uniu-vos a nosaltres!)
+84090086af10485a	Uf! Sabia que concentrant cos i ànima esquivaria\nles teves bales! (Que, per cert, és trampa!)
+840cd11b41501a8e	Què hi fas aquí? Només ets un Reploide\ndomèstic... Torna a casa abans d'averiar-te.
+8435d595a1e99ca6	Viewtiful Joe\n{41}Yuju! Te n'han donat una de bona, monstre!{41}
+84505af830386b58	Un home de veritat no depèn només de les\nseves armes: aprèn a fer servir els punys!
+845f70c986fe0ef9	Institut Taiyo, eh? No van tenir moltes\nbaralles fa temps? Com va ara?
+847fc11224cbcc4f	Ken l'Àguila\n{41}Aquest paio no va callar ni un minut.{41}
+8496d3d5b1754dc4	{4701}{2}Ken l'Àguila\n{41}Les energies dimensionals\n segueixen en moviment!{41}
+84a1d6580d1781db	Aquests punys demoleixen acer\ni trenquen muntanyes. Encara\nque els bloquegis, perdràs igual!
+84b4521fdd246ac6	No em fa res que només et moguin els\nteus somnis. Mentre no t'avorreixis mai...
+84b873f3bbbac884	Viewtiful Joe\n{41}Ja no podré tornar a lluitar al costat\n d'aquests tros d'herois de l'anime!!{41}
+84d292064d15d2c7	Argh! Encara em dóna voltes el cap... No em crec\nque m'hagin agafat en ple combat. Quin descuit!
+84e6172fa758cb59	M'agrada que provis tots els atacs que\nconeixes. Amb més combats lluitaràs millor.
+84e7242f0d769fc2	La icona {48}Porquet alegre{49}\ns'ha afegit als ajustos de jugador.
+84ea2fa145d42600	Soki\n{41}No et disculpis, amic! Jo visc per això!{41}
+858b1f2a225c4f0f	Dius que ets ninja, però crides massa l'atenció.\nAquesta roba no destorba en el teu treball?
+85b2ea2754026ca2	Boyacky\n{41}Qui ha dit això? Has estat tu?{41}
+85baae073012476b	{48}Tekkaman Blade{49}
+85bf148118dd9425	Oh, oh. Roll s'enfadarà molt si no\ncomenço a estalviar munició...
+85c0587a5a61c904	Pots triar el tercer color de\n{48}Joe el Còndor{49} a la selecció de personatge.
+86038a309a917157	Mira {48}Arca de Yamato{49}\na la galeria d'escenaris.
+86047a625a63464a	El quart color de {48}Tekkaman{49}\nja és a la venda a la botiga.
+861b7f24f1925381	Bilstein Fantasma\n{41}Ooooh! Hayatoooo! Matar! Destruir!{41}
+862a4d8772605429	Un veritable guerrer lluita en\nigualtat, no amb avantatge numèric.
+864e36eaea518543	No s'avança llançant-se de cap.\nConcentra't i després ataca!
+865d837c232c950a	Ah, l'humil pal de fregar. No és una\nmala arma. Tomba a un zombi normal\ni aguanta bé. N'hi ha de pitjors.
+8673b44351768842	Batsu\n{41}Espera! Ja me'n recordo! Vas ser tu!\n Vas intentar tirar-me per la\n muntanya! Però què et passa, papa!?{41}
+8691c5d69186108d	Sííí! Que bé que senta! Una mica\nd'exercici sempre va bé per al cutis!♥
+86995eb63f40e287	... Ferir un Karas... ... És com fer mal a la ciutat.
+869d1619a146e050	Pilot\n(Tots els que vaig conèixer tenien\n foc a la mirada, una raó per viure...)
+86b15b22d24a29d2	La galeria de {48}Yatterman-2{49}\nja és a la venda a la botiga.
+86f07a87e632bab1	Vaja, trenco la teva guàrdia i surts\ncorrent. Que pesada que ets, senyora!
+86fcfa9f19c29825	Saki\n{41}Tots! Busqueu un amagatall i no sortiu!{41}
+871f23e06d5a3174	Vaja! Quina passada! La propera\nvegada no et continguis, d'acord?
+8733cdfeb809989d	La icona {48}Emblema del pit de Saki{49}\ns'ha afegit als ajustos de jugador.
+8738fc3739304069	Q-Quins míssils tan potents... Si els utilitzés\nen les meves excavacions, acabaria sepultat!
+8755b46aa014eb1f	No ets una força de la natura, però tens\nbon cor, i això és un bon començament.
+876a6a0cab9c5766	M'encanta el cel estrellat! El\nprotegiré encara que em costi la vida!
+8772483347ab0a9f	Tens el poder d'un dimoni? M'agradaria\nsaber-ne més, però com a enemic\nnomés tinc temps de derrotar-te.
+878c98e115f07efe	El tercer color de {48}Viewtiful Joe{49}\nja és a la venda a la botiga.
+87a9d9e0bcd34aee	Patètic, que patètic! Només guanya la\nveritable bellesa, i jo sóc la seva definició!
+87f21529e6d5f86f	La icona {48}Servbot{49}\ns'ha afegit als ajustos de jugador.
+883d4a176149e6a6	Veniu junts o d'un en un. No importa.\nUs absorbiré la vida igualment.
+885636fcc1009238	La icona {48}Mega Buster{49}\ns'ha afegit als ajustos de jugador.
+885dfa3ec26207e8	Pots triar el quart color de\n{48}Morrigan{49} a la selecció de personatge.
+886cf391abbde9fe	Pots triar el quart color de\n{48}Ryu{49} a la selecció de personatge.
+88a166a8b762684e	No vull criticar-te per estimar tant la justícia.\nPerò això no és el que fa fort a algú...
+88a8971afe6aaa79	Encara hi ha moltes coses que vull fer a\nla vida. No puc perdre el temps amb tu!
+88bce35165745246	Quina classe de tio va a lluitar amb mono\nde treball? El vaig deixar a l'armari.
+88c345da35fd6089	Sabia que perdria si et deixava allunyar-te.\nPer això havia d'acabar com més aviat millor.
+88e206681ae8218c	La icona {48}Símbol d'amistat{49}\ns'ha afegit als ajustos de jugador.
+88ef2a2a90b34dae	Et consumeix tant la venjança que has\nperdut de vista el que de veritat importa.
+89184b190b480bdb	Contigo es ataque tras ataque. Donen ganes\nde buscar-se a un altre amb qui divertir-se.
+8934b085c9e29fd4	Soldat de Galactor\n{41}Gyaagh!{41}
+893cae29c96db969	La icona {48}Ratpenat{49}\ns'ha afegit als ajustos de jugador.
+89428ceeb1b51fe3	Les nostres activitats són secret\nd'Estat. Hauré de confiscar aquest rodet.
+897b4a6208882968	{6c0}{6bf}:Personatge {6b9}:Mou {6b8}:Categoria {6bb}:Torna
+897ec4ee1dccd0dd	Fiona\n{41}Eh? Què?{41}
+89825e6dec804724	Tekkaman\n{41}No siguis tímid. Has estat\n genial. Has lluitat de meravella.{41}
+8992cc78ee09aef4	Vas a agafar un refredat amb tan... Poca\nroba. No tens una jaqueta o alguna cosa?
+8a04ad5a7bae5561	 \n \nLa memòria de la consola Wii està malmesa.\nConsulta el manual de la consola.
+8a1fced9d4b38019	Abans es temien els mosquets com el teu,\nperò avui no són més que llum i soroll.
+8a33f9536c57eb90	Bé, perfecte! Al final tant tir al\nplat ha servit d'alguna cosa!
+8a55382466b4b403	Mira {48}Erm en flames{49}\na la galeria d'escenaris.
+8a8df0e054529b05	{4a01}{1}\n \n{32}Tecla, tecla, tecla{32} ENTER!\n
+8abdba2e99d49eb0	No em crec que algú tan fort com tu\nsigui tan pobre! C'est la vie, que diuen.
+8ac4a29f6ad59452	El que vull és la teva ànima, que\ncrema amb la passió de mil amants.\nEls diamants són per a gent vulgar.
+8af32e9b6836deea	Cada vegada que crec que res pot sacsejar\nla meva ànima, apareix algú com tu.
+8afb62501cb66625	La galeria de {48}Frank West{49}\nja és a la venda a la botiga.
+8b1295dd578a4474	Hurri-CAAAAAAAAAAANE!
+8b214130f517f59d	Que què em dóna forces? Mmm... Doncs\nm'encanta netejar l'estudi del Dr. Llum!
+8b2cb1ba08be1306	Pilot\n{41}Un torneig...?{41}
+8b3606433e184fb8	Nombre de combats
+8b81f0c1c173e2d9	{41}I tu què sabràs, cap buit!?{41}
+8b8672eccf33562e	Veniu algun dia al laboratori! Al meu germà\ni a Rush els encantaria conèixer-vos!
+8c0568190d6b5dd8	No faig entrevistes. Fes-me un\nfavor i no me'n tornis a parlar.
+8c0985f2738c7c39	Ai, ai, ai! Per què trepitges tan\nfort? Pots afluixar una mica, no?
+8c2b63868df03d25	Com sabràs tu, tan jove, protegir la Terra?\nCal veure, aquests joves i la seva {41}justícia{41}.
+8c31664e693f4b2c	Deixa-ho abans que et facin mal. Per moltes\nvegades que lluitis amb mi, sempre guanyaré jo.
+8c6a332e1f488b6b	Ets un heroi de la justícia, però les teves frases\nsón insípides! Això sí, quina bona entrada!
+8cb49ac83c7d8b5a	Galeria: {48}{4c02}{37}{46}Temple Daigo (cirerers){4c02}{41}{46}{49}
+8cd395e4f44f82b2	No has parat de disparar, eh? Almenys\nrecull els casquets i neteja una mica!
+8d6be6cd5b5d9220	{4701}{1}Roll\n{41}És un terratrèmol?{41}
+8dab4b7867e87ac8	Pots triar el tercer color de\n{48}Ryu{49} a la selecció de personatge.
+8dff7eb8fe03369a	Ets ràpid, ho admeto. Però lluitar de manual\nno serveix contra qui va escriure el manual!
+8e01d0d7092723cf	ENTRENAMENT
+8e02b632ea8474a3	La icona {48}Cara de Gold Lightan{49}\ns'ha afegit als ajustos de jugador.
+8e1d17249c391ad1	No sembla que vulguis deixar el mal\ncamí. Potser no vas aprendre quan\net vaig guanyar la primera vegada.
+8e36d977e83c8789	P-Si us plau! Deixa de prendre'm el pèl! D'acord!?
+8e3bdd3a57707508	Així que la teva roba surt del\ncasc? I així la pots rentar?
+8e43dd938c534e4f	Vinga, no t'he donat tan fort! Deixa de fingir!
+8e59fb93935c4573	Potser em guanyes en esperit, però\nsegur que no tens tantes valor com jo!
+8e69956fb46b4f03	Bona feina, {4801}{1}! Continuem així en la pròxima missió!
+8e8042c4efbd6b85	Pots triar el quart color de\n{48}Casshan{49} a la selecció de personatge.
+8e9fc634e70973ab	El meu Míssil Ocell perseguirà el\nmal i l'eradicarà aquí i a tot arreu!
+8ea0c7c515a20a83	Així que busques algú que se m'assembli?\nÉs clar que accepto les teves disculpes.\nSento no poder ajudar-te.
+8eaadfa271d82018	No t'ho prenguis malament!\nLluito pel futur de la Terra!
+8edb000eb17afb04	Tonzura\n{41}Eing?{41}
+8ef80e0919aee0d4	Galeria: {48}Yatterman-2{49}
+8f0808601f70b5fc	El final de {48}Frank West{49}\ns'ha afegit a la galeria.
+8f097ea756b691eb	... Tu també protegeixes aquesta ciutat...?
+8f0e762254815cb5	... ... ... Com vulguis... ... Els teus\ndesitjos són ordres, Yurine.
+8f14cc141c48b46f	Ha estat totalment just. Què? Tu no ho creus?\nGuanyar és guanyar! Ara calla i vés a casa!
+8f51460a0dffe0f3	Em recordes una mica a Data,\nper l'inquieta i revoltosa que ets.
+8fb0c38497c80040	Quines armes tan rares... Creia que\nnomés treies coses de neteja...
+8fd9e2b0e23279b0	Apa, dos com jo!? Quin viatge. A veure\nsi puc fer-me una foto amb mi mateix...
+8fe9966199be039c	Princesa Devilotte\n{41}Allà on hi hagi bondat en aquest món,\n la princesa Devilotte la destruirà!{41}
+9067333d033b396f	{6b7}Tria {6b5}Accepta {6b6}Torna              
+9083361028041962	Creies que m'enganyaries amb aquest truc?\nUna imitació com tu no em podrà vèncer mai!
+9090f9b9f2492f5d	Soki\n{41}Prepareu-vos tots!{41}
+90da02cd90c18aa0	{41}Si Casshan no pot, qui podrà?{41}És broma?\nAixò és fàcil! Un servidor, Viewtiful Joe!
+90f1dd6798e52319	El Ninja Científic? Ho sento, no em sona.\nSou un club d'observació d'ocells?
+90fcc4a908bf5de4	Sokkyu Go\n{41}Ryu... Alex... Chun-Li... Batsu...{41}
+912094daa1220a1b	{48}Vídeo extra{49}
+913bb20ad84da2d8	Quina lluita roent! Però no cal que peguis tan fort!
+915a655ae2e87707	Ken l'Àguila\n{41}Així és, Joe. Anem a salvar\n totes les vides que puguem!{41}
+91ad2d9de43e06a5	Mun-Mun\n{41}De taules de tallar a coets, Skull\n Lease és la seva empresa! Ha\n arribat el trio del mal definitiu!{41}
+91ae8ecdf3ccffb8	Mira dades especials de {48}Jun el Cigne{49}\na la galeria de personatges.
+91b1324f6999fc50	Tercer color: {48}Ryu{49}
+91e790d66ac0cbf5	Aquí estàs, Joe! Hauries de tornar\na la base i demanar-li perdó a Ken.
+91f37d6f85c9c382	Pots triar el quart color de\n{48}Roll{49} a la selecció de personatge.
+91fdea8c7b8428c2	El meu predecessor va lluitar amb una arma que\ncanviava de forma. És el teu braç aquesta arma?
+92076f4e0d923612	Sóc el més ràpid del meu equip i tot i així em\nseguies el ritme! Hauré de replantejar-me la\nmeva opinió sobre els lluitadors de carrer!
+9241801ce57ce9f5	El final de {48}Tekkaman{49}\ns'ha afegit a la galeria.
+92680db1a0a0c4ac	Vull veure les teves llàgrimes i sentir els teus\ncrits de ràbia! Tot el que sigui teu serà meu!
+92845b2935dda7b6	... Aneu-hi... ... Torna al lloc d'on vas venir...
+9293ec911ba30d23	Santana\n{41}És clar! Per molt boig que estigui el\n món, la gent vol festa i apostes. T'hi\n apuntes? Se t'accelerarà el pols!{41}
+929579c21e06bd7a	Això és tot? Potser si t'haguessis esforçat\nuna mica més hauries tingut opcions...
+92aa721aa4b67e5e	Ni els tres junts podeu vèncer-me.\nDerrotaré el mal per difícil que sigui.
+92afffb7d82f3423	Així que sóc el teu predecessor espiritual?\nDe debò? I per què m'ataques sense motiu?
+92b431f672af0333	Chun-Li\n{41}I com ja he dit, les noies normals\n no van per aquí amb armes!{41}
+92d6eb0913780898	La galeria de {48}Joe el Còndor{49}\nja és a la venda a la botiga.
+930ef884dac66558	Roll\n{41}Protest! Utilitzar armes és part de ser dona.\n Mai se sap quan hauràs de defensar-te.{41}
+9320c5c77638fd7f	{4a01}{1}\n \n{32}ZAS!{32}\n
+935ebe1ad476837e	I ara què? Et lleves del mig o vols un altre assalt?
+9362194051923ecc	Sembles un adolescent! Què hi fas\naquí? No hauries d'estar a classe?
+93813f76a6e2c4fb	Ser l'experta en demolicions estressa més\ndel que creus. Aquests combats em relaxen!
+938505b0de7fdafc	La curiositat és bona, però si et fiques\nen llocs perillosos acabaràs malament.
+939a228f38b6cdbc	Mira {48}Taller de Yatterman{49}\na la galeria d'escenaris.
+93b309aa50c6b073	{48}Vídeo d'obertura 2{49}\nja és a la venda a la botiga.
+93ea7c2d6d97a028	M'estàs posant nerviosa, oi?\nAllunya't de mi. Em fas fàstic.
+93f4375dcba968a0	Akane\n{41}Aquí està! El castell d'Astaroth!{41}
+94203203349c12f4	Morrigan\n{41}No... Queda't aquí. Això és.\n Sigues bo i no et... moure's... ♥{41}
+94775bcb08bbbf12	Galeria: {48}Ken l'Àguila{49}
+94ae9da2bc3f3d59	??\n{41}... Encara... ...no has complert la\n teva tasca... ...Sí... Segueix aquí...{41}
+94bac5a5649e2067	La icona {48}Emblema de Casshan{49}\ns'ha afegit als ajustos de jugador.
+94ef7ccb717fdf83	Eh... Eh... Quina bèstia estàs\nfet! Segur que ets humà?
+9523ff7051bd6702	Sóc Joe el Còndor, del Ninja Científic.\nRecorda el nom de qui t'ha donat la pallissa.
+95401ba93cc9cc43	Pots triar el tercer color de\n{48}Casshan{49} a la selecció de personatge.
+9571dc9e51fb7917	{6b7}:Tria {6b5}:Accepta {6b6}:Torna
+9573e4c64bd8a281	Ya... Ja no puc més! Odio els\ngossos! Ho sento, he de sortir d'aquí!
+9586f3500aca984b	Els nadons no haurien de jugar\nal carrer. Aquests nens d'avui...
+95c49622e6ebc605	Interessant... Tu també tens un\nlímit de temps en transformar-te.
+961883ca6cf8dc95	Una tecnologia tan vella no té res\na fer contra Tekkaman i Pegas!
+9622d130427eb3ca	Mira {48}Erm{49}\na la galeria d'escenaris.
+962c5fb9c1475798	Galeria: {48}Jun el Cigne{49}
+9688547bd10501ef	{6b9}:Tria {6ba}:Compra {6bb}:Torna
+968e0a104e61067b	Derrotes
+96af5f8e8f132081	... El deure d'un Karas... ... Protegir la ciutat...
+96be1064e9276ea3	No sé com mantens la calma amb\natacs tan bojos. La veritat, no sé si\npodria vèncer-te una altra vegada.
+96d9aacca9e59b67	Uy! Pensava que només eres un robot... No\nsabia que hi havia algú a dins... T'has enfadat?
+96f568f9d68eca4b	El tercer color de {48}Saki{49}\nja és a la venda a la botiga.
+978c30c67c9dc409	Huitzil\n{41}MISSIÓ: RENTAR LLENÇOLS, COMPLETADA.\n Objectiu: 97% menys de Xinxes{41}
+97a37c506df25c25	Compra articles amb els Zenny\nque has aconseguit.
+97b498d3ca0fa424	Rendeix-te per les bones. No m'agrada\nser brusc amb dones desarmades.
+97d77ce1388894b3	{48}Il·lustració especial 4{49}
+97f1a3651921dbb6	Per aquí hi ha d'haver una exclusiva i la trobaré!
+9809fb1666dae7e1	No em miris així! Posa totes les cares\nque vulguis, que has perdut igual!
+981aa8ca13bb84be	El treball en equip és el més important!\nI si confies més en el teu company?
+981ee7a7b0ec4d64	{6b7}:Tria {6b6}:Torna
+98250323cf0bec55	Vaja, quina potència! Roll, has millorat\nla meva Mega Buster sense dir-m'ho?
+9847341b70e8997c	... ... {4801}{1}... ... Digues-me... Per què lluites...?
+9893c61be7ce6c14	Es nota que tens un gran sentit de la justícia!\nEscolta, t'interessa ser Yatterman-3?
+9897d8e0bdf434fa	Et quedes allà esperant per atacar.\nM'estàs demanant a crits que t'ataqui jo.
+98db4b9b1ac68a03	Aquesta espasa sembla d'una\npeli de ciència-ficció! Ni idea de\ncom funciona, però mola molt!
+9901a120abc4191a	{6b2}{6b1}:Personatge {6b8}:Categoria {6ab}:Mira {6ac}:Torna
+99c33fb8df2d2fe6	No pots vèncer un Neoroider\namb una arma tan vulgar!
+99d4b7ef4bf1bd33	Joe el Còndor\n{41}Allà on trobi el mal, el destruiré\n amb els meus Míssils Ocell!{41}
+99eba826c7bd0e7f	Ets tot màquina i res de cor. És com\nbarallar-se amb una marioneta!
+9a0009784245c007	Mira dades especials de {48}Saki{49}\na la galeria de personatges.
+9ab23a7d3672aa04	Bilstein Fantasma\n{41}Ooooh... Jaaaaa!{41}
+9ad2d4bb5cec6a01	El final de {48}Batsu{49}\ns'ha afegit a la galeria.
+9b030b611fa55a4a	Galeria: {48}Alex{49}
+9b1222d2bb9a9ed5	Col·lega, no sé res de protegir el món,\nperò no pots fer-ho sense lluitar amb mi?
+9b266309f548090f	M'has subestimat per ser una\nnoia? Doncs pitjor per a tu!
+9b423f2079087699	La icona {48}Polimet{49}\ns'ha afegit als ajustos de jugador.
+9b5d3fed0fd175d5	Polimar\n{41}Mentre existeixi el mal, qui demani\n justícia cridarà el meu nom! Hurricane\n Polimar castigarà tots els malfactors!{41}
+9b9c2bd85089887c	... Qui envia una joguina... per matar un Karas...?
+9c1215f9fea5c35b	Allà on aguaiti el mal, l'arrencarem d'arrel!\nAquest és el lema del Ninja Científic!
+9c19dd1d69aee787	Vídeo d'obertura
+9c1ce0c01dbddb0d	Quan vas dir que t'agradaven les\npel·lis, creia que era veure-les, no\nlluitar com en una. No està malament!
+9c4c7e569eab346c	Tenkai\n{41}La dimensió s'ha trencat. Potser una\n d'aquestes esquerdes sigui el camí\n pel qual vam venir. Creï... Mmm...{41}
+9cce7c192a111084	Pilot\n{41}...!{41}
+9cd7512328a15582	La icona {48}Emblema de Dokurobei{49}\ns'ha afegit als ajustos de jugador.
+9cd796bd7bb4f246	Quedes detingut per obstruir la Interpol i\ndestruir béns públics davant d'una agent!
+9ce92a00279a4aa1	No et fa vergonya portar\naixò, sent un home fet i dret?
+9d0b5136490addac	Manabu\n{41}Deixa de confiar-te als atacs forts.\n Aprèn a mesurar els teus combos i\n fica algun aeri de tant en tant.{41}
+9d0eff041b0337bf	Tercer color: {48}Hakushon 2{49}
+9d30dd5b557a3329	Si et rendeixes ara, estàs acabat.\nPodries estar satisfet amb tu mateix?
+9d435e6f5d9e55c7	La icona {48}Pegas{49}\ns'ha afegit als ajustos de jugador.
+9d6366c7681efdf6	Il·lustració final 1
+9d6a32c76824c448	Il·lustració final 3
+9d6d98c76827a771	Il·lustració final 2
+9d977b0f64053473	{6bb}:Torna
+9db3339ae5daa2ce	Els teus punys volen plens de ràbia. Però\namb ells no pots apagar la meva flama!
+9dde92047a14607a	Tenim la mateixa màquina, però crec\nque tots dos sabem qui és millor pilot!
+9de26299d3892555	Ja he analitzat del tot el teu estil\nd'espasa. La teva probabilitat de\nvèncer-me és del zero per cent.
+9dff434cfa3be12b	Havia sentit a parlar d'aquestes famoses\n{41}puntades llampec{41}Veure-les és increïble.\nLes guardaré en els meus arxius.
+9e38dc9eaef6aadc	Si et torno a veure, m'asseguraré\nque no molestis mai més ningú.
+9e394f0d38ff0608	Article comprat.
+9e3d96afde5f6bad	Tercer color: {48}Yatterman-1{49}
+9e66a8b4e8817ac1	{41}Gyaargh!! Gya-uugh!?{41}
+9ee8bce3510f80f7	Frank\n{41}Un títol? Mmm...{41}
+9f2cbe1518e4a44e	Mira dades especials de {48}Ken l'Àguila{49}\na la galeria de personatges.
+9ffa3ad56bae70e0	Boyacky i Tonzura\n{41}Amb molt de gust!{41}
+a00d1aea0b64beea	Vídeo extra
+a034aea2423ced26	Pots triar el quart color de\n{48}Tekkaman{49} a la selecció de personatge.
+a039c8eb5c132a7c	JOC EXTRA
+a06cfbb0bee17392	És igual que en els còmics. El\nPat i el Tom no s'ho creuran.
+a075d1c32ab964a8	Ja saps per què sempre perds. La clau\nper guanyar és aprendre dels teus errors.
+a077ebb6825c4d72	El tercer color de {48}Batsu{49}\nja és a la venda a la botiga.
+a0c994b2001adf45	No tens prou Zenny\nper comprar aquest article.
+a0e1a82a2cfc01d0	Galeria: {48}Morrigan{49}
+a12a271b1c83efa5	Pots triar el tercer color de\n{48}Chun-Li{49} a la selecció de personatge.
+a134e1f724a87cbb	Jun el Cigne\n{41}N'hi ha d'altres en aquest món\n que són tan dolents com Galactor.{41}
+a163255f77b84f00	{4701}{1}Lightan\n{41}Sembla que la meva feina aquí\n s'ha acabat. Tornaré al món dels\n robots. Però abans de marxar...{41}
+a16b5a02f8c23c50	Jessie\n{41}Aquí estàs, Frank. No et trobava.{41}
+a197060c286c3486	... Una àliga amb forma d'home...?...\nLamentaràs el dia que vas conèixer un Karas...
+a1a3f74a2f999cfa	Ara que coneixem el nostre veritable\npoder, podem començar a lluitar de debò!
+a1b3891b59a9e007	Eren trets d'advertència? Si vols que\nem rendeixi, hauràs d'obligar-me!
+a1b519dccc09fe8e	{4a01}{1}\n \n{32}PLAF!{32}\n
+a1d00e8216cd4e9e	Fumar és dolent per a tu, i també\nper als altres! Digues que no!
+a1f5ac903265e4f5	Hewie\n{41}Guau, guau!{41}
+a2216509cb8e463e	Joe el Còndor\n{41}Hi ha més organitzacions malvades a\n part de Galactor! Em vas a qüestionar\n cada vegada que entri en combat?{41}
+a22e8875435c54e5	Viewtiful Joe\n{41}Ni parlar-ne! Això no pot estar\n passant! El ninja científic! I Casshan!\n I Polimar, aquest tio tan guai!{41}
+a23decb86e23fb20	Ho sento, xaval. Si t'ho posés\nfàcil, no seria molt home, no?
+a2b2bf2e41d3ad92	Casshan\n{41}No em queda una altra opció!\n SUPERRAIG DESTRUCTOR!{41}
+a2e2344f8d0795fa	Aquest VS està perfectament equilibrat.\nNo pots igualar el seu pes, potència i\nmobilitat. Per això has perdut.
+a341b9a00e07e87d	Mai vaig creure que coneixeria a algú capaç\nde llançar a l'Ivan. No sé si riure o plorar...
+a34b7ccc6e2ae563	Estàs bé? M'ha semblat sentir un cruixit!
+a36dfeca751cc8ef	Oooh... Jo que tu no em mouria. És tan\ndifícil trobar l'equilibri entre plaer i dolor.
+a3d6dc6ca48fcc6f	Eh? Ah, perdona. Em vaig espantar perquè\nem recordes a algú molt especial per a mi.
+a3e5a78570193b87	{4c02}{3c}%CROSS GENERATION OF HEROES{4c02}{46}% {3e} Pòster
+a406164a43d658df	Ets... és que... Un desastre. És clar que\nmai has estudiat les regles del combat.
+a4275aa0694fb8ab	El tercer color de {48}Chun-Li{49}\nja és a la venda a la botiga.
+a475da914986e08c	Ja pots jugar amb {48}Frank West{49}.
+a47dbb2691433e14	Ryu\n{41}Només puc exigir-me més en cada combat.\n Bé, es va acabar el descans! Ensenya'm el\n que sap fer Hurricane Polimar!{41}
+a47f8971f5b4f0ae	Que per què lluito? Per veure el mal\nvençut i el bé premiat! Així ha de ser!
+a4847c9ebcc84e56	Batsu\n{41}Aquest és el meu esperit de lluita!? És\n com una flama! Com si el meu cos\n tingués una aura! Què em passa, papa!?{41}
+a4b6c5c465e0bc87	Una noia de la teva edat no hauria\nd'agitar una cosa tan perillosa! Ho\nsento, però et confisco aquest bastó!
+a4e22d309827cdcf	Com esperava, els atacs del famós\nKen l'Àguila són potents i implacables.
+a51481207c94399d	Yatterman{3c}1\n{41}Ai-chan!{41}
+a55af90e44d369d1	Hauré de posar-me gel a les mans\nde tant pegar-te. Ets d'acer o què?
+a57066ebbf523b0d	Tens tècnica, però et mous massa.
+a57a08388cb7b7e5	Je... No tinc res a dir als febles.\nAllunya't abans de fer-te mal.
+a5c0594d0de77ec1	{4a01}{1}\nPer fi, Casshan va tornar al seu món,\non la seva lluita contra l'exèrcit\nAndro seguia amb tota la seva fúria...\n
+a5c0ad73328a1272	{4a01}{1}\n \n{32}BUUUM!{32}\n
+a5d28aaf2da810de	Zero\n(Estic somiant...? No puc... No puc moure'm...)
+a600f48c0e11a6de	{48}Zero{49}
+a620bc9a04b0e2d8	Escolta, {4801}{1}, quan acabi aquesta\nbaralla et convido a una copa.
+a639a3dcaf4ac8e6	{4a01}{1}\n \n{32}Zas! Cop de puny!{32}\n
+a63ca0bfac0da363	Tercer color: {48}Casshan{49}
+a68b62c95e516d80	Jessie\n{41}Oh... Una altra vegada mirant aquesta\n foto. Deu ser molt especial per a tu, no?{41}
+a6c94a8e666812a8	Ha, ha, bona feina, {4801}{1}! Fes el\nmateix en la propera batalla!
+a6d845d97e913421	Mai havia vist un enemic amb tantes\nganes de lluitar! La teva mirada\ntravessava la meva armadura!
+a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh!{41}
+a711ad99345fb613	Centre comercial Willamette
+a72c91b47fb09833	Em bull la sang! Ets de llinatge demoníac!?
+a72cc58560fe068e	La clau de la victòria és conèixer\nels punts forts i febles de l'enemic.
+a73fb446709e37f6	No hi ha prou espai\na la memòria de la consola Wii.\nAllibera 1 bloc passant dades\na una targeta SD\no esborrant-les.
+a743de50ace93909	Quin art marcial faig servir? Cap en\nconcret. Vaig improvisant mentre lluito.
+a77e26102d69ddcf	Si segueixes repetint els teus\nerrors, no arribaràs enlloc.
+a781d4725d38290b	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {67f}:Model 3D {6b6}:Torna
+a78efbda6df35a60	El final de {48}Saki{49}\ns'ha afegit a la galeria.
+a7a08a95489bb69c	La icona {48}Emblema de Viewtiful Joe{49}\ns'ha afegit als ajustos de jugador.
+a7b024ae98e8fb6f	Pirata de les Neus 1\n{41}Eh... Eh... Yo... Això...{41}
+a7b722f92083f6ca	Veus la rapidesa amb què algú com jo pot\ntrencar els teus somnis i esperances?
+a7c2ee2757d3de6e	Karas\n{41}... Torna al regne de les ombres, dimoni!{41}
+a7ece1b114415c45	Ha, ha! Un nou rival puja al ring! El teu\ncol·lega X es morirà d'enveja, tio!
+a7eecca5a9899870	Polimar\n{41}Potser sí que depenem massa dels vestits...{41}
+a80c9ec2e6e67e1e	Tekkaman Blade\n{41}D'acord! Hi ha coses millors a fer que morir!{41}
+a81981dccbbc7d06	Tonzura\n{41}Ha, ha! Per fi hem reunit suficients trios\n malvats de la història! Eh, nois! Sortiu!{41}
+a8225a07ab85d2ee	La icona {48}Galleda{49}\ns'ha afegit als ajustos de jugador.
+a8551198ba8918b0	El teu cos no és mecànic?\nCom et transformes així?
+a8b45d5a4d9bbf6d	{4a01}{1}\n \n{32}Zas! Clanc! Bum!{32}\n
+a9161be0c2996083	Lightan\n{41}Aquest és Pylon, un ésser d'origen\n desconegut, però amb un poder increïble.{41}
+a920ddb90852c451	Oooh! Ets el meu tipus d'home! Et\nfalta un tall de cabell. I un vestit. Si\nem portes flors, potser surto amb tu.
+a941afcfabb1a0f6	Tekkaman Blade\n{41}Qui dimonis ets...?{41}
+a94f1c577bb4dd52	Com que el meu germà no està per donar-me\nun cop de mà, hauré de donar-ho tot!
+a9642756ab3a972b	Creu-me, m'encantaria quedar-me amb tu,\nperò tinc feina. Ho deixem per a un altre dia?
+a9653f5338161cb3	Pots veure {48}Vídeo d'obertura{49}\na la galeria.
+a98530b15f31d58d	Ai, quina roba taaan mona! Em pregunto\nsi a mi em quedaria bé una cosa així...
+a99f6378e79b3c10	Fes servir el comandament\ndel jugador 1 per al {48}JOC EXTRA{49}.
+a9d5fe28d5695bda	El tercer color de {48}Roll{49}\nja és a la venda a la botiga.
+a9fd94388d75636d	Lluitem pel bé, oi? Menys\nparlar i a veure si em dónes!
+aa0bdcf9cda96dbf	Hi, hi! Perdona per jugar així amb tu.♥
+aa280c06b6c51890	Quan ment i cos són un, tallar\nl'acer més dur és com tallar tofu!
+aa60a7dbc7ad5b37	Ah... Tant de bo Jubei tingués\nel teu port i el teu encant.
+aa67507103395990	Convertir-se en trepant no és jugar net!\nNo perdo el temps amb tramposos com tu!
+aa7d31076e173dfb	No sé què et distreu tant, però si segueixes\ndonant-me l'esquena mai guanyaràs.
+aaa4c92b4c0192d4	Així que aquesta és {41}La llança més\nforta del món{41}? Doncs jo vaig per\nlliure i no necessito llança! Ha, ha, ha!
+aaf5ba6d8dc887c5	Tu també portes un peto! A\nquè es dedica la teva família?
+aaff261b6540bf99	Alex\n{41}Estúpid...?{41}
+ab1c32455c795c66	{4a01}{1}\n \n~Castell d'Astaroth~\n
+ab1db49f5b880e4c	S'ha de tenir valor per copiar la meva\nforma. Però hi ha alguna cosa més\nen aquesta llauna a part de valor?
+ab45b935cc062a2d	{6b9}:Tria {6ab}:Compra {6ac}:Torna
+ab46c8d230317ba7	GUANYA 2P
+ab7ec615aa5e942f	Què hi fas aquí? Lluites per diversió?\nAparta't, nena. Tinc coses importants a fer.
+abe94f7d3addeaa8	Per dur que sigui el combat, la victòria\nés meva perquè no em desconcentro!
+ac1641e2b56e328a	Ets un veritable guerrer! És un\norgull haver-me enfrontat a tu!
+ac25c4e15d00852c	No em venceràs amb aquests cops de puny\ntan fluixos, encara que me'n donis deu mil!
+ac46c3c29aabdd7d	Huitzil i Vector\n{41}SÍ, SENYORETA ROLL!{41}
+ac817ea146c3b405	Mira {48}Castell d'Aensland{49}\na la galeria d'escenaris.
+acb134718631e325	Com has perdut, ara sóc jo la líder de l'equip?
+acc51194095ae9d9	Debilitas\n{41}Ha, ha, ha, ha! Ha, ha, ha... Eing?{41}
+accfe42b8a11b8ab	Pilot\n{41}Anem cap allà, Ivan! Us\n ensenyarem a tots el que podeu fer!{41}
+acfa448ce986ebda	Polimar\n{41}Il·lusió... Puny Destructor!{41}
+acfcdbe4585ebac5	 \n \n \nDades carregades.
+ad1608716dbe0aa9	Pel que veig, el teu cos ja no aguanta la pressió\ndel combat. És hora de penjar aquesta armadura.
+ad16e490900e6540	Quart color: {48}Ken l'Àguila{49}
+ad49ed58fda162bf	Descansa dels combats\ni dispara una mica!
+ad5fd89422c42a9c	... Aquesta ciutat ja té protector...\n... No necessito la teva ajuda...
+ad999b79e9e96038	Com sempre, la teva tècnica és sorprenent.\nM'alegra que continues entrenant.
+ae2bc8eb482fa845	Ho sento, però no puc perdre. Si no\ntorno a excavar, ens arruïnarem!
+ae48ba5460d9b1ce	No pots contenir-te en ple\ncombat. Recorda aquesta regla, {4801}{1}.
+ae7104a19922be8b	{41}Grrr... Graaargh!!{41}
+aea1c0fb9df541ae	Doronjo\n{41}Ha, ha, ha! Portem ja cent anys\n enfrontant-nos! Avui és el dia\n de la vostra derrota, Yatterman!{41}
+aec1c2ed3b2927d8	Jun el Cigne\n{41}Ben fet, Saki! Has estat increïble!{41}
+aed2d419495916a9	Piques molt fort per ser tan petita.\nAmb tu no puc abaixar la guàrdia.
+aee319514a3b63ad	Saki\n{41}No hi ha res millor que lluitar amb\n amics per la justícia i per protegir\n els altres. Mai... mai ho oblidaré!{41}
+af011887703c0ff6	Dius que véns d'un món ple de robots\ncom tu? Que guai! M'hi has de portar!
+af3bdbb8d44977a1	Mira dades especials de {48}Doronjo{49}\na la galeria de personatges.
+af406dd5b405c272	Soldat de Galactor\n{41}La nostra organització necessita\n algú amb el seu talent. Uniu-vos,\n senyor Alex, i no quedarà decebut.{41}
+af7aca634bcdcda8	Tekkaman\n{41}Només de tocar la Terra ho\n destruirà tot i deixarà el planeta\n sense vida! Pegas! L'hem d'aturar!{41}
+af8c961aac8d6017	Zenny aconseguits.
+afb2c0d7a8673609	Entenc que vulguis ser un heroi i\nlluitar pel bé, però potser hauries de\npensar que frenes el teu company.
+afbdc8e3ef8055e4	Ets més dur del que sembles! És\nclar que sóc un blanc gran: almenys\nuna vegada hauries encertar-me.
+afdcad2a8c2927c6	Mira dades especials de {48}Batsu{49}\na la galeria de personatges.
+aff435d91281b8d4	{4a01}{1}\nLa derrota de la Yami a mans d'en Lightan\nva tornar l'equilibri a les dimensions i\naviat tot va tornar a ser com havia de ser.\n
+afff10fc84fa6506	Mira dades especials de {48}Joe el Còndor{49}\na la galeria de personatges.
+b02f2d396869d99f	Transformar-me és només una de les\nmeves habilitats! Si et sembla injust,\ndeixa d'utilitzar robots per lluitar!
+b041d4750f25686f	Pots triar el quart color de\n{48}Polimar{49} a la selecció de personatge.
+b067773a5ae66f4e	Què és aquesta caixa?!? Hi ha una\nversió diminuta de mi allà dins!
+b0b349d809a15db2	Si et passes el combat buscant remuntar,\nacabaràs ferit. O alguna cosa pitjor...
+b0ef12e2cf4a3540	... Em preguntes per què visc... ... La\nciutat... La ciutat ho és tot per a mi...
+b108b7ac6819dd9f	Al Japó fins i tot els nens poden\nser herois. Quin país de bojos.
+b12f32c906be62f3	Sé que la vida és dura, però si no t'animes,\nespantaràs a tots els que t'estimen.
+b140f36170f2b16f	 \n \n \nNo s'ha pogut esborrar.
+b15933d549f396da	Galeria: {48}MegaMan Volnutt{49}
+b1a67c30b44a773c	Debilitas\n{41}Uh... uh... uh!{41}
+b1ad075c602d6b84	Ha, ha, ha! Eh, {4801}{1}! Amb tu al\nnostre costat no perdrem mai!
+b1b3aaf9b8a986a5	Viewtiful Joe\n{41}T'ha tombat l'heroi més guai i canyer\n del món: jo, Viewtiful Joe! Sort que\n vaig ser jo i no un doble de tercera!{41}
+b1cb1e9d77cc4d4a	(Chis! Vosaltres dos! Convertiu\naquest munt d'or en tots els lingots\nque pugueu abans que desperti!)
+b21bfe89666dbc10	{6ba}:Comença
+b23fcb3c97b51dbb	Astaroth\n{41}Dius que l'Arthur no ve sol?{41}
+b248944a2fdff53b	Eh... Alegra't que no t'hagi vaporitzat del tot.
+b26240fbddc04560	Detecto diverses formes de vida dins\nteu! Siguis el que siguis, no ets humà.
+b2832d6b909a5f91	Je... Així que se't donen bé les màquines,\neh? Crec que en Roll i tu us portaríeu molt bé.
+b288436dd827a98f	Galeria: {48}Tekkaman Blade{49}
+b2d1eeb8d6cdb1a4	Ets molt fort! Potser fins i tot\npodries guanyar el meu germà!
+b2d9533d34e9aca9	{41}No vagis sol i sense un pla\n d'atac. Així no guanyaràs mai.{41}
+b2db4f3f8971dd53	{4a01}{1} \n~Dins de l'anell orbital~\n
+b2ebb09702138161	Crec que tu i jo ens assemblem\nmolt. Segueix lluitant per la justícia!
+b2f03217f4573bb6	Una de les regles de la lluita és no subestimar\nmai el rival. Ho hauria d'haver recordat...
+b314a595a98d8969	Pirata de les Neus 1\n{41}Res del que tenim li fa efecte!{41}
+b3446049513f044b	{6b7}Tria {6ab}Accepta {6ac}Torna              
+b35713ec87cf4c6e	Tria un escenari.
+b3728d6b9c679ad3	Què, véns a fer la foto de classe?\nJa! A veure si passes de la porta\nsense que et donin una pallissa!
+b38f3daae75eef37	Eh... Eh... Yo... no parlar... el\nseu idioma! Zankiu! Gudbai!
+b3ece8033558dd78	Eeeh... Jo d'això no en diria justícia.\nEts una mica quadriculat, oi?
+b40bef59a2652c9d	{41}...{41}
+b40e6b9fbc569601	Mira {48}Washinkyo, Amehon{49}\na la galeria d'escenaris.
+b423632a352ec821	Tekkaman Blade\n{41}Sóc Tekkaman Blade. Sóc\n un dels Cavallers de l'Espai.{41}
+b42dd01585042ce0	No crec que lluitar sigui el teu fort.\nPotser millor un treball de cara al públic.
+b42e398217f15eac	Ho vaig aconseguir! He guanyat! Tant\nde bo en Gan-chan m'estigués mirant...
+b457e696d4a56817	El teu vestit no et protegeix del tot dels meus\natacs. Sé que notes els cops als ossos.
+b45d1c6fc970d074	Tercer color: {48}Alex{49}
+b45f9bf16f678757	Gesellschaft (serè)
+b49299dfbbbfd000	La icona {48}Adorn d'ales{49}\ns'ha afegit als ajustos de jugador.
+b4aaa7b10712f9ed	Eh... No, no demanaré caramels.\nAquest és el meu uniforme de treball.
+b4ab5c1366acfeaf	La icona {48}Bird Run{49}\ns'ha afegit als ajustos de jugador.
+b4aefadc08ad1eac	No pots vèncer-me sense un bon pla d'atac.
+b4e1b117c5c37fe8	Vals més del que creia, però els\nhumans tenen els seus límits.
+b512156c0c7d4a8b	Apa! Tu també estàs enamorat?\nAnem allà i m'ho expliques tot!
+b536ed4bb2e3b9ac	Quart color: {48}Kaijin no Soki{49}
+b566fe58668b3f46	El final de {48}Casshan{49}\ns'ha afegit a la galeria.
+b58e2d0630cf30fe	El tercer color de {48}Ryu{49}\nja és a la venda a la botiga.
+b5c2601c7c7f2912	El quart color de {48}Gold Lightan{49}\nja és a la venda a la botiga.
+b5d2102a57f7548c	No sé si dir-ne valor. Només\nsé que em nego a perdre!
+b5d86d4d97cbcd3e	{48}Il·lustració especial 1{49}
+b616c3a703481919	La icona {48}Emblema de Polimar{49}\ns'ha afegit als ajustos de jugador.
+b61ae026b7a0d422	Pots triar el quart color de\n{48}Ippatsuman{49} a la selecció de personatge.
+b6902a7ad8920fdb	Digues que ets un heroi com\nvulguis. Jo només et sento plorar.
+b6a3b39422922c5f	Ken l'Àguila\n{41}Joe! Em sents!? Una altra vegada\n disparant Míssils Ocell sense permís!?\n Quantes vegades t'he dit que no!{41}
+b6c4913e293581ae	Ryu\n{41}No és moment de parlar. Si encara\n us podeu moure, marxeu. Ràpid!{41}
+b6cd71b8e94eeca9	Ken l'Àguila\n{41}M'agrada el teu ànim, Jun. T'estàs lliurant\n molt a la feina. I això està bé, però...{41}
+b6d4f7ea4c3e8d6b	Zero\n(Qui som... És aquest...?)
+b6e4e597436f7d3e	Ho has fet bé, {4801}{1}.
+b7132869c7f3d34b	Taller de Yatterman
+b7608fde8ba21c38	MegaMan\n{41}Mmm... No havia vist mai un refractor\n així. Però és molt potent... Ho noto.{41}
+b76ed099b80f87e7	Tekkaman Blade\n{41}... Vols que fugi?{41}
+b7be265b2d0f88b1	Les meves tècniques no tenen igual!\nVingui el que vingui, Lamento ho tallarà!
+b7bff32aef8d6c40	T'he clavat un milió de cops abans que\ndeixessis anar un sol cop de puny!
+b7f46d787601af0d	Bé, hem guanyat. Ara obre l'escotilla i deixa'm\nbuscar pistes a la cabina, com vas prometre!
+b802990d31ee04a0	Tens bon estil, però les teves tècniques no valen\nres davant el meu poder i la meva armadura.
+b8166614c8e64e02	{41}...Eh...{41}
+b84e4d516ad41d60	Mira dades especials de {48}PTX-40A{49}\na la galeria de personatges.
+b86cb583d0e03b53	Tens un bon cop de puny. Segur\nque aviat tornarem a lluitar.
+b8704373b0d10219	La teva armadura és d'un material desconegut.\nPotser em donin un bon preu per ella.
+b889cf3efbda5685	No tenim motius per lluitar! Si\nus plau, quedeu-vos a terra!
+b8a8415cded40057	{41}Sí, senyor!{41}
+b8b59340aa2a9bab	El tercer color de {48}Tekkaman Blade{49}\nja és a la venda a la botiga.
+b8f96d47c4b8c4f3	Gràcies per cobrir-me, {4801}{1}.\nLluitarem junts sense problemes!
+b914fa04a58c373b	Quart color: {48}Hakushon 2{49}
+b997e79ca8667b96	El Ninja Científic planeja cada\ncombat, i per això sempre guanyem!
+b9c70889d5f6bc3c	Ho sento, la vida no sempre surt\ncom planeges. T'ho ensenyaré\nuna altra vegada... quan despertis!
+b9ce644921d12310	Pots triar el quart color de\n{48}Jun el Cigne{49} a la selecció de personatge.
+b9cf6ee44262eaa1	Personatges en versió mini
+b9e3225f9795725e	Quina criatura tan pura i innocent...\nVols acostar-te al costat fosc? Un sol\nesgarrapada i veuràs un altre món.
+b9e3df87e26d0e1b	No et desanimis. Tu també ets un gran lluitador.
+b9e5080ea2c4efaa	Els que són com tu només parlen de justícia\nde boca. Millor que el món no et conegui!
+b9f5a9aa6a7c29c6	Raizo\n{41}Ja, però ara ets més fort! O no!?\n Deixa de queixar-te! Et vaig criar\n per ser un home, no un ploramiques!{41}
+ba07296695d74007	La icona {48}Adorn de banyes{49}\ns'ha afegit als ajustos de jugador.
+ba29895a815709bf	Jun el Cigne\n{41}Però... Com es fa això?{41}
+ba341e351a0bf108	Surt de la botiga.
+ba534c9dc778a1ce	Mira dades especials de {48}MegaMan Volnutt{49}\na la galeria de personatges.
+ba68cb2e60567987	Tercer color: {48}Hakushon{49}
+bae947ebb88b2d53	Pots triar el quart color de\n{48}Saki{49} a la selecció de personatge.
+bafa820d37067735	Per guanyar s'ha d'entrenar sense\ndescans, analitzar el rival amb\ncalma i no perdre mai les ganes!
+bb03309650721d1f	Bilstein Fantasma\n{41}Yaaaa... Groaaar!{41}
+bb1d5d7c79fd0400	... Missió... ... complerta...
+bb21fafecc6b87d2	Apa! Que bé que tens aquesta armadura! Deu\nser molt difícil trobar una antiguitat així.♥
+bb27940b9f17cce1	Mira dades especials de {48}Hakushon 2{49}\na la galeria de personatges.
+bba9464544a75d9a	Galeria: {48}Batsu{49}
+bbaffb0588030ba6	Pots triar el quart color de\n{48}Zero{49} a la selecció de personatge.
+bbcdd65fa8fa4614	La icona {48}Emblema de Tekkaman{49}\ns'ha afegit als ajustos de jugador.
+bbcf886bafa8b9a8	Colpeja abans que t'agafin! Pateja abans que\net llancin! Aquestes són les meves regles!
+bc0ded0843a6a64f	Creies que podies amb nosaltres? Que\npatètic! No he vist mai ningú tan il·lús!
+bc41a7651363e38f	Galeria: {48}Castell d'Aensland{49}
+bc53ccee52d44892	Pots triar el quart color de\n{48}Alex{49} a la selecció de personatge.
+bc9d4935f32ca472	M'has llançat! M'has llançat de\nveritat! Segur que ets humà!?
+bca71f885fbb4df6	Aquest robot borda i a més mossega!\nEl món està ple de robots poderosos!
+bd06e9d2224e38d9	Ets un robot bo, oi? Perdona per\npegar-te així... No t'has fet mal, oi?
+bd0818e716d51f3e	Has vist com t'he deixat l'armadura\nlluent mentre lluitàvem?
+bd5a72e68cf624f5	El tercer color de {48}Doronjo{49}\nja és a la venda a la botiga.
+bd634779d46f67f7	Això passa per usar armes contra un\nlluitador de carrer! N'has après, nano?
+bd68511a8d955250	Tekkaman\n{41}Mai havia vist una font d'energia tan\n poderosa. Quina mena d'ésser viu és aquest!?{41}
+bd6a7979b3b9b5d5	La revenja? No et servirà\nde res. Tornaràs a cobrar.
+bd703c4db6ad5594	{6b8}Tria {6ab}Accepta {6ac}Torna              
+bdd0fd916e8b7333	Aquesta joguina teva no li\nfaria a l'Ivan ni pessigolles.
+be03e758e09d4a0b	Takeshi Yoroi\n{41}Uf... Escolta, Ryu, una pregunta.\n Saps per què entrenes?{41}
+be08d2f0d0560102	Donjuro\n{41}Assot dels bons repel·lents, som Mujo,\n Tobokay i Donjuro! Inclineu-vos\n davant el trio del mal definitiu!{41}
+be16d956af2dc9b8	{4a01}{1}\n \nUn mes després...\n
+be32c30a3681041a	Uf... Uf... Visc per lluitar un dia més!
+be4da6823c902409	Yatterman{3c}1\n{41}Uf! Por los pelos... Ai-chan,\n estàs bé!? T'has fet mal?{41}
+be61c8f8178f9f5a	{48}Joe el Còndor{49}
+be6e78a2e6ca0f4a	Zero\n{41}Hem d'anar a un lloc...{41}
+be72922578481389	Morrigan\n{41}Mmm... Sento una gran força vital girant\n en la boira còsmica. Ha, ha! Em pregunto\n quin home espera els meus encants.♥{41}
+bebb05f8ede6f012	Baixa d'aquesta màquina i vine\nque et noquegi com un home!
+bec66735108d3f06	Em vaig contenir perquè creia que\neres un nen... Has tingut sort.
+bef01886cd1406a9	Un cos gran té desavantatges. Amb\naquesta mida, de prop estàs perdut.
+bf8afef67a2f6303	La teva força... Sento un pes\nimplacable que cau sobre tu.
+bfbb785a833d7bd7	Un farsant no pot amb l'autèntic. El meu odi\nals Radam em fa més fort del que seràs mai!
+bfdb0dcb414f177b	Galeria: {48}Polimar{49}
+c0184019f7c37395	Galeria: {48}Doronjo{49}
+c0190a1c3c02a1c9	Saki\n{41}És dur... Però el puc vèncer... El venceré!{41}
+c05a9ca01379b8c5	Et mereixes el títol de guerrer dimoni,\nper com et llances a la batalla.
+c08eef42cffdbdb6	Utilitzes armes molt rares... Segur que et\nportaries bé amb el meu company Jimmy.
+c094f7987192538c	 \nVols carregar?
+c0cdfd122b3dd32e	T'he donat 100 puntades fortes en el\nque trigues a deixar anar un sol tirito.
+c0d56e29bd9b5a1b	Tenim el mateix equip, però falles per\nno saber treballar amb el teu company!
+c103a7870b2e5ddf	Reconec aquesta mirada, guerrer.\nHas deixat enrere el dubte i tens\nl'ànima refinada d'un samurai.
+c135f6a8423731ca	Tens un bon amic aquí, però\nPegas és molt més poderós.
+c165f5bd704ac557	Si us plau! Els paios amb mal geni ja no es\nporten! S'ha de ser ardent i guai com jo!
+c1743691a6c9dd78	Tekkaman Blade\n{41}Hah... Hah... Que dimonis que ets!?{41}
+c1887fd99174dff2	Amb aquesta habilitat series\nuna gran excavadora!
+c1bc6ea882d83484	Sempre aniré dos passos per davant.\nDeixa anar l'arma i rendeix-te!
+c1ca990ec4c53408	Tercer color: {48}Tekkaman{49}
+c1f726b00cb2fa25	El final de {48}Alex{49}\ns'ha afegit a la galeria.
+c206c1f0468753da	Lightan\n(He après alguna cosa d'aquesta lluita.\n La dimensió estava en un desequilibri\n perillós, però ara busca ordenar-se sola.)
+c21258aee1584226	 \n \n \nFitxer esborrat.
+c261f0d0f202613e	La icona {48}Cara de Tekkaman Blade{49}\ns'ha afegit als ajustos de jugador.
+c2693868ea8a5089	Hi, hi, hi! Semblem germanes!
+c275171560d7bb74	Chun-Li\n{41}Aquest és el principi de la\n teva fi, Shadaloo! Cauran tots!{41}
+c2945907ad484ef3	La teva roba és molt interessant!\nEl vermell i el blanc porten sort!
+c2e4c4580f150e13	Com pot una nena lluitar a aquest nivell!?\nSegur que l'ajuda algun gran mal!
+c30c6765cefb567b	Joe el Còndor\n{41}Posi's a cobert, senyoreta!{41}
+c36023419054e21c	Jun el Cigne\n{41}Vinga, Ken! S'ha de trobar els\n que volen fer mal als innocents!{41}
+c371efbff0407e57	Fiona\n{41}Eh? Aaaaaaaaah!{41}
+c381530a1c64bd1d	Mai m'havia enfrontat a un rival tan diminut.\nLa veritat és que ha estat esgotador.
+c3cd0ffa53bfd5ff	Ets un enigma. A vegades sembles\nfred i serè, i de sobte et desmelenas.
+c3e3204e183af004	Això et passa per jutjar la gent pel seu aspecte,\nhome ocell! Sort que m'hi vaig contenir!
+c3fe719a254d8b89	{4a01}{1}\n \nBuscaré un rival més fort.\n
+c412e09f8194e5ae	Pots triar el quart color de\n{48}Karas{49} a la selecció de personatge.
+c41d23574a3f5d12	M'haig de fer més fort... Ho sento,\nperò hauràs de deixar-me passar.
+c45cad71615229b9	{6b7}Tria {6ba}Accepta {6bb}Torna              
+c478420e02cf0aad	Si volies vèncer-nos, hauries d'haver portat\nun petit exèrcit i no aquest munt de ferralla.
+c4a556af57e8e574	Hayato\n{41}Prepara't, Tekkaman Blade! I no et moris!{41}
+c4a8299266016995	... Aquesta ciutat... ... No la tacaràs...
+c4c12e9aac92e6c0	La lluita només té una regla: guanya el fort.
+c4eae5f90e074b92	Roll\n{41}Ai, ai, ai... On sóc!?{41}
+c5357f1ef52f3db6	Akane\n{41}Eh! Germà!{41}
+c5447dd4baa48c24	M'ha agradat lluitar amb tu. M'has ensenyat\nque la calma venç la força bruta. Gràcies!
+c563755a65d3342f	M'has fet servir els meus poders\nde l'Oni... Quina mena de ser ets?
+c5c8d8f7c33cb52e	Això és l'estil huracà, oi? Suposo que\nserveix més per provocar que per lluitar.
+c6063b17ac5af2ad	Sóc guapo, sóc guai, sóc la canya! Qui és\nl'heroi més visible? És a dir, un servidor!
+c627a98482f0b83e	Galeria: {48}Yami{49}
+c62fd0da99f0250e	Pots triar el tercer color de\n{48}Jun el Cigne{49} a la selecció de personatge.
+c6a34fc5121f43ee	El quart color de {48}Ken l'Àguila{49}\nja és a la venda a la botiga.
+c6a63fb15ed8de8c	Se't nota en la mirada que has\npassat per coses molt dures.
+c6ac33707d97a116	Tria un vídeo.
+c6d0c036b938abf7	El Ninja Científic no lluita per\nlluitar. I ara, si em disculpeu...
+c6f5aa849e2c2a2a	PTX-40A (pilot)\n{41}Pylon viatja entre dimensions i busca planetes\n que envair per tot l'univers. Se l'ha d'aturar!{41}
+c6fbcc6590f42317	Oh, que lleig!♥Si de veritat ets el\nguardià d'aquesta ciutat, a veure si\nla guardes millor. És una idea, cel.
+c7139b102a288697	Pots veure {48}Il·lustració especial 4{49}\na la galeria d'il·lustracions.
+c7189a6de9e45f9c	{41}Remuntada d'última hora, l'heroi salva\nel dia i es queda amb la noia!{41}Així\nhaurien d'acabar totes les històries!
+c73f251d181a3174	La icona {48}Emblema de Zero{49}\ns'ha afegit als ajustos de jugador.
+c7486215b242f112	Tota aquesta gent és fortíssima sense\nequipar-se cap peça! En quin món tan boig estic...
+c76ce0a774a0f94b	Zero\n{41}Hum. No tinc pietat. ...Aquí Zero.\n Objectiu eliminat. A punt per tornar a...{41}
+c78ef4875eba9548	No ploris. Ets bastant fort. A vegades\nguanyar és només qüestió de sort.
+c790497efc3bb32d	Com et demostro que ningú em controla!? No\ntreballo per a aquests malfactors! M'entens?
+c79dbd103b132cc4	M'has fet una foto... Només et\nportarà desgràcia... Me la llevo...
+c7a039578c920be3	No sé ben bé què és l'energia tèrmica ni com mou\nel teu vestit, però m'agradaria saber-ne més.
+c7c37a0e46bbe9f9	A tu et diran heroi, però a mi em\ndiuen guanyador. Què et sembla?
+c7f1305428f737c6	Acaba el joc\ntan de pressa com puguis.
+c82d13506f4748fc	Tercer color: {48}MegaMan Volnutt{49}
+c83dd22b61aebbe2	La tàctica no és el teu fort. En què pensaves\nen portar un parell de pals de metall contra mi?
+c885c87a16db73e6	Quina meravella, un acròbata de\nla justícia! Aquesta època està\nplena d'espectacles curiosos!
+c893cf9cb3b173b4	Sigues sincer, {4801}{1}. Creus que tinc el necessari\nper aconseguir els meus objectius?
+c8b18e09d32b1a80	No m'agraden els discursos. M'és igual si ets una\nàguila o el que sigui. Si t'interposas, et tallaré!
+c8d49bd30000e0e0	Il·lustració especial 2
+c8d801d30003c409	Il·lustració especial 3
+c8db67d30006a732	Il·lustració especial 4
+c8decdd300098a5b	Il·lustració especial 5
+c8f69513450e7b73	Accepta aquest combat com el que ha\nestat. L'important és no penedir-se de res.
+c90795d3002c3047	Il·lustració especial 1
+c908b989413f1f6f	Ni veuràs venir aquestes urpes d'àguila\nfantasma abans que et destrossin!
+c96bd117051fe559	Yami\n{41}GROOOOOOOOAAA!{41}
+c972d8ac7959c018	Ets encara més pesat que Jimmy! Ho\nsento, però hauràs de disculpar-me.
+c987e218d5d1eca2	Creies que guanyaries només amb\ncoratge? No sabies amb qui tractaves!
+c991a0994ec8deca	El quart color de {48}Kaijin no Soki{49}\nja és a la venda a la botiga.
+c999f3a3a4822f1d	Santana\n{41}He, he. Veus el que et deia? A què esperes?\n Entra aquí i ensenya'ls el que tens!{41}
+c9c08329acbd4a6e	Victòries
+c9c227763834c694	Quart color: {48}Gold Lightan{49}
+c9d94450cdc5aa51	Ja pots jugar amb {48}Zero{49}.
+c9e621a9d0f8d9d7	Tu vas construir aquest robot!? Increïble! He\nde presentar-te al meu amic Hiro. Us cauríeu bé.
+c9f177150f0c1d72	Raizo\n{41}Molt bé... Ja estàs despert,\n Batsu. Com et trobes?{41}
+ca1e453a43d26f03	Ha, ha, ha! Què passa? No t'agrada perdre?\nDoncs no és el meu problema.♥Ha, ha, ha, ha!
+ca2c3d5404708347	El final de {48}Morrigan{49}\ns'ha afegit a la galeria.
+ca308a0f64ca6d40	M'emociona només pensar\nque puc lluitar al teu costat, {4801}{1}!
+ca4c76a351fbc014	Quart color: {48}Viewtiful Joe{49}
+ca5c3eb45689876d	Morrigan\n{41}Encara queda una mica de diversió\n per retorçar la realitat... Hi, hi!♥{41}
+ca6998c124eb726e	{4a01}{1}\n \n~E.D.N. III~\n
+cac9ad8437bb0aec	No em puc permetre perdre ni un combat.\nEl futur de la humanitat depèn de mi!
+cad2a2a5eefdc57e	Potser sàpigues llegir els meus moviments,\nperò puc tombar-te abans que reaccionis!
+cb18463ea66aad70	Eh, eh, eh! T'estàs venint a dalt,\noi? No tens fusta de Yatterman!
+cb78b0c086cb1d9a	Com els agrada als dolents la roba\najustada, eh? No és que m'hi fixi gaire.
+cb7b5b5d7da69915	El quart color de {48}Casshan{49}\nja és a la venda a la botiga.
+cb8fa7e886e47b57	Esborra el fitxer
+cba1d445aba0d711	La pose de la victòria! Yatter! Yatter! Yatterman!
+cbad7b69b2a0b3e5	Consulta les estadístiques\ni dades de joc.
+cc2e7dc6bcc8016a	És que no calles mai, eh? Crec que amb un parell\nde puntades de peu a la cara n'hi haurà prou.
+cc2f4a26843387ab	Aniré al gra. Fas servir moltes armes bones,\nperò t'he guanyat igual. Veus el que vull dir?
+cc31a521d070765d	{4a01}{1}\nMentre busqués fer el correcte, sabia que\nel poder d'Ippatsuman no tindria límits.\n
+cc3cd4909f308af2	Quart color: {48}PTX-40A{49}
+cc5793d7124e1431	Quart color: {48}Saki{49}
+cc681de203bee3bd	Creia que era una llança normal, però\nvaja si curta! Un cop em partiria en dos!
+cc9e386804f26c52	El tercer color de {48}Ken l'Àguila{49}\nja és a la venda a la botiga.
+ccb46658a0597771	...És la tècnica de compressió d'energia de tipus\nProcyon, que encara no... ...Eh!? N-N-Res, res!
+cceb0a659376c260	Jessie\n{41}La gràcia és que sembles un\n d'ells. I digues-me, senyor\n fotògraf, ja té títol aquesta foto?{41}
+cd092efe7c1519d2	És la primera vegada que veig un atac així!\nAquest món mai deixa de sorprendre'm.
+cd0a48fc14a62d07	Saki\n{41}Oh... eh... Gràcies, Jun!{41}
+cd1cb27229ff929d	Manabu\n{41}No sé què intentes, senyora, però no\n em distrauràs quan estic concentrat!{41}
+cd1de9440d3b6254	Karas\n(Però jo no me'n vaig enlloc...)
+cd5ecca9ab337d71	B-Buda...? Com he pogut decapitar el\ngra...? Espera, sembla que m'he equivocat.
+cda19791677f1a9a	Un humà que llança llamps amb les\nmans i remolins amb els peus! Em\nsorprèn que un humà sigui tan fort.
+cdb72e1237a0c09a	No duraries ni un segon a E.D.N. III. Si\nno et mengés un Akrid, moriries congelat.
+cdcac719c35782df	ESTADÍSTIQUES
+cdf831042260bf47	{6b8}:Categoria {6bb}:Torna
+ce201e01ead9ff98	He calculat tots els teus moviments\npossibles. L'únic que pots fer és rendir-te.
+ce312bd79724c7c0	Pots triar el tercer color de\n{48}Kaijin no Soki{49} a la selecció de personatge.
+ce5d49fdd0eab46c	Galeria: {48}Erm{49}
+cf325d0285c0589c	Ets un gegant... Ni els lluitadors russos\namb qui he lluitat se't comparen!
+cf6a17419c53b2ae	Pots triar el tercer color de\n{48}Morrigan{49} a la selecció de personatge.
+cf6af5f1d12aa01c	{6ac}:Torna
+cf802565e87c35fc	Escolta, si tens una estona lliure, passa't per\ncasa. I no oblidis els trastos de netejar! D'acord?
+cf8bab080149f282	Mira dades especials de {48}Karas{49}\na la galeria de personatges.
+cfcceb26a1c1de00	Escolta, això és millor que les katanes\nque acostumo a utilitzar. Més resistent,\nmés abast... Perfecte per a zombis.
+d00715d9b7081309	La icona {48}Ànimes{49}\ns'ha afegit als ajustos de jugador.
+d0179844d8e0f57d	Així que protegeixes una ciutat,\neh? Ets una mena d'heroi local?
+d01d5fd5076a47b8	El quart color de {48}Jun el Cigne{49}\nja és a la venda a la botiga.
+d02b5374acd1915c	Quina punteria sense igual! Qui havia de\ndir que les Forces Especials del Japó\ntenien una tiradora d'aquest calibre!
+d04d2e9f350ba7c9	... Una màquina... Amb el cor...?...\nQuè s'estan fent els humans?
+d0501d2a61310ede	Potser et sorprengui, però de tot el Ninja\nCientífic sóc a la que menys li agrada lluitar.
+d069ae90f287aee2	Pilot\n(Però sí que sé que vull veure de què és\n capaç el VS que em va deixar el meu pare!)
+d086f5992c3b9fc0	La icona {48}Lluna plena{49}\ns'ha afegit als ajustos de jugador.
+d08e2a2e8ad4adca	Galeria: {48}Taller de Yatterman{49}
+d0924bbec76b1620	Ho has vist!? Aquesta és la nostra genial tècnica\nen equip! Que no és genial? Fora de la meva vista!
+d0e1469a50d7d9ee	Galeria: {48}Gold Lightan{49}
+d11c4300fe3be5b1	Princesa Devilotte\n{41}Porto molt esperant aquesta ocasió!\n Xavier! Encarrega't d'aquests dos\n imitadors i de l'harpia que m'assenyala!{41}
+d121fb1df2ced57c	Seguiré buscant enemics per la\nzona. {4801}{1}, cobreix-me, per favor!
+d140a5ed47bfbfe3	Pots triar el quart color de\n{48}Frank West{49} a la selecció de personatge.
+d15b98ea3d52f3b4	No hauries d'haver-te contingut, xaval!\nAra posaràs excuses per haver perdut!
+d1b8aed3d400f712	Un dia hem de formar equip, tio.\nTu i jo podríem amb tothom!
+d222467f38456006	Enfonsa't amb mi en un mar de plaers. Et\nmostraré un món sense ira ni tristesa...
+d22a18eb043f1c02	{6b9}:Mou {6b8}:Categoria {6b6}:Torna
+d27d645db701f214	Apa! No havia vist mai un cosplay de Quick Man!
+d28be623b9cf6448	Vinga, {4801}{1}, digues-ho amb mi!\nHENSHIN-A-GO-GO, BABY!
+d2dde405e749b979	{6b2}{6b1}:Escenari {6ab}:Accepta {6ac}:Torna
+d2e0536378246f98	Aquesta és l'espasa dels samurais\nde la teva terra. Contra una horda\nde dimonis no n'hi hauria prou.
+d349df127c85685b	Tria una categoria.
+d377e3c35bd84016	Ai, ai, ai! Per què m'ataques a mi,\nAi-chan!? L'enemic és allà! Veus!?
+d37d92489acf617f	 \n \n \nEsborrant
+d38ef1e8419ba1f6	{6b6}:Torna
+d3e4a60686438402	{6b2}{6b1}:Personatge {6b9}:Mou {6b8}:Categoria {6ab}:Accepta {6ac}:Torna
+d3efde4a801098e1	{4a01}{1} \n{32}Brrrum, brrrum{32}\n
+d3f19b0151e68c03	Galeria: {48}Washinkyo, Amehon{49}
+d457f7dd3cc0c96a	Com pots dormir en una gàbia de ferro\naixí? El meu cos et donaria més calor.
+d45fd195987b4c49	No m'importa molt què ésboi què\nésdolent. Només m'importa divertir-me.
+d46055571b7eb9a4	Practica els moviments\namb les condicions que triïs.
+d48493075d430279	S'ha de ser fort per lluitar per la\njustícia! És el primer que t'ensenyen!
+d49cb7be3454ac2e	Creia que amagaries tot tipus d'armes,\nperò només ets un pinxo sense tècnica.
+d4a273414ee10eaf	Ja! Segur que no esperaves que la\nmeva armadura fos tan àgil com la teva!
+d4a9319388c9b4e2	Espera! Algú truca a Ippatsuman!\nSi algú necessita ajuda, allà estaré!
+d4e365d0eeb45c81	Pots triar el quart color de\n{48}Hakushon{49} a la selecció de personatge.
+d502d42a9cea047c	Què dimonis està passant aquí?
+d520b8435b73816a	El combat és meu! Deixa anar l'arma!
+d526f989d748ce68	Alex\n{41}Ho sento, no tinc temps per a\n vosaltres. Per què no en busqueu\n un altre per demanar caramels?{41}
+d540fccbb3cf7aeb	Pots triar el quart color de\n{48}Tekkaman Blade{49} a la selecció de personatge.
+d560eddf0891d31e	Tekkaman\n{41}Gràcies a tots! Des d'ara sou\n els nous Cavallers de l'Espai!{41}
+d56412ef83d343a2	Ets una mica jove per divertir-te, cel.\nEt tornaré a veure quan hagis crescut.
+d575d371cdd65b3c	Tercer color: {48}Ippatsuman{49}
+d57b5cabae5a26b8	Si hagués afluixat un segon, hauria perdut... El\nmeu camí per ser el millor encara no ha acabat...
+d58048bc8cca3a45	Això sí que és un bon bastó! Resistent,\nlleuger i enganxa fort. On l'has comprat?
+d581be9fff21f132	{41}Senyor Alex, suposo.{41}
+d5abb46faef6504c	Ken l'Àguila\n{41}Això és el que fa el Ninja Científic!{41}
+d5bf3c9fbce88b98	{6b8}:Categoria {6ac}:Torna
+d5f2378ad4a9d7ef	{4a01}{1}\n \nUns dies després...\n
+d6186e3cf51b3ed9	Yatterman{3c}2\n{41}Gan-chan...{41} {32}Snif{32}
+d619114f83517d1f	... Per què... Per què negues la teva humanitat?
+d61afe73806665e6	Tercer color: {48}Morrigan{49}
+d6611688ed839136	??\n{41}...estàs fent? ...Zero...{41}
+d693b46963d8fdc0	És igual que siguis noi o noia, jove o vell:\npots lluitar per la justícia! Segueix així!
+d696e8d55d19036a	Pots veure {48}Il·lustració especial 5{49}\na la galeria d'il·lustracions.
+d6c78f3658ae5dde	Galeria: {48}Gesellschaft (serè){49}
+d70744069de4eb1a	Galeria: {48}Roll{49}
+d7193e178d75ba68	Que fort que ets! Amb aquesta força\nnetejaria jo sola tot el magatzem!
+d72e2c6b190ece75	Si ets feble, mai podràs defensar els teus\nprincipis. Si no t'agrada, fes-te més fort.
+d75f2fc2c37cb61f	Ken l'Àguila\n{41}Joe! Torna aquí! No he\n acabat de parlar amb tu!{41}
+d7954dfb62b30afa	Saki\n{41}D'acord! Ja estic llesta! Eh, monstre!\n Les teves destrosses s'acaben aquí!{41}
+d7bb131b2cc14aa1	{4a01}{1}\nI així, Go va començar a entrenar dur cada dia.\nNomés pensava a fer més fort a Ippatsuman.\n
+d7c58c58cb3582cc	Mira {48}Centre comercial Willamette{49}\na la galeria d'escenaris.
+d7d2148e02f180b3	La icona {48}Càmera{49}\ns'ha afegit als ajustos de jugador.
+d85f24c6189fc0e7	El mal no podrà amagar-se en\nun món amb Yatterman! D'acord?
+d90bd15d6c568420	No em seduiràs, dimoni. Tinc\namics amb qui he de tornar.
+d9a053b108967370	 \n \n \nDesant
+d9b396bd28cbfdec	Encara que només sigui pel\nmeu difunt pare, no puc perdre!
+d9e6f483c723234d	Només et dic una cosa, col·lega: la\nvelocitat no és suficient per al públic!\nUn heroi necessita personalitat!
+da43dc12d0eee373	No t'asseguis a sobre dels\nratpenats! És maltractament animal!
+da5584e8266f2ecd	Galeria: {48}Erm en flames{49}
+da5e895eddd101a6	Quins músculs a les cames. Com els entrenes?\nOh... Perdona. No sabia que t'acomplexaven.
+dae96d6fa3aa3858	Pots triar el tercer color de\n{48}Viewtiful Joe{49} a la selecció de personatge.
+daf4073d27d0ab20	Doronjo\n{41}Continueu cavant, idiotes!\n Vosaltres caveu i després venem\n el que surti! Aquest és el negoci!{41}
+db23161bc7215b55	És igual el gran o poderós que\nsiguis, Ippatsuman et tombarà!
+db41a415f012a2c7	A pel següent repte, {4801}{1}! Ningú\npot amb la nostra força unida!
+db45c3c63348fccf	Els teus cops són tan forts com els meus...\nPer molt que et concentris, sempre perd algú.
+db467fd28fee3806	El quart color de {48}Roll{49}\nja és a la venda a la botiga.
+db7b6f0f76b28e05	Tekkaman Blade\n{41}No! Massa lent!{41}
+dbe7ec50f8455492	Mira {48}Les Vagas{49}\na la galeria d'escenaris.
+dc43bd4d3e89b371	Quart color: {48}Tekkaman Blade{49}
+dc549b266e21d2fe	{48}Vídeo d'obertura{49}
+dc5a141207510537	Només saps donar-li a la llengua, eh? L'estil\nhuracà deu ser fer cabrioles i parlar fins a avorrir.
+dc860ad2d0307922	Quart color: {48}Morrigan{49}
+dc8c3504a7b126b5	Tercer color: {48}Tekkaman Blade{49}
+dcbab5f81e0a3ad1	Frank\n{41}Una cosa molt important.\n Vinga, tots. Ajunteu-vos.{41}
+dccec2801e6be0b3	Els meus punys tenen la força d'un\nhuracà de veritat. La teva Puntada\nHuracà té la d'un ratolí esternudant!
+dce05b6617a3449c	Mira {48}Terres verges de la Xina{49}\na la galeria d'escenaris.
+dd505a05ea6bd106	El tercer color de {48}Karas{49}\nja és a la venda a la botiga.
+dd6524abb4142b76	Atacar al meu ritme i rematar amb cops\nprecisos... Entès! On és la meva llibreta...?
+dd691dfacee553d8	{6b2}{6b1}:Personatge {6b9}:Mou {6b8}:Categoria {6ae}:Model 3D {6ac}:Torna
+dd7b980d0312dd44	Quart color: {48}Zero{49}
+dda4659c1274f27c	Llegeixo tots els teus moviments, xaval.\nCreies que aquest casc et salvaria? Doncs no!
+ddc72f219ce9f90d	Exacte, has perdut. On és\nara aquest somriure babau?
+ddc812c355c01646	No em preocupen els teus febles atacs. Espere\namb paciència un buit abans d'usar el meu full!
+ddd437288bd2f6c0	Zero\n(...No... Només és un somni...\n Però... Coneixem aquesta veu...)\n
+dddf5fb50d70bedc	El final de {48}Polimar{49}\ns'ha afegit a la galeria.
+de3563f0026007ac	Yatterman-2\n{41}Quin avorriment lluitar amb vosaltres.\n Per què no ho deixeu i us reformeu?{41}
+de3c49d2f389ae89	Mai abandonaré la meva\nmissió. Ara treu-te del mig!
+de4888e9135b34b2	Quina experiència tan increïble... Lluitaries\namb mi una altra vegada, si us plau!?
+de64964ddb3c8076	Ryu\n{41}No està malament. Descansem una mica.{41}
+de6b5dd7ce95e17c	Base de Galactor
+de6e49106948649a	Gràcies al manteniment constant de Roll, les\nmeves armes peguen més fort que les teves!
+de7191fc9deaf67b	Pirata de les Neus 2\n{41}Merda, això va malament! Em\n vaig quedar sense munició!{41}
+de7b6e0f52598d07	BOTIGA
+de8c96ad4cb92f4b	??\n{41}...tornar al teu món, Zero...{41}
+decdea6e84a16432	Sembla que ja havies lluitat amb un espadatxí,\ni per la teva edat estaves molt tranquil.
+dee3f482c9a7ef02	Pots triar el quart color de\n{48}MegaMan Volnutt{49} a la selecció de personatge.
+deef259205237411	Posseïa la victòria! Yatter! Yatt...er...\nNo se't veu molt feliç fent el posat, {4801}{1}.
+def6ec00c369d98f	{6c0}{6bf}:Escenari {6ba}:Accepta {6bb}:Torna
+df077b0e3fb2f547	Veig que no lluites per justícia ni per obligació.\nHi ha veritable puresa en el teu lliurament.
+df2c7262bfba19a6	Galeria: {48}Zero{49}
+df6ea84fad286210	Tú... Un heroi...? No crec que\naquest sigui el teu lloc, oi?
+dfabe10fc56b7dec	Aquest no és lloc per a civils! Li\ndemano que no em faci fotos!
+dfdf785b2a4870bc	El quart color de {48}Yatterman-2{49}\nja és a la venda a la botiga.
+dff0defcaf41a345	Galeria: {48}Hakushon{49}
+dfff7379cf2731fc	{41}Ungh...{41}
+e0d873b9e7855abb	La icona {48}POW{49}\ns'ha afegit als ajustos de jugador.
+e0dcb530423507c3	{41}Sí, què està fent?{41}
+e10312fe30b52b99	Si tant t'avorreixes, per què no t'uneixes\na la Força de Defensa de la Terra?
+e12b3c7947b96dfb	El rival ha triat l'escenari.
+e14db7eb3ab23215	Tercer color: {48}Saki{49}
+e15749af43a83411	Galeria: {48}Arca de Yamato{49}
+e17cbbbd2d2f2b56	Tercer color: {48}PTX-40A{49}
+e17e1b0d71173462	Batsu\n{41}Estava practicant un cop... Algú em\n va fer perdre la postura... ...i llavors...{41}
+e185d0f9a48c154b	Il·lustració principal 1
+e1a466f9a4a611bc	Il·lustració principal 2
+e1a7ccf9a4a8f4e5	Il·lustració principal 3
+e1b2d1830f798b9c	Frank\n{41}D'acord, llestos tots? Poseu-vos\n en fila per a la foto. Vinga, ràpid!{41}
+e1f3c63b65515bac	Sembla que has de tornar al gimnàs,\nsi és que pots tornar al teu món!
+e20c474d8b85e3eb	Pilot\n{41}Què és... És això?{41}
+e221b1acda680ce1	Genial, soc massa genial! Avui estic que cremo!
+e22bef983f469a49	Boyacky\n{41}El senyal va desaparèixer en aquell\n mateix moment. El rastrejador\n s'haurà tornat a espatllar.{41}
+e2312327cd9b31c7	Fins i tot després de mil combats, encara\nestic lluny de ser el lluitador perfecte.
+e2a8130e9d9f194c	El final de {48}Yatterman-1{49}\ns'ha afegit a la galeria.
+e2c8de6725868393	El tercer color de {48}Frank West{49}\nja és a la venda a la botiga.
+e2d48bccafb157d0	Has perdut per una raó molt senzilla: ets feble!
+e2ec511e18a32e9a	Qui lluita per la justícia sap\ncontrolar-se. Una graella de camió\nxapada en or com tu no és un heroi!
+e300806488e139e6	Oncle, quants accessoris genials! Em fan\nuna mica d'enveja totes aquestes armes...
+e31816fb0c19760c	Ryu\n{41}Esteu bé tots dos?{41}
+e33c41de944a6e34	Apa! Quina roba tan\nmona!♥M'agradaria tenir-ne una així!
+e34d78a8092d1be3	{41}És la seva única motivació?{41}
+e35e2b4d8cb31b55	Sí, un heroi no es rendeix mai i sempre\npensa a protegir els altres. Tu tens fusta!
+e360a2d059e77061	Continua sense desar
+e38b0c31487c80db	El final de {48}Yatterman-2{49}\ns'ha afegit a la galeria.
+e3a6c5f41f50d471	Galeria: {48}Temple Daigo (clar de lluna){49}
+e3d1836a5de1aec7	Amb aquesta roba tan boja ets un blanc\nfacilíssim. Estàs demanant un tret.
+e4514c0efff7026d	Pilot\n(No sé què fer amb la meva vida.)
+e4ab7cf63956df40	Ryu\n{41}Shinku! Hadoken!{41}
+e4ae451da5c64166	Per què crideu així? Si volies\nespantar-me, no ho has aconseguit.
+e4bdb4b20e1fef13	Tenia moltes esperances posades en tu,\nsobretot després dels elogis d'Alastor.
+e4d0f2732c9be780	No sé res de ser un heroi, però des de quan\nperdre ajuda a portar justícia al món?
+e4d87439f7cf4f30	Pots triar el tercer color de\n{48}Karas{49} a la selecció de personatge.
+e4fa1a52b38e4bed	Va, Doronjo, tu per aquí! Tant de bo no\nt'hagués vist... Però bé, què més dóna.
+e4ff375b8b25e54c	Pots triar el tercer color de\n{48}Ippatsuman{49} a la selecció de personatge.
+e505fd20d1c06c93	El final de {48}Jun el Cigne{49}\ns'ha afegit a la galeria.
+e53c92f8275c445b	Doronjo\n{41}Vaja... Se suposa que aquestes\n còpies barates som nosaltres?{41}
+e5a0a04f14d042cd	Jo sóc la verdadera nòvia d'en Gan-chan, no\ntu, impostora! I també l'autèntica Yatterman-2!
+e5d410ee54175745	Vas convertir tot el teu cos en màquina\nper venjança? Que fort, xaval.
+e6a6e52f8a9cbd26	Si vols fer-ho, fes-ho. No és cap crim\nfer alguna cosa que senti bé, no?
+e6b9f722f16f36d2	Si som dos, el més lògic és repartir-se la feina!♥
+e7a41d675405a4fb	Yatter-Wan\n{41}Guaaaaau!{41}
+e7cd633684ff7dd3	Pots triar el quart color de\n{48}Yatterman-1{49} a la selecció de personatge.
+e7ebc3b240988e67	No m'ho crec. Els Radam volen conquerir la\nterra del vostre tresor, i tot i així lluiteu amb mi!?
+e8153ec4be6afab7	Et vaig atrapar! Ni tan sols fa falta que apunti!
+e81ce4e528af1b71	Fallada meva! Espera, puc repetir-ho?\nFa falta un final més guai! Porfi?
+e8368eec0cfb9741	Tens molt poder, però no serveix\nde res si no encertes un cop.
+e8575d073fd07dac	Chun-Li\n{41}M'he portat a tots aquests herois per\n cobrir-me l'esquena! Esteu a punt?{41}
+e8587d3a33c7e148	Si busques distreure't, lluitaré amb\ntu quan vulguis. Només et demano\nque deixis de fer mal als humans.
+e85e3b376830f3ec	Boyacky i Tonzura\n{41}Aúpa! Aúpa! Aúpa!{41}
+e86eb61a6048039b	Zero\n{41}Ungh... D-On és...?{41}
+e8abff83e461c231	Pots triar el quart color de\n{48}Doronjo{49} a la selecció de personatge.
+e8bd524760ec225f	SUPERVIVÈNCIA
+e8c0d6459fd8e338	Encara que llegeixis tots els meus moviments,\nde què et serveix si acabes perdent?
+e8ca2bd5df896142	... Tio, la teva màscara em dóna mal rotllo.
+e8d4233fdc090183	El tercer color de {48}Yatterman-1{49}\nja és a la venda a la botiga.
+e8da3ae0954c713a	Mira dades especials de {48}Yami{49}\na la galeria de personatges.
+e9222375d3219abe	El quart color de {48}Ippatsuman{49}\nja és a la venda a la botiga.
+e94b773be849b6d5	Aquesta banda Dorombo no aprèn\nmai. Ja tornen a fer de les seves!
+e9bb79c8d33c3dcb	No, no, no. Tant me fa quant entrenis.\nNingú pot desviar bales i esquivar míssils!
+ea5904a69e7eba87	La història de les arts marcials xineses\nensenya que tot neix de l'entrenament.\nCada puntada meva n'és la prova.
+ea67924c3b6332d4	Ho sento molt. Si hagués pogut veure't\nla cara, potser hauria estat més suau.
+ea70f4eae7dbdc94	Els teus coquetejos no serveixen amb\nguerrers com nosaltres, temptadora!\nNo entorpiràs la nostra missió!
+eaba28efffd53389	Mai m'han agradat els agarris... Per\naixò volia acabar com més aviat millor.
+eae5da2c1898db77	Quart color: {48}Casshan{49}
+eb01012e5f3eab55	Boyacky i Xavier\n{41}A l'ordre, senyora!{41}
+eb0727bac4fb4552	(Per cert... s'estarà recordant el meu\ncap de donar menjar a Danshaku?)
+eb206afe1d092446	Huitzil\n{41}MISSIÓ: CANVIAR LA MOSQUITERA...{41}
+eb4e6c66ddd9b6ef	Ken l'Àguila\n{41}No qüestiono els teus motius,\n qüestiono els teus mètodes!{41}
+eb5656b77c216ae6	Jun el Cigne\n{41}Eh... He convocat aquesta reunió per\n parlar de què és ser una noia corrent.{41}
+eb91a87b7bb0b756	Frank\n{41}Sí, igualment, Joe. Però abans\n d'anar-me'n, no se us oblida res a tots?{41}
+ebc4c93dcc6e5f9c	Ha, ha! Vas vestit d'heroi, però reconec\nel mal quan el veig! A mi no m'enganyes!
+ebcea182c1a4aeca	Pots triar el tercer color de\n{48}Yatterman-2{49} a la selecció de personatge.
+ebee425067c87504	{4a01}{1}\n \n{32}BUUUUUM!!{32}\n
+ec0ad2a13f6569f4	Soldat de Galactor\n{41}N-N-Nooo! Impossible! Vosaltres no!{41}
+ec26898ecd47916d	Pots triar el tercer color de\n{48}Saki{49} a la selecció de personatge.
+ec5478128490d755	El final de {48}Kaijin no Soki{49}\ns'ha afegit a la galeria.
+ec57b37f175a66b5	El final de {48}Viewtiful Joe{49}\ns'ha afegit a la galeria.
+ece9c94beba92629	Yatterman-2\n{41}... Eh... Gan-chan? Tu què opines?{41}
+ed00f66650628f19	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {6b6}:Torna
+ed327831f1b74963	 \nNo hi ha prou espai\na la memòria de la consola Wii.\nPassa dades a una targeta SD\no esborra-les.
+ed4635c121f6269f	Les meves disculpes, però no tinc\ntemps per perdre jugant amb tu.
+ed491cc3bfb4df6d	 \n \n \nDades desades.
+ed5c4b1a73a7939c	La teva voluntat es converteix... I amb bales?\nTreus foc del teu sentit de la justícia...? Quina\nclasse de... La ciència és això?
+ed6122c355ae559d	Gesellschaft (tempesta)
+ed7d958c22422200	Quin gran treball en equip, {4801}{1}! Espero\ncomptar amb tu en més combats!
+ed906d7fe42469be	El tercer color de {48}Zero{49}\nja és a la venda a la botiga.
+ed91d26b6036b515	Creies que baixaria la guàrdia per les teves\npallassades? Porto massa temps en això.
+ed95c8bad061ceac	El tercer color de {48}Morrigan{49}\nja és a la venda a la botiga.
+eda0a41de9b5a0fa	Yatterman-1\n{41}No et preocupis, Ai-chan.\n Estàs a plena càrrega, oi?{41}
+edc9f7f122680146	Té pinta de sospitós! Nom i adreça?\nDigues-m'ho abans que t'aturi!
+edd91db7cc24b0de	Joe el Còndor\n{41}Tranquil, Ken. Mira darrere teu\n abans de venir-me amb aquestes!{41}
+edeac1b7caff307c	{48}Yatterman-2{49}
+ee2c7af89851790c	Quina arma tan xula. Me la deixes\nprovar? No? Ah, d'acord...
+ee33b3aea38bc55d	Dius que lluiti més i netegi menys per a la\nfoto... Ho sento, però netejar és el meu fort!
+ee389e56ba0a56f2	La icona {48}Logotip de TATSUNOKO{49}\ns'ha afegit als ajustos de jugador.
+ee70ec63e566eb5b	Després de lluitar amb tu no deixo de pensar...\nDe veritat tinc les cuixes tan grosses?
+eea270bf5135ddee	Zero\n{41}Oh, merda!{41}
+eea9380842bd59cc	Pots triar el tercer color de\n{48}Batsu{49} a la selecció de personatge.
+eed5c967ab457126	No seré tan tou si tornes a\ncreuar-te en el meu camí.
+eee1520afabd8c6c	Vas obtenir el poder de l'enemic per\nvèncer-lo... Veig en tu una ànima bessona.\nTant de bo triomfis en la teva guerra.
+ef1a1dc00c7860c1	Puc alliberar-te de les teves penes\nhumanes. Permet-me treure't tot el dolor.
+ef309ae83163cf62	El quart color de {48}Ryu{49}\nja és a la venda a la botiga.
+efad22b944abdae8	Pots triar el tercer color de\n{48}Zero{49} a la selecció de personatge.
+f002e38095dd6fd8	Segur que algú està molt preocupat per tu. No\net forcis en una lluita que no pots guanyar.
+f04711a0724fc908	Tercer color: {48}Gold Lightan{49}
+f04ee87fd864d7a9	La icona {48}Cristall{49}\ns'ha afegit als ajustos de jugador.
+f08129a442b4a0bc	Porteu armes il·legals amagades, oi? Si\nconfesseu ja, potser el jutge és benèvol!
+f090315524ce1dc3	El pes de la teva missió i el de la meva\nsón molt diferents. Per això sóc més fort.
+f0edac523e22a8ff	M'encanten els teus colors.\nM'ho canvies pels meus?
+f1008a5abd32e4a3	Civils, posin-se a cobert!
+f134f8a05749180d	Espera, aquesta noia defensa la\npau de la Terra? És una broma?
+f13ade8774f67bf9	Roll\n{41}Escolta...{41}
+f15daa36450e5b94	Eh, tio... Un consell. Potser en les\npelis valgui, però els cabells rossos\ni l'espasa no diuen {41}samurai{41}!
+f174b0e9ed6284f3	Un enemic menys! Cada victòria m'acosta\na la destrucció de l'exèrcit Andro!
+f19415651009e982	No tens cap possibilitat de donar-li la\nvolta. Deixa anar les armes i rendeix-te!
+f1a432c8552d9d8a	El final de {48}Doronjo{49}\ns'ha afegit a la galeria.
+f1c10cc8bd6ebfa2	{4a01}{1}\n \n{32}Bup, bup, bip!{32}\n
+f1f700483842b4ac	Per l'amor de... No calles mai!? Això és\nun combat, no un circ! Qui o què ets!?
+f20bafeb048ee17a	Lluitar és qüestió de ritme. Si gastes tota la teva\nenergia en el primer atac, no et quedarà res.
+f20df6b9a7a5e104	Roll\n{41}Sí! Encara funcionen! Mmm... Eh... No\n trobo els seus programes d'arrencada...{41}
+f213d49ca3e854f0	Grocky\n{41}No hi ha bon final sense un bon\n començament! Marjo, Walther i\n Grocky, la banda Marjo original!{41}\n
+f2269f1a0bdb0dc9	No has sentit que {41}La millor defensa és una bona\nguàrdia{41}? Mai guanyaràs sense defensar-te bé.
+f243a7387c97ccac	Crec que podríem ser molt amigues. Hauríem\nde quedar algun dia que lliurem les dues.
+f24937cdf1873d94	Joe el Còndor\n{41}Què vols dir exactament, Ken!?{41}
+f25628710433e680	{4701}{1}Morrigan\n{41}La realitat comença a arreglar-se\n sola... Suposo que s'ha acabat la\n festa. Però sento alguna cosa!{41}\n
+f25eba610b0aa532	Som els Cavallers de l'Espai! Lluitem en\ntot l'univers per la justícia i els febles!
+f269abf86db003bc	Ets ràpid, ho admeto. Però si anuncies\naixí els atacs, és clar que els esquivaré.
+f2ab224d9a112533	Sé que faries el que fos per\nprotegir la Terra. Compto amb tu!
+f2d84120f058176b	{6b2}{6b1}:Personatge {6b9}:Mou {6b8}:Categoria {6ac}:Torna
+f3143547e8d4038e	{41}Vaja! Quina feinada que\n tens aquí! Aquest és teu?{41}
+f32ca2e41838b1a9	Casshan\n{41}Sóc en Casshan, el Neoroider!\n Avui és la fi de l'exèrcit Andro i el\n retorn de la pau per a la humanitat!{41}
+f385039879daa57c	{4701}{1}Yami\n{41}Grrr...aaaauu...{41}\n
+f38df86f78fb967b	Fem bon equip, {4801}{1}. Seguim així en totes les lluites!
+f3e46533824d6b29	Quan m'hi vaig acostar, es va acabar!\nDe veritat creies que aquest\nescuradents de metall m'espantaria!?
+f40f4916333f1aab	Si us plau, calma't. Tinc una\ncosa important que dir-te.
+f415445e1096fb68	Arthur\n{41}Ha, ha! M'alegra tenir la teva espasa al meu\n costat, però sento haver-te ficat en això!{41}
+f46e55ddc23bc8d8	Doronjo\n{41}No diguis tonteries! Només nosaltres\n sabem el que val aquesta pedra!{41}
+f49c51ca0b112a50	Tercer color: {48}Viewtiful Joe{49}
+f4a1b48e2ca8d441	On som... Estic? Si estava netejant el laboratori...
+f4beff3a60ff6c54	He lluitat amb molts gamberros,\nperò cap havia portat un trepant!
+f4dbb4013d43b5e7	Lluites molt bé, {4801}{1}! Segur que series\ngenial contra els invasors alienígenes.
+f5086b9615467193	Jun el Cigne\n{41}Ara que ja no hi són, què faré jo?{41}
+f53ecab81da3ab90	CONTRARELLOTGE
+f547cb6255e37083	Joe el Còndor
+f565a384e70abc63	Sokkyu Go\n{41}Batsu em va ensenyar que, si tens\n voluntat, la justícia està del teu costat!{41}
+f56d15251e04be8d	Els meus punys són llances de justícia! Lluito\nper la veritat i la justícia! Sóc Hurricane Polimar!
+f57cc2420d9c10be	El tercer color de {48}Kaijin no Soki{49}\nja és a la venda a la botiga.
+f5864ba243c7d5c2	El quart color de {48}Zero{49}\nja és a la venda a la botiga.
+f5bed09c148b0ffd	Ets tan ràpid que no puc seguir-te amb\nla vista. També ets del planeta Sanno?
+f5c10c31d5cbfd67	Mig pas pot separar la victòria de la\nderrota. Avui, la victòria és meva.
+f5cc9a410b82e170	Batsu\n{41}Vaaale... I què faig en un hospital? L'últim que\n recordo és que entrenava en una muntanya...{41}
+f5cf18efc7ce429f	Boyacky\n{41}I una altra vegada totes les jovenetes\n saben el genial que és la banda Dorombo!{41}
+f5dfa22473c59497	Cobreixes una notícia? Tant me fa que em\nsegueixis, però abriga't. Tens el teu propi VS?
+f5ebb25fff5775f4	El teu nom en clau significa {41}corb{41}, no? Ets\nel sisè membre secret del Ninja Científic?
+f5ee9f2192ca1fb8	He anat al màxim des del principi!\nNingú em guanya en cor!
+f60e247237aa3c22	Casshan\n{41}La humanitat mai s'inclinarà\n davant uns robots sense pietat!{41}
+f610cb2dfaf5c26b	Doronjo\n{41}No... Jo no he dit res.{41}
+f6370162bbf3e3d3	Ja sé que vas d'heroi {41}boig i salvatge{41},\nperò tants crits són un enuig.
+f65c7821d78f545b	La teva velocitat sorprèn malgrat el pes de\nla teva armadura. Quina força que tens!?
+f68518686bdfbb40	Hala, com moles! Quina enveja!\nEts la meva nova heroïna!
+f689ebf0d69079b3	La teva katana sempre segueix el mateix arc.\nÉs fàcil llegir els teus cops si els anuncies així.
+f691cd8b68494af0	Comandament de Nintendo GameCube\nconnectat a la presa 1.
+f71bb91287494909	El quart color de {48}Doronjo{49}\nja és a la venda a la botiga.
+f73651831930b404	Creus que ets agent de la llei? Si veig\nalguna cosa sospitosa, t'avisaré!
+f7516de07b08b83d	Tant me fa que siguis dona o fada! Aquests punys\nde la justícia castiguen tot el mal per igual!
+f79fa4d8e21edf40	{48}Il·lustració especial 3{49}
+f7b62b6119587eab	Encara que ets jove, saps que la\njustícia no és només protegir els teus.\nÉs llançar-se i repartir puntades!
+f7b9d4f93618167f	MegaMan\n{41}Me l'emporto! Amb això podré pagar un\n munt de peces de recanvi! Espero...{41}
+f7c1277580920529	La icona {48}Emblema de l'esquena de Chun-Li{49}\ns'ha afegit als ajustos de jugador.
+f7d3db1deec36e2a	No tinc temps per a això. Encara\nm'esperen combats importants!
+f813c799c1585e61	El teu poder supera el d'un humà normal! La teva\nroba i la teva cinta són un nou Sistema Tekset!?
+f8356ed70f054ac1	El final de {48}Ippatsuman{49}\ns'ha afegit a la galeria.
+f83ac4a2d6e104c0	Roll\n{41}Aquí només hi ha robots! Estan adormits?{41}
+f866a2a456694eaa	T'he tombat a tu, i abans a Yatterman. Ara\nla meva banda és l'estrella de l'espectacle!
+f889bd7feb8f52a0	GUANYA 1P
+f8a2dddef555d583	... Estàs ple de passió... ... És una\ncosa que a un Karas li falta...
+f8ca477b6c1b5037	Chun-Li\n{41}És aquí... Tal com deia el nostre informe.{41}
+f8d7155b04e51e7d	Tercer color: {48}Frank West{49}
+f8f571e6eb3259b2	{4a01}{1}\n \n{32}Brrrum, brrrum... CRAC!{32}\n
+f905c616dce39d4d	{41}LLESTOS!!{41}
+f9125ae84b3ace3c	Ets fort i moles. Em recordes\nmés a Hard Man que a Guts Man.
+f937d5b8b3179b51	Civil\n{41}Ningú vindrà a salvar-nos! Estem perduts!{41}
+f9823dbb6cdd2e95	Lightan\n(Si això passés, com podria\n protegir els que m'importen?)
+f99788d363b71199	Ryu\n{41}Yo?{41}
+f9f242badd0a0659	Polimar\n{41}A mi em queia bé. Tenia esperit.{41}
+fa2c21382eba2a57	Zero\n{41}Eh...{41}
+fa4c6d9c1b4d0839	Ghoul\n{41}Estimo, estimo! Emergència! Arthur\n i altres més han entrat al Regne\n dels Ghouls! Vénen al castell!{41}
+fa542baf5a673008	{4701}{1}Batsu\n{41}Ja està tornant tot a la normalitat?{41}
+fa7126aae8a4baa5	Pots veure {48}Vídeo extra{49}\na la galeria.
+fa8523880bf6935c	El tercer color de {48}PTX-40A{49}\nja és a la venda a la botiga.
+fa952b6e8da2ed33	Ninja científic... Anuncieu\nalguna joguina per a nens?
+fa963fe395917383	Sabies que llançar-te sense\npensar l'hi posa més fàcil al rival?
+fa9643b439467ac8	Alex\n{41}Què bé estar per fi a casa.\n Mai havia estat tan esgotat...{41}
+faaf02a0f0aa239b	... Combatre el mal és tasca\nd'un Karas... ... No t'hi fiquis...
+fab68502ee274ec4	{48}Il·lustració especial 1{49}\nja és a la venda a la botiga.
+fac9096d31d7d11a	Vas subestimar els Cavallers de l'Espai! Quan et\nvaig desequilibrar, la teva defensa es va enfonsar.
+fad7e5020e5b6934	Es nota que has entrenat molt amb aquesta arma.\nLa seva electricitat fa una mica de pessigolles.
+fae343ea4379863e	El titular {41}Una dona li dóna una pallissa\na l'heroi{41}No m'agradaria als fans, així\nque vaig anar amb tot! Ho sento!
+faf469d873eac635	Erm
+fb7128f854b69a79	Per què ataques de lluny? Jo no amago les\nmeves intencions, així que veuen de front!
+fb7f462677b9ed29	No canvies, per molt temps que passi.\nTant de bo tingués jo la teva dedicació.
+fbb8dcbf0abe05cd	Karas\n{41}El meu deure no deixa temps per pensar.\n Jo protegiré aquesta ciutat fins al dia de\n la meva mort. Perquè jo sóc... Karas!{41}
+fc1cac4c81407863	Yatterman{3c}1\n{41}Ai-chan... ♥{41}
+fc28855e5b025366	{6af}{6b0}:Personatge {6b9}:Mou {6b8}:Categoria {6b5}:Accepta {6b6}:Torna
+fc33919e2a5f353e	Soldat de Galactor\n{41}Som d'una organització secreta anomenada\n Galactor. Si ja no hi ha més preguntes,\n acompanya'ns... Sense fer soroll!{41}
+fc356b0563137ca4	Mare meva! Estàs quadrat!\nPuc tocar-te el bíceps?
+fc3b6749e09344a3	{6b9}:Tria {6ba}:Mira {6bb}:Torna
+fc551b6be23b7189	... No he vingut a parlar... ...\nAbandona aquesta ciutat... ja!
+fc68e4b46df8223d	Ha estat un combat fantàstic! Me\nn'alegro molt que hagis vingut!
+fc81b1004b6d3990	La icona {48}Símbol de Zenny{49}\ns'ha afegit als ajustos de jugador.
+fca71f3d75a76136	Ets bo. Ets fort. Però a mi m'enforteix\nl'odi, i per això et puc vèncer.
+fcbb64dcacb33e28	Mira dades especials de {48}Morrigan{49}\na la galeria de personatges.
+fcbde327b67bd5f9	{4a01}{1}\n \n{32}Kashaa!{32}\n
+fd35f779f2218fdc	Treu el meu costat bo... que són tots!\nPodries publicar un llibre de fotos meves!
+fd489865fff735fe	Si has acabat de jugar a ser heroi, potser\npugui ensenyar-te a passar-ho bé de veritat.
+fd574150cde40c42	{4a01}{1}\n \nDiversos dies després...\n
+fd6ac8a920daada4	La galeria de {48}YAMI{49}\nja és a la venda a la botiga.
+fda48b7023afe9ca	Je... Tens un bon ganxo de dreta!
+fdae18938725c9b9	{6b9}:Tria {6b5}:Accepta {6b6}:Torna
+fdd6d9b75e5ae6ce	{67f} {41}Tornar a ser una noia normal.{41}\n{680} {41}Continuar lluitant contra el mal pel món.{41}
+fdf046709ea0d918	Bé, ja he acabat. Eh? No anaves a remuntar\nde forma espectacular? Sembla que no.
+fdf41b2693d4cc0c	Llàstima, senyora! Tens bellesa, cervell\ni aguanti, però la victòria és meva!
+fdf44d63ccdca045	Tria un personatge.
+fe1484c9f751f8dc	Escolta... Ei, ho sento. Deixar de plorar, d'acord?
+fe2bc21e7111d297	{48}Il·lustració especial 2{49}\nja és a la venda a la botiga.
+fe66be64d6760442	Tercer color: {48}Yatterman-2{49}
+feb1614acb70371a	Jun el Cigne\n{41}Què fem, Ken? Si no aturem la convergència,\n el temps i l'espai quedaran aixafats!{41}
+feb9e5962ad127c1	Jun el Cigne\n{41}Però què?{41}
+fec1a7e69a67202d	La icona {48}Casc G-3{49}\ns'ha afegit als ajustos de jugador.
+fec5cc817ef2cb90	{4a01}{1}\n \n{32}PLAF!!{32}\n
+fec9efd7b5a5c0b1	Ja està, ja està. Veus? No passa res. Explica-li\na Jun què et passa. Has perdut la teva mare?
+feeb87041b1978b8	Ho sento molt, Yatterman, però\naquesta vegada anava molt, molt, molt\nseriosament. Jo no he vingut a jugar!
+feebebae40809811	Dasainen\n{41}Yan-Yan, Tonmentan i Dasainen són...{41}
+ff13ba7c445bc229	Animeu aquesta cara! Vas intentar rematar-me\namb el raig Voltekka i... Espera. Acabo de perdre?
+ff2d399b21e7f1b7	Molt parlar, però després res, perdedor!
+ff30f99e6ec37b3c	L'arma més poderosa no sempre dóna la\nvictòria. Utilitza'n una que vagi amb tu.
+ff83c6644dc97712	Galeria: {48}Centre comercial Willamette{49}
+ff867eca282fd620	Mira {48}Gesellschaft (serè){49}\na la galeria d'escenaris.
+ff8f6cf3cbc6bb9b	Només he patit danys superficials. De fet,\nn'hi haurà prou amb una mà de pintura.
+ffb6f0716aff660c	Quan m'hi acosto així, deixo anar el vell\nKendamagic. Demà encara et farà mal.
+ffbcdae1c717181d	Joe el Còndor\n{41}M'alegro d'haver conegut a algú\n com tu. Llàstima que te'n vagis.\n Hauríem estat bons amics.{41}
+ffe540a5e87bd138	Pots triar el tercer color de\n{48}Gold Lightan{49} a la selecció de personatge.
+ffffc456e16c04bb	Només pararé quan ja no\nem quedin forces per lluitar!
+Sbf7b200399835e4	PREM UN BOTÓ
+S3a40ae5d28fb6be	PREM START
+Sf050d864134cab9	PREM +
+S4ba7bf08744affe	ESPERA...
+S415bd297a31e6c7	CONTINUAR? 0
+Sa4478f5d99ed885	CRÈDITS 0
+S1323ec0c8ea3b8f	CRÈDITS 00
+S2a78531c2b1ebc1	FI DE PARTIDA
+S7f01f48154b390a	NO DISPONIBLE
+S8a8971852583e52	JUGADOR 0
+S7a59850c89df633	GUANYA
+Sb75c51b2325fe6e	PERD
+S709a7d8ffee1171	EMPAT
+Sb90c795366f4ac7	HÀNDICAP
+S392531f0cb607e7	BOTONS
+S9f6ff30b832af21	RESTABLEIX
+S1c58e59c1a66f39	RESTABLEIX
+Sf5396cdb4a63573	SURT
+Saaf58bbf149ecec	CONTROL FÀCIL
+S719fa2f8c992fb4	SENSE ASSIGNAR
+S0f478966973d1f1	BURLA
+Se93946663c751f7	OPCIONS DE JOC
+S9f512c68fd324fe	OPCIONS DE JOC
+Sc9e695954e1eb68	OPCIONS DE SO
+S703fcd7b8a17680	AJUSTOS DEL MANDO
+S32336f6024995d3	PANTALLA
+Se7f6bc3630c6b9a	AJUSTA LA PANTALLA
+S3b0eb86cc835743	DESA/CARREGA
+Sd68a7213f2fcf9e	DESA
+Sbb2f21b2359f903	CARREGA
+S89d6cb1659c1ded	AUTODESAT:
+Sef0d9cfe887d728	DIFICULTAT:
+S5139670e1eea802	<DIFICULTAT
+S58950dc04faa7e0	TEMPS:
+Sc14043e89fe982b	SENSE LÍMIT
+S282dbcd84adde78	DANY:
+Saeaaee7c155bb92	DANY
+S633c54df0f630ff	BARRA H.C.:
+S7b8586c76d7f5bf	BARRA H.C.
+S3c7ec50ab4521ab	MÀX.
+Sb12bcd75c7d578b	VOL. MÚSICA:
+S72c3401527a58cd	VOL. EFECTES:
+S4072cfdcac66668	SO:
+S3b61e0bb6f2bf0f	ESTÈREO
+S8f759ee1afd5024	MONO
+Sb616f00c61bf69e	SÍ
+S26b4650a16d57c0	NO
+S9f99150e4a8be26	SÍ
+Sb645000c61df7c8	NO
+S0b8e5f1a3ead242	ICONA
+Sf99746b47c2e676	AMÈRICA DEL NORD
+S9c38ba0ad9ce3c8	AMÈRICA DEL SUD
+Sb59bcaf40a0d769	ÀSIA
+Sc5c8a72bc5a0d51	OCEANIA
+Sffefb31b925afb1	ÀFRICA
+Sbb394bf2857962d	EUROPA
+See0e9d7ed6aabc5	TERRA
+S27f22d8b1834df4	UNIVERS
+S9d5652db49ff70d	LLUM
+S102a0d8a17aa663	FOSCOR
+Sada7e0820454eba	SEGÜENT
+Sce7ae5082ad9b10	FI
+S2f49e226ba2b9b4	FI DEL COMBAT
+Se959be40f822b9b	REVENJA
+S2f6ea64e0cc509e	TRIA PERSONATGE
+S764e514371e5169	MENÚ PRINCIPAL
+S9c33cb1af8f0751	PAUSA 0J
+S1c7698ae138497a	CONTINUA
+Sda1f7db14be84f8	LLISTA DE COPS
+S7800ca853cc026a	REINICIA
+Sb0c0585f1dc60b2	AJUSTOS DEL RIVAL
+S24a1ea6a9d0d6c3	AJUSTOS DEL JUGADOR
+Sce5dbdf858f0535	TUTORIAL
+Sf904cfb6ced0c93	PANTALLA DE TÍTOL
+S2e479213c6d832c	NORMAL
+S191ccd1f5a8ff21	RECUPERA
+Sd1048e2bd8733c3	INFINITA
+Sbd024c6e3562371	ACCIÓ
+Sa7d42141e2f4bed	DEMPEUS
+S17eee0b7be3ffb9	AJUPIT
+Sfa1afe9b13bc49f	SALT
+Sab7737144a28d92	S. SALT
+Sc3e3711b9750870	DEFENSA
+S337ab7d260faa0d	SENSE DEF.
+Sa9fdf0c6265bd7d	AUTOMÀT.
+Sfa4ccafaaf9c20b	TOTAL
+S895946775cdd618	ESCAPAR
+Se49907a2e7e1b04	A L'ATZAR
+S6448a119cdc2162	BARRA DE VIDA
+S742df96df01ac54	<VIDA (VERMELLA)
+S9a8cea01611c1be	<BAROQUE LLIURE
+Sdcb44ac7614d519	DEFENSA AVANÇADA
+S284a1ae9db30f11	DADES D'ATAC
+Sfd71f1d95577abc	MOSTRA BOTONS
+Se1c3b70d9831787	TORNAR A TRIAR PERSONATGE?
+Sd1eba6d131ab3a3	SORTIR DE LA PARTIDA?
+Sa97d70663a7f66f	REINICIAR?
+S413a37fd8828c57	PREM A
+S9b12ce6d4bc3777	PREM a
+S6ef72d8e3aea4ef	(JUGADOR)

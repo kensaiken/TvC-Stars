@@ -164,7 +164,7 @@ static int dx_init(HWND h,int s,int msaa){hwnd=h;scale=s;EW=640*s;EH=528*s;
  InitializeCriticalSection(&jcs);InitializeConditionVariable(&jcv);
  {SYSTEM_INFO si;GetSystemInfo(&si);int nw=(int)si.dwNumberOfProcessors-2;if(nw<1)nw=1;if(nw>6)nw=6;for(int i=0;i<nw;i++){HANDLE t=CreateThread(0,0,worker,0,0,0);SetThreadPriority(t,THREAD_PRIORITY_BELOW_NORMAL);CloseHandle(t);}}
  {float c[4]={0,0,0,0};ID3D11DeviceContext_ClearRenderTargetView(cx,efb_c.rtv,c);ID3D11DeviceContext_ClearDepthStencilView(cx,efb_dsv,D3D11_CLEAR_DEPTH,1,0);}
- fprintf(stderr,"[dx] %s, msaa %d, tearing %d, cb offsets %d\n",gpu_s,msn,tearing,cbo);return 1;}
+ rb_samples=msn;fprintf(stderr,"[dx] %s, msaa %d, tearing %d, cb offsets %d\n",gpu_s,msn,tearing,cbo);return 1;}
 static const char*dx_gpu(void){return gpu_s;}
 
 /* ---------- draw ---------- */

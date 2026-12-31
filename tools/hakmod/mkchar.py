@@ -278,6 +278,6 @@ if SRC=='hak':
     od=sys.argv[2]+'/fpack/chrtex/us/%s/'%code;os.makedirs(od,exist_ok=True)
     import mkui,mkgauge;mkui.build(code,sys.argv[2]);mkgauge.build(code,sys.argv[2]);
     if code=="ts2": mkgauge.build_gauge_seq(code,sys.argv[2])
-    import mkmenu;mkmenu.build(code,sys.argv[2]);mkmenu.build_stg(code,sys.argv[2]);mkmenu.build_misc(code,sys.argv[2])
+    import mkmenu;mkmenu.build(code,sys.argv[2]);mkmenu.build_stg(code,sys.argv[2]);mkmenu.build_misc(code,sys.argv[2]);import mkgallery;mkgallery.build(code,sys.argv[2])
     open(od+'command.fpk','wb').write(pack(items,struct.unpack('>I',ed[:4])[0]));print('  command list (English) written')
 print('ok')

@@ -1,6 +1,8 @@
 /* GX render front end: window, frame pacing, vertex decoding, GX state -> API-neutral draws (rb.h), EFB copies, present.
    The graphics API lives in a back end: rb_gl.c (OpenGL 4.3) or rb_vk.c (Vulkan 1.3). */
+#define COBJMACROS
 #include <stdarg.h>
+#include <dxgi.h>
 #include "ppc.h"
 #include "rb.h"
 #include <wchar.h>
@@ -31,8 +33,8 @@ static LRESULT CALLBACK wp(HWND h,UINT m,WPARAM w,LPARAM l){if(m==WM_KEYDOWN&&w=
    The game makes 60 frames/s. refresh=2 switches 144/165 Hz displays to 120 Hz; with a 60-multiple display the emulated VI is
    locked to vblank (vs_k vblanks per VI), otherwise each frame is presented just before the next emulated VI. */
 extern int cfg_refresh;extern volatile uint64_t g_vi_period;static int vs_k=1;
-static int cur_hz(void){DEVMODEA d;memset(&d,0,sizeof d);d.dmSize=sizeof d;EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&d);int hz=d.dmDisplayFrequency?(int)d.dmDisplayFrequency:60;
- if(d.dmDisplayFlags&DM_INTERLACED){fprintf(stderr,"[pace] interlaced display: %d Hz = %d fields/s\n",hz,hz==29?59:hz*2);hz=hz==29?59:hz*2;}   /* 480i/1080i: one vblank per field */
+static int ilace;static int cur_hz(void){DEVMODEA d;memset(&d,0,sizeof d);d.dmSize=sizeof d;EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&d);int hz=d.dmDisplayFrequency?(int)d.dmDisplayFrequency:60;
+ if(d.dmDisplayFlags&DM_INTERLACED){ilace=1;fprintf(stderr,"[pace] interlaced display: %d Hz = %d fields/s\n",hz,hz==29?59:hz*2);hz=hz==29?59:hz*2;}   /* 480i/1080i: one vblank per field */
  fprintf(stderr,"[pace] mode %lux%lu\n",d.dmPelsWidth,d.dmPelsHeight);return hz;}
 static int hz_ok(int hz){return hz%60==0||hz%60==59;}
 static void pace_init(void){int hz=cur_hz();
@@ -53,7 +55,14 @@ static void pace_wait(uint64_t tgt){uint64_t rt_tb(void);static HANDLE tm;static
  uint64_t t=rt_tb();if(old||!tm){while((int64_t)(tgt-t)>2*60750){Sleep(1);t=rt_tb();}}
  else if((int64_t)(tgt-t)>42525){LARGE_INTEGER d;d.QuadPart=-(LONGLONG)(((tgt-t)-42525)*10000000ull/60750000ull);if(SetWaitableTimer(tm,&d,0,0,0,0))WaitForSingleObject(tm,INFINITE);}
  while(rt_tb()<tgt)YieldProcessor();}
-void r_init(void){scale=cfg_scale;if(!getenv("TVC_NOMSCAP")){int mx=scale>=6?2:scale>=4?4:8;if(cfg_msaa>mx){fprintf(stderr,"[r] msaa %d -> %d (scale %d)\n",cfg_msaa,mx,scale);cfg_msaa=mx;}}rb_scale=scale;
+/* scale=0: pick the internal resolution from the monitor height (480 lines per step), limited by the video memory */
+int rb_samples=1;
+static int vram_mb(void){static const GUID F1={0x770aae78,0xf26f,0x4dba,{0xa8,0x29,0x25,0x3c,0x83,0xd1,0xb3,0x87}};typedef HRESULT(WINAPI*CF)(const GUID*,void**);HMODULE m=LoadLibraryA("dxgi.dll");CF cf=m?(CF)GetProcAddress(m,"CreateDXGIFactory1"):0;IDXGIFactory1*f=0;
+ if(!cf||FAILED(cf(&F1,(void**)&f)))return 0;SIZE_T b=0;IDXGIAdapter1*a;for(UINT i=0;IDXGIFactory1_EnumAdapters1(f,i,&a)==S_OK;i++){DXGI_ADAPTER_DESC1 d;if(SUCCEEDED(IDXGIAdapter1_GetDesc1(a,&d))&&!(d.Flags&2)&&d.DedicatedVideoMemory>b)b=d.DedicatedVideoMemory;IDXGIAdapter1_Release(a);}
+ IDXGIFactory1_Release(f);return (int)(b>>20);}
+int r_scale_auto(void){static int r;if(r)return r;DEVMODEA d;memset(&d,0,sizeof d);d.dmSize=sizeof d;int h=EnumDisplaySettingsA(0,ENUM_CURRENT_SETTINGS,&d)?(int)d.dmPelsHeight:1080,mb=vram_mb();
+ int s=(h+360)/480,mx=mb<1000?2:mb<3000?3:mb<6000?4:5;if(s>mx)s=mx;if(s<2)s=2;fprintf(stderr,"[r] auto scale %d (screen %d lines, %d MB)\n",s,h,mb);return r=s;}
+void r_init(void){scale=cfg_scale>0?cfg_scale:r_scale_auto();if(!getenv("TVC_NOMSCAP")){int mx=scale>=6?2:scale>=4?4:8;if(cfg_msaa>mx){fprintf(stderr,"[r] msaa %d -> %d (scale %d)\n",cfg_msaa,mx,scale);cfg_msaa=mx;}}rb_scale=scale;
  pace_init();if(vs_k&&!getenv("TVC_NOVBL"))CreateThread(0,0,vbl_thread,0,0,0);if(cfg_widescreen)winw=1280,winh=720;
  WNDCLASSA wc={0};wc.style=CS_OWNDC;wc.lpfnWndProc=wp;wc.hInstance=GetModuleHandleA(0);wc.lpszClassName="tvc";wc.hCursor=LoadCursor(0,IDC_ARROW);wc.hIcon=LoadIconA(wc.hInstance,MAKEINTRESOURCEA(1));RegisterClassA(&wc);
  RECT rc={0,0,winw,winh};AdjustWindowRect(&rc,WS_OVERLAPPEDWINDOW,0);
@@ -213,7 +222,7 @@ void r_flush(void){if(!bi){bv=0;return;}uint32_t cnt=bv,n=bi;g_nvtx+=n;bv=bi=0;u
   uint32_t a=((g_bp[0xEE]>>19)&1)<<31|((g_bp[0xEE]>>11)&255)<<23|(g_bp[0xEE]&0x7FF)<<12,c=((p3>>19)&1)<<31|((p3>>11)&255)<<23|(p3&0x7FF)<<12;u.fogf[0]=fx(a);u.fogf[1]=fx(c);u.fogf[2]=u.fogf[3]=0;
   {static int nf=-1;if(nf<0)nf=getenv("TVC_NOFOG")!=0;if(nf)u.fogi[0]=0;}}
  {static int nb=-1;if(nb<0)nb=getenv("TVC_NOBIC")!=0;u.xtra[0]=(int)(g_bp[0x27]&0xFFFFFF);u.xtra[1]=nb?0:(int)bicmask;
-  static int tm=-1;if(tm<0){const char*e=getenv("TVC_TEXOFF");tm=e?(int)strtol(e,0,16):0;}u.xtra[2]=((g_frames/30)&1)?tm:0;u.xtra[3]=0;}
+  static int tm=-1;if(tm<0){const char*e=getenv("TVC_TEXOFF");tm=e?(int)strtol(e,0,16):0;}u.xtra[2]=((g_frames/30)&1)?tm:0;u.xtra[3]=rb_samples;}
  uint64_t T4=rt_tb();g_pt[3]+=T4-T3;
  d.vb=vb;d.nv=cnt;d.ib=ib;d.ni=n;d.u=&u;f11_log(&d,&u);
  rb->draw(&d);g_pt[4]+=rt_tb()-T4;}
@@ -231,7 +240,7 @@ static void shot(int f12,int fr){int W=winw,H=winh;if(W<=0||H<=0)return;uint8_t*
  if(f12){SYSTEMTIME st;GetLocalTime(&st);CreateDirectoryA("capturas",0);snprintf(nm,96,"capturas\\tvc_%04d%02d%02d_%02d%02d%02d_%03d.bmp",st.wYear,st.wMonth,st.wDay,st.wHour,st.wMinute,st.wSecond,st.wMilliseconds);}else snprintf(nm,64,"shot_%05d_s%u.bmp",fr,(g_frames/40)%9);
  FILE*f=fopen(nm,"wb");if(f){uint32_t rs=(W*3+3)&~3u,sz=54+rs*H;uint8_t hd[54]={'B','M'};memcpy(hd+2,&sz,4);hd[10]=54;hd[14]=40;memcpy(hd+18,&W,4);memcpy(hd+22,&H,4);hd[26]=1;hd[28]=24;
   fwrite(hd,1,54,f);uint8_t pad[4]={0};for(int y=0;y<H;y++){fwrite(px+(size_t)y*W*3,1,W*3,f);fwrite(pad,1,rs-W*3,f);}fclose(f);}free(px);}
-static void present(int x,int y,int w,int h){float ar=cfg_widescreen?16.f/9.f:4.f/3.f;int dw=winw,dh=(int)(winw/ar);if(dh>winh){dh=winh;dw=(int)(winh*ar);}
+static void present(int x,int y,int w,int h){void texup_pump(void);texup_pump();float ar=cfg_widescreen?16.f/9.f:4.f/3.f;int dw=winw,dh=(int)(winw/ar);if(dh>winh){dh=winh;dw=(int)(winh*ar);}
  extern int cfg_filter,cfg_sharp;int mw=0,mh=0,mx=0,my=0;const uint32_t*mb=menu_frame(winw,winh,&mw,&mh,&mx,&my);
  {int credit_on(void);rb->present(x,y,w,h,winw,winh,(winw-dw)/2,(winh-dh)/2,dw,dh,cfg_filter,cfg_sharp/100.f,mb,mw,mh,mx,my,menu_open()||credit_on());}}
 static void prof(void){static int pf=-1;if(pf<0)pf=getenv("TVC_NOPROF")==0;   /* on by default: [miss]/[fps] lines in ultimo_log.txt for fps reports */if(!pf)return;static uint64_t lt,lb;uint64_t t=rt_tb();
@@ -260,7 +269,10 @@ void r_copy(uint32_t v){if(!rb)return;rb_recover();r_flush();
   {uint64_t tp0=rt_tb();
    {static int np=-1;if(np<0)np=getenv("TVC_NOPACER")!=0;if(!(g_vi_ext&&np)){extern volatile uint64_t g_vi_tb;uint64_t per=g_vi_period,tgt=g_vi_tb+per-(vs_k?91125:30375),t=rt_tb();if(t<tgt&&tgt-t<per)pace_wait(tgt);}}
    prof();g_swap_tb+=rt_tb()-tp0;}
-  {uint64_t t0=rt_tb();rb->swap();g_swap_tb+=rt_tb()-t0;g_npresent++;}}
+  {uint64_t t0=rt_tb();rb->swap();g_swap_tb+=rt_tb()-t0;g_npresent++;}
+  /* OpenGL + fullscreen from the start on an interlaced CRT mode flickers until fullscreen is left and entered again (#10): do it once */
+  if(ilace&&rb==&rb_gl){static int st;static DWORD t0;DWORD t=GetTickCount();if(!st){st=fs?1:3;t0=t;}else if(st==1&&t-t0>2500){if(fs){PostMessageA(hwnd,WM_APP+1,0,0);st=2;t0=t;}else st=3;}
+   else if(st==2&&t-t0>500){if(!fs)PostMessageA(hwnd,WM_APP+1,0,0);st=3;fprintf(stderr,"[r] interlaced fullscreen entered again\n");}}}
   {static int pc=-1;if(pc<0)pc=getenv("TVC_PACE")!=0;if(pc){static uint64_t lt,h[8];static int n;uint64_t t=rt_tb();if(lt){double ms=(t-lt)/60750.0;int b=ms<12?0:ms<15?1:ms<16?2:ms<17.5?3:ms<20?4:ms<30?5:ms<40?6:7;h[b]++;}lt=t;if(++n%600==0){fprintf(stderr,"[pace] <12:%llu <15:%llu <16:%llu <17.5:%llu <20:%llu <30:%llu <40:%llu more:%llu\n",h[0],h[1],h[2],h[3],h[4],h[5],h[6],h[7]);memset(h,0,sizeof h);}}}
   {static DWORD lt;static int fc;fc++;DWORD now=GetTickCount();if(now-lt>=1000){wchar_t tt[96];swprintf(tt,96,TVC_CREDIT L"  \u00b7  %d fps",fc*1000/(int)(now-lt?now-lt:1));SetWindowTextW(hwnd,tt);
    if(!getenv("TVC_NOPROF")){extern volatile uint32_t g_vi_cnt;static uint32_t lv;extern uint64_t g_si_max,g_si_tot;fprintf(stderr,"[fps] %d vi %u si %.2fms max %.2fms\n",fc,g_vi_cnt-lv,g_si_tot/60750.0,g_si_max/60750.0);g_si_max=0;g_si_tot=0;lv=g_vi_cnt;}fc=0;lt=now;}}

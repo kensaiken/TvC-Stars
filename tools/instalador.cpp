@@ -21,6 +21,7 @@ namespace Gdiplus { using std::min; using std::max; }
 #include "../runtime/i18n.h"
 #include "../runtime/integrity.h"
 #include "firma_publica.h"
+#include "../runtime/gamefont.h"
 #include <string>
 #include <vector>
 #include <mutex>
@@ -34,7 +35,7 @@ namespace Gdiplus { using std::min; using std::max; }
 using namespace Gdiplus;
 using std::wstring;
 
-static const wchar_t* VER = L"0.5.3";
+static const wchar_t* VER = L"0.5.4";
 static const wchar_t* APP = L"TvC Stars";
 static const wchar_t* URL_GH = L"https://github.com/kensaiken/TvC-Stars";
 static const wchar_t* URL_TW = L"https://www.twitch.tv/ilesraider";
@@ -207,7 +208,7 @@ static bool install_bso(wstring disc) {
     for (int k = 1; k <= 18 && ok; k++) { wchar_t nm[32]; swprintf(nm, 32, L"\\s_bgm_%02d.ssd", k); ok = !!CopyFileW((src + nm).c_str(), (dst + nm).c_str(), FALSE); }
     if (!ok) { rmtree(WK); return step_fail(T(L"No se pudo copiar la música japonesa.")); }
     if (!had) ini_set(GO + L"\\tvc.ini", "bso", "1");
-    for (const wchar_t* d : {L"fpack/chr/hak", L"fpack/chr/gac", L"fpack/chrtex/hak", L"fpack/game", L"fpack/menu", L"fpack/story/cmn", L"fpack/story/hak"})
+    for (const wchar_t* d : {L"fpack/chr/hak", L"fpack/chr/gac", L"fpack/chrtex/hak", L"fpack/game", L"fpack/menu", L"fpack/story/cmn", L"fpack/story/hak", L"fpack/gallary/chr2d/hak", L"fpack/gallary/movie/hak"})
         if (ok) ok = run0(L"\"" + HT + L"\\dolphin\\DolphinTool.exe\" extract -i \"" + disc + L"\" -o \"" + WK + L"\\jp\" -p DATA -s " + d + L" -q", L"") == 0;
     wstring fp = WK + L"\\jp\\DATA\\files\\fpack"; if (!exists(fp)) fp = WK + L"\\jp\\files\\fpack";
     set_status(T(L"Contenido japonés: creando a Hakushon Daimao…"), T(L"Unos 5 minutos."), -1);
@@ -366,10 +367,12 @@ static bool payload_signed() {
     FILE* f = _wfopen(me.c_str(), L"rb"); if (!f) return false; char g[64]; _fseeki64(f, -80, SEEK_END); int64_t n = _ftelli64(f); bool rd = fread(g, 1, 64, f) == 64; fclose(f);
     st = rd && n > (int64_t)pay_off && signed_ok(sha256_file(me, (uint64_t)n), std::string(g, 64)); return st == 1;
 }
-static void hak_check() {   // compares one file that every correction of Hakushon changes with the list that comes with the source
+static void hak_check() {   // compares his files with the list that comes with the source
     hak_old = false; if (!hak_installed()) return;
     FILE* f = _wfopen((inst_dir + L"\\fuente\\tools\\hakmod\\expected.txt").c_str(), L"rb"); if (!f) return; std::string e; char b[4096]; size_t n; while ((n = fread(b, 1, sizeof b, f)) > 0) e.append(b, n); fclose(f);
-    size_t p = e.find("  fpack/menu/001/0000.fpk"); std::string h = sha256_file(inst_dir + L"\\TvC_Stars\\mods\\fpack\\menu\\001\\0000.fpk"); hak_old = p != std::string::npos && p >= 64 && !h.empty() && e.substr(p - 64, 64) != h;
+    for (size_t p = 0, q; !hak_old && (q = e.find('\n', p)) != std::string::npos; p = q + 1) if (q - p > 66) {
+        std::string nm = e.substr(p + 66, q - p - 66); if (!nm.empty() && nm.back() == '\r') nm.pop_back();
+        hak_old = sha256_file(inst_dir + L"\\TvC_Stars\\mods\\" + u2w(nm)) != e.substr(p, 64); }
 }
 static std::atomic<int> official{-1};   // -1 unknown (offline / old release), 0 does not match, 1 verified
 static DWORD WINAPI verify_self(LPVOID) {
@@ -430,7 +433,21 @@ static void rrect(GraphicsPath& p, RectF r, float rad) { float d = rad * 2; p.Ad
 static void fill_rr(Graphics& g, RectF r, float rad, const Brush& b) { GraphicsPath p; rrect(p, r, rad); g.FillPath(&b, &p); }
 static void line_rr(Graphics& g, RectF r, float rad, const Pen& pn) { GraphicsPath p; rrect(p, r, rad); g.DrawPath(&pn, &p); }
 static Font *fTitle, *fSub, *fLabel, *fText, *fBtn, *fBig, *fSmall, *fStatus;
+// the game's own letters once it is installed (runtime/gamefont.h), Windows' before that
+extern "C" const char* rt_files_dir(void) { static char d[MAX_PATH * 2]; wstring p = inst_dir + L"\\TvC_Stars\\juego\\DATA\\files"; d[0] = 0; WideCharToMultiByte(CP_ACP, 0, p.c_str(), -1, d, sizeof d, 0, 0); return d; }
+static bool game_font() { static wstring tried; if (gf::state_ < 0 && tried != inst_dir) gf::state_ = 0; if (!gf::state_) tried = inst_dir; return !inst_dir.empty() && gf::load(); }
+static bool game_text(Graphics& g, const wstring& s, Font* f, Color c, RectF r, StringAlignment ha, StringAlignment va) {
+    if (!gf::is_sign(s.c_str(), *f) && (!game_font() || !gf::usable(s.c_str()))) return false;
+    std::vector<wstring> L(1); for (wchar_t ch : s) if (ch == L'\n') L.emplace_back(); else L.back() += ch;
+    FontFamily ff; f->GetFamily(&ff); float z = f->GetSize(), mw = 0; { Font q(&ff, z * S, f->GetStyle(), UnitPixel); for (auto& l : L) mw = std::max(mw, gf::text_width(g, l.c_str(), q) / S); }
+    if (mw > r.Width) { z *= r.Width / mw; if (z < f->GetSize() * .8f) return false; }   // too long: Windows' narrower letters, with an ellipsis
+    Font q(&ff, z * S, f->GetStyle(), UnitPixel); const float lh = z * 1.38f, hh = lh * L.size(); float y = (va == StringAlignmentCenter ? r.Y + (r.Height - hh) / 2 : r.Y) + lh / 2;
+    Matrix m; g.GetTransform(&m); g.ResetTransform();
+    for (auto& l : L) { gf::line(g, l.c_str(), q, c, (ha == StringAlignmentNear ? r.X : ha == StringAlignmentCenter ? r.X + r.Width / 2 : r.GetRight()) * S, y * S, ha == StringAlignmentNear ? 0 : ha == StringAlignmentCenter ? 1 : 2); y += lh; }
+    g.SetTransform(&m); return true;
+}
 static void text(Graphics& g, const wstring& s, Font* f, Color c, RectF r, StringAlignment ha = StringAlignmentNear, StringAlignment va = StringAlignmentCenter) {
+    if (game_text(g, s, f, c, r, ha, va)) return;
     StringFormat sf; sf.SetAlignment(ha); sf.SetLineAlignment(va); sf.SetTrimming(StringTrimmingEllipsisPath); sf.SetFormatFlags(StringFormatFlagsNoWrap); SolidBrush b(c); g.DrawString(s.c_str(), -1, f, r, &sf, &b); }
 
 static void text_wrap(Graphics& g, const wstring& s, Font* f, Color c, RectF r) {   // several lines, cut only if they do not fit
@@ -458,10 +475,9 @@ static void layout() {
 static bool can_install() { return pay_off && official != 0 && iso_ok == 1 && !dest.empty(); }
 static void draw_btn(Graphics& g, int id, const wstring& label, int kind, bool enabled = true) {   // kind 0 primary, 1 secondary, 2 ghost
     RectF r = bt[id].r; bool h = hot == id && enabled, d = down == id && enabled; if (d) r.Offset(0, 1);
-    if (kind == 0) { LinearGradientBrush lb(PointF(r.X, r.Y), PointF(r.GetRight(), r.GetBottom()), enabled ? C(h ? 0xFF4B45 : 0xE8322E) : C(0x3A3D52), enabled ? C(h ? 0xFF9A3C : 0xF07A22) : C(0x34374A)); fill_rr(g, r, 12, lb);
-        if (enabled) { Pen pn(C(0xFFFFFF, 60), 1); line_rr(g, RectF(r.X + .5f, r.Y + .5f, r.Width - 1, r.Height - 1), 12, pn); } }
-    else if (kind == 1) { SolidBrush sb(C(h ? 0x2E3350 : 0x23263C)); fill_rr(g, r, 12, sb); Pen pn(C(h ? 0x5865A8 : 0x363B5C), 1); line_rr(g, r, 12, pn); }
-    else { SolidBrush sb(C(0xFFFFFF, h ? 24 : 10)); fill_rr(g, r, 8, sb); }
+    const float k = kind == 2 ? 7.f : 12.f; const PointF q[4] = {{r.X + k, r.Y}, {r.GetRight(), r.Y}, {r.GetRight() - k, r.GetBottom()}, {r.X, r.GetBottom()}};
+    LinearGradientBrush lb(PointF(0, r.Y - 1), PointF(0, r.GetBottom() + 1), !enabled ? C(0x2A3340) : kind == 0 ? C(h ? 0xFF8A2C : 0xEC5C10) : C(h ? 0x2C6A1C : 0x16283C), !enabled ? C(0x1C2430) : kind == 0 ? C(h ? 0xD04808 : 0xA83404) : C(h ? 0x0E3008 : 0x0A1524));
+    g.FillPolygon(&lb, q, 4); Pen pn(!enabled ? C(0x48525F) : h ? C(0xB2FF60) : kind == 0 ? C(0xFFB45A) : C(0xAAB0BA, kind == 1 ? 210 : 120), kind == 2 ? 1.f : 1.6f); g.DrawPolygon(&pn, q, 4);
     text(g, label, kind == 0 ? fBig : fBtn, enabled ? C(0xFFFFFF) : C(0x8288A8), r, StringAlignmentCenter);
 }
 static void draw_link(Graphics& g, int id, const wchar_t* label, uint32_t col) {
@@ -469,8 +485,8 @@ static void draw_link(Graphics& g, int id, const wchar_t* label, uint32_t col) {
     SolidBrush dot(C(h ? 0xFFFFFF : col)); g.FillEllipse(&dot, r.X + 14, r.Y + r.Height / 2 - 4, 8.f, 8.f); text(g, label, fBtn, C(0xFFFFFF), RectF(r.X + 26, r.Y, r.Width - 32, r.Height), StringAlignmentCenter);
 }
 static void card(Graphics& g, float y, const wchar_t* label, const wstring& value, const wstring& sub, uint32_t subcol) {
-    RectF r(48, y, W - 96, 76); SolidBrush sb(C(0x1A1D30)); fill_rr(g, r, 14, sb); Pen pn(C(0x2C3150), 1); line_rr(g, r, 14, pn);
-    text(g, label, fLabel, C(0x8D93B8), RectF(68, y + 10, 600, 18), StringAlignmentNear, StringAlignmentNear);
+    RectF r(48, y, W - 96, 76); SolidBrush sb(C(0x030A16, 190)); fill_rr(g, r, 5, sb); Pen pn(C(0x9AA2AE, 150), 1.4f); line_rr(g, r, 5, pn);
+    text(g, label, fLabel, C(0x9FB0C6), RectF(68, y + 10, 600, 18), StringAlignmentNear, StringAlignmentNear);
     text(g, value, fText, C(0xF2F3FA), RectF(68, y + 28, W - 96 - 190, 24), StringAlignmentNear, StringAlignmentNear);
     text(g, sub, fSmall, C(subcol), RectF(68, y + 52, W - 96 - 190, 18), StringAlignmentNear, StringAlignmentNear);
 }
@@ -478,33 +494,33 @@ static void paint(HDC dc) {
     RECT cr; GetClientRect(hwnd, &cr); Bitmap bmp(cr.right, cr.bottom, PixelFormat32bppPARGB); Graphics g(&bmp);
     g.SetSmoothingMode(SmoothingModeAntiAlias); g.SetTextRenderingHint(TextRenderingHintClearTypeGridFit); g.SetPixelOffsetMode(PixelOffsetModeHalf); g.ScaleTransform(S, S);
     layout(); float t = (GetTickCount() - t0) / 1000.f;
-    // background + hero: red vs blue split by a slanted bolt
-    SolidBrush bg(C(0x10121F)); g.FillRectangle(&bg, 0.f, 0.f, W, H);
-    { LinearGradientBrush red(PointF(0, 0), PointF(W * 0.6f, 230), C(0xD7262E), C(0x6E0F22)); PointF pr[4] = {PointF(0, 0), PointF(W * 0.62f, 0), PointF(W * 0.48f, 230), PointF(0, 230)}; g.FillPolygon(&red, pr, 4);
-      LinearGradientBrush blu(PointF(W * 0.4f, 0), PointF(W, 230), C(0x123A9A), C(0x1E6BFF)); PointF pb[4] = {PointF(W * 0.62f, 0), PointF(W, 0), PointF(W, 230), PointF(W * 0.48f, 230)}; g.FillPolygon(&blu, pb, 4);
-      SolidBrush bolt(C(0xFFFFFF, 230)); PointF pz[6] = {PointF(W * 0.615f, 0), PointF(W * 0.632f, 0), PointF(W * 0.56f, 112), PointF(W * 0.585f, 112), PointF(W * 0.475f, 230), PointF(W * 0.54f, 104)}; g.FillPolygon(&bolt, pz, 6);
-      for (int i = 0; i < 14; i++) { float x = fmodf(i * 97.f + t * (mode == WORK ? 40 : 12), W + 200) - 100; Pen sp(C(0xFFFFFF, 14 + (i % 3) * 6), 2); g.DrawLine(&sp, x, 230.f, x + 120, 0.f); }
-      LinearGradientBrush fade(PointF(0, 150), PointF(0, 232), C(0x10121F, 0), C(0x10121F)); g.FillRectangle(&fade, 0.f, 150.f, W, 82.f); }
-    text(g, L"TATSUNOKO VS. CAPCOM · ULTIMATE ALL-STARS", fLabel, C(0xFFFFFF, 210), RectF(52, 42, 600, 20), StringAlignmentNear, StringAlignmentNear);
-    { SolidBrush sh(C(0x000000, 90)); StringFormat sf; g.DrawString(L"TvC STARS", -1, fTitle, PointF(50, 66), &sf, &sh); SolidBrush wb(C(0xFFFFFF)); g.DrawString(L"TvC STARS", -1, fTitle, PointF(47, 62), &sf, &wb); }
-    text(g, launcher() ? T(L"Port nativo para PC  ·  por ilesraider  ·  launcher") : T(L"Port nativo para PC  ·  por ilesraider  ·  instalador"), fSub, C(0xFFFFFF, 220), RectF(52, 146, 700, 26), StringAlignmentNear, StringAlignmentNear);
-    { int o = official; if (o == 0) { StringFormat sf; sf.SetFormatFlags(StringFormatFlagsNoWrap); RectF u; g.MeasureString(T(L"⚠  Esta copia no coincide con la oficial. Descárgala solo de github.com/kensaiken/TvC-Stars"), -1, fSmall, RectF(0, 0, 2000, 40), &sf, &u); SolidBrush pb(C(0x10121F, 215)); fill_rr(g, RectF(44, 175, std::min(u.Width + 16, W - 92), 26), 13, pb); }
-      if (o >= 0) text(g, o ? T(L"✓  Copia oficial verificada (SHA-256)") : T(L"⚠  Esta copia no coincide con la oficial. Descárgala solo de github.com/kensaiken/TvC-Stars"), fSmall, C(o ? 0x6EE7A0 : 0xFFC14D), RectF(52, 178, W - 104, 20), StringAlignmentNear, StringAlignmentNear); }
-    { RectF v(W - 160, 54, 112, 26); SolidBrush vb(C(0x000000, 90)); fill_rr(g, v, 13, vb); text(g, wstring(T(L"versión ")) + (launcher() && !inst_ver.empty() ? inst_ver : wstring(VER)), fSmall, C(0xFFFFFF), v, StringAlignmentCenter); }
-    for (int id : {B_MIN, B_CLOSE}) { RectF r = bt[id].r; if (hot == id) { SolidBrush hb(id == B_CLOSE ? C(0xE81123) : C(0xFFFFFF, 40)); fill_rr(g, r, 6, hb); }
-        Pen pn(C(0xFFFFFF), 1.4f); float cx = r.X + r.Width / 2, cy = r.Y + r.Height / 2; if (id == B_MIN) g.DrawLine(&pn, cx - 6, cy, cx + 6, cy); else { g.DrawLine(&pn, cx - 5, cy - 5, cx + 5, cy + 5); g.DrawLine(&pn, cx - 5, cy + 5, cx + 5, cy - 5); } }
+    // background and heading of the game's gallery screen
+    { LinearGradientBrush bg(PointF(0, 0), PointF(0, H), C(0x061A32), C(0x020812)); g.FillRectangle(&bg, 0.f, 0.f, W, H);
+      GraphicsPath e; e.AddEllipse(W * .35f, -60.f, W * .95f, H * .95f); PathGradientBrush pb(&e); pb.SetCenterColor(C(0x00808E, 120)); Color z = C(0x005A6E, 0); int n = 1; pb.SetSurroundColors(&z, &n); g.FillPath(&pb, &e);
+      for (int i = 1; i < 6; i++) { float q = i * 150 + fmodf(t * (mode == WORK ? 40 : 10), 150); Pen rp(C(0x78DCEB, std::max(0, 26 - (int)(q / 40))), 3); g.DrawEllipse(&rp, W * .78f - q * .7f, 210 - q * .5f, q * 1.4f, q); } }
+    { LinearGradientBrush sv(PointF(0, -1), PointF(0, 47), C(0xFFFFFF), C(0x808690)); const Color cs[4] = {C(0xFAFAFC), C(0xB0B4BA), C(0xDEE1E5), C(0x787D84)}; const REAL ps[4] = {0, .45f, .6f, 1}; sv.SetInterpolationColors(cs, ps, 4); g.FillRectangle(&sv, 0.f, 0.f, W, 46.f); }
+    { SolidBrush k(C(0x040508)); const PointF q[4] = {{0, 46}, {640, 46}, {560, 172}, {0, 172}}; g.FillPolygon(&k, q, 4); Pen e(C(0xD6DAE0), 5); const PointF l[4] = {{0, 172}, {560, 172}, {640, 46}, {W, 46}}; g.DrawLines(&e, l, 4);
+      Pen gr(C(0x84E828), 5); g.DrawLine(&gr, 604.f, 170.f, 678.f, 54.f); g.DrawLine(&gr, 634.f, 170.f, 708.f, 54.f); }
+    text(g, L"TATSUNOKO VS. CAPCOM · ULTIMATE ALL-STARS", fLabel, C(0x202630), RectF(48, 0, 600, 46));
+    { game_font(); g.SetTextRenderingHint(TextRenderingHintAntiAlias); gf::title(g, L"TvC STARS", *fTitle, 48, 109); g.SetTextRenderingHint(TextRenderingHintClearTypeGridFit); }
+    text(g, launcher() ? T(L"Port nativo para PC  ·  por ilesraider  ·  launcher") : T(L"Port nativo para PC  ·  por ilesraider  ·  instalador"), fSub, C(0xFFFFFF, 230), RectF(48, 182, W - 96, 26));
+    { int o = official; if (o == 0) { StringFormat sf; sf.SetFormatFlags(StringFormatFlagsNoWrap); RectF u; g.MeasureString(T(L"⚠  Esta copia no coincide con la oficial. Descárgala solo de github.com/kensaiken/TvC-Stars"), -1, fSmall, RectF(0, 0, 2000, 40), &sf, &u); SolidBrush pb(C(0x10121F, 215)); fill_rr(g, RectF(40, 211, std::min(u.Width + 16, W - 92), 26), 13, pb); }
+      if (o >= 0) text(g, o ? T(L"✓  Copia oficial verificada (SHA-256)") : T(L"⚠  Esta copia no coincide con la oficial. Descárgala solo de github.com/kensaiken/TvC-Stars"), fSmall, C(o ? 0x6EE7A0 : 0xFFC14D), RectF(48, 214, W - 96, 20)); }
+    { RectF v(W - 160, 78, 112, 28); SolidBrush vb(C(0x000000, 90)); fill_rr(g, v, 13, vb); text(g, wstring(T(L"versión ")) + (launcher() && !inst_ver.empty() ? inst_ver : wstring(VER)), fSmall, C(0xFFFFFF), v, StringAlignmentCenter); }
+    for (int id : {B_MIN, B_CLOSE}) { RectF r = bt[id].r; if (hot == id) { SolidBrush hb(id == B_CLOSE ? C(0xE81123) : C(0x000000, 40)); fill_rr(g, r, 6, hb); }
+        Pen pn(id == B_CLOSE && hot == id ? C(0xFFFFFF) : C(0x202630), 1.8f); float cx = r.X + r.Width / 2, cy = r.Y + r.Height / 2; if (id == B_MIN) g.DrawLine(&pn, cx - 6, cy, cx + 6, cy); else { g.DrawLine(&pn, cx - 5, cy - 5, cx + 5, cy + 5); g.DrawLine(&pn, cx - 5, cy + 5, cx + 5, cy - 5); } }
     if (mode == IDLE && launcher()) {
         wstring nv; { std::lock_guard<std::mutex> l(nv_mu); nv = new_ver; }
         card(g, 250, T(L"INSTALADO"), L"TvC Stars " + (inst_ver.empty() ? wstring(VER) : inst_ver) + L"   ·   " + inst_dir,
-             nv.empty() ? T(L"Jugar online: en el menú del juego, ONLINE ROLLBACK.") : F(L"¡Hay una versión nueva (%ls)! Pulsa Actualizar para instalarla.", nv.c_str()), nv.empty() ? 0x8D93B8 : 0x4ADE80);
+             nv.empty() ? T(L"Jugar online: en el menú del juego, ONLINE ROLLBACK.") : F(L"¡Hay una versión nueva (%ls)! Pulsa Actualizar para instalarla.", nv.c_str()), nv.empty() ? 0x9FB0C6 : 0x4ADE80);
         draw_btn(g, B_INSTALL, T(L"JUGAR"), 0);
         draw_btn(g, B_UPDATE, nv.empty() ? T(L"Actualizar") : F(L"Actualizar a %ls", nv.c_str()), nv.empty() ? 1 : 0); draw_btn(g, B_UNINST, T(L"Desinstalar"), 1);
         draw_btn(g, B_FOLDER, T(L"Abrir carpeta"), 2); draw_btn(g, B_VIDEO, T(L"Vídeos HD (IA)"), 2); draw_btn(g, B_BSO, hak_old ? T(L"Actualizar contenido japonés") : bso_installed() && hak_installed() ? T(L"Contenido japonés ✓") : T(L"Añadir contenido japonés"), 2);
     } else if (mode == IDLE) {
         card(g, 250, T(L"TU JUEGO"), iso.empty() ? T(L"Elige tu copia o arrástrala a esta ventana") : iso, iso.empty() ? T(L"ISO, RVZ o WBFS de la versión europea (STKP08). No se incluye el juego.") : (iso_ok == 1 ? L"✓  " : L"✕  ") + iso_info,
-             iso.empty() ? 0x8D93B8 : iso_ok == 1 ? 0x4ADE80 : 0xFF6B6B);
+             iso.empty() ? 0x9FB0C6 : iso_ok == 1 ? 0x4ADE80 : 0xFF6B6B);
         wstring dsub = inst_dir.empty() ? T(L"Hacen falta unos 4 GB libres.") : F(L"Instalado: versión %ls en %ls", inst_ver.c_str(), inst_dir.c_str());
-        card(g, 342, T(L"CARPETA DE INSTALACIÓN"), dest, dsub, 0x8D93B8);
+        card(g, 342, T(L"CARPETA DE INSTALACIÓN"), dest, dsub, 0x9FB0C6);
         draw_btn(g, B_ISO, T(L"Elegir…"), 1); draw_btn(g, B_DIR, T(L"Cambiar…"), 1);
         draw_btn(g, B_INSTALL, !pay_off ? T(L"INSTALAR") : (!inst_dir.empty() && !_wcsicmp(inst_dir.c_str(), dest.c_str())) ? T(L"REINSTALAR") : T(L"INSTALAR"), 0, can_install());
         draw_btn(g, B_UPDATE, T(L"Actualizar"), 1, !inst_dir.empty()); draw_btn(g, B_UNINST, T(L"Desinstalar"), 1, !inst_dir.empty());
@@ -515,38 +531,38 @@ static void paint(HDC dc) {
             check(B_HD, want_hd, T(L"Vídeos HD con IA al terminar (30-90 min, puedes jugar)"));
             check(B_BSO, want_bso, want_bso ? F(L"Hakushon y BSO japonesa: %ls", jp_iso.substr(jp_iso.find_last_of(L'\\') + 1).c_str()) : T(L"Hakushon y BSO japonesa (opcional, tu disco japonés)"));
             check(B_ARP, want_arp, T(L"Mostrar en «Agregar o quitar programas» de Windows")); }
-        if (!pay_off) text(g, T(L"Para instalar, descarga el instalador completo desde GitHub."), fSmall, C(0x8D93B8), RectF(48, 522, W - 96, 22), StringAlignmentNear);
+        if (!pay_off) text(g, T(L"Para instalar, descarga el instalador completo desde GitHub."), fSmall, C(0x9FB0C6), RectF(48, 522, W - 96, 22), StringAlignmentNear);
     } else {
         wstring ti, de; float p; { std::lock_guard<std::mutex> l(mu); ti = st_title; de = st_detail; p = prog; }
-        RectF r(48, 250, W - 96, 168); SolidBrush sb(C(0x1A1D30)); fill_rr(g, r, 14, sb); Pen pn(C(0x2C3150), 1); line_rr(g, r, 14, pn);
+        RectF r(48, 250, W - 96, 168); SolidBrush sb(C(0x030A16, 190)); fill_rr(g, r, 5, sb); Pen pn(C(0x9AA2AE, 150), 1.4f); line_rr(g, r, 5, pn);
         text(g, ti, fStatus, C(mode == FAIL ? 0xFF8A8A : mode == DONE ? 0x6EE7A0 : 0xF2F3FA), RectF(72, 270, W - 300, 34), StringAlignmentNear);
         if (p > -2) { RectF tr(72, 322, W - 144, 12); SolidBrush tb(C(0x2A2E48)); fill_rr(g, tr, 6, tb);
-            if (p >= 0) { RectF fr(72, 322, std::max(12.f, (W - 144) * std::min(1.f, p)), 12); LinearGradientBrush lb(PointF(72, 0), PointF(W - 72, 0), C(0xE8322E), C(0x1E6BFF)); fill_rr(g, fr, 6, lb);
+            if (p >= 0) { RectF fr(72, 322, std::max(12.f, (W - 144) * std::min(1.f, p)), 12); LinearGradientBrush lb(PointF(72, 0), PointF(W - 72, 0), C(0xD84608), C(0xFFAA3C)); fill_rr(g, fr, 6, lb);
                 wchar_t pc[16]; swprintf(pc, 16, L"%d %%", (int)(std::min(1.f, p) * 100 + .5f)); text(g, pc, fStatus, C(0xF2F3FA), RectF(W - 220, 270, 148, 34), StringAlignmentFar); }
-            else { float x = fmodf(t * 260, W - 144 + 180) - 180, a = std::max(0.f, x), b = std::min(W - 144, x + 180); if (b > a) { RectF fr(72 + a, 322, b - a, 12); LinearGradientBrush lb(PointF(72 + x, 0), PointF(72 + x + 180, 0), C(0xE8322E), C(0x1E6BFF)); fill_rr(g, fr, 6, lb); } } }
-        text_wrap(g, de, fSmall, C(0x9AA0C4), p > -2 ? RectF(72, 348, W - 144, mode == WORK ? 38.f : 62.f) : RectF(72, 316, W - 144, 92));
-        if (mode == WORK) text(g, T(L"Puedes seguir usando el PC. No cierres esta ventana."), fSmall, C(0x6C7298), RectF(72, 386, W - 144, 20), StringAlignmentNear);
+            else { float x = fmodf(t * 260, W - 144 + 180) - 180, a = std::max(0.f, x), b = std::min(W - 144, x + 180); if (b > a) { RectF fr(72 + a, 322, b - a, 12); LinearGradientBrush lb(PointF(72 + x, 0), PointF(72 + x + 180, 0), C(0xD84608), C(0xFFAA3C)); fill_rr(g, fr, 6, lb); } } }
+        text_wrap(g, de, fSmall, C(0xB4C0D0), p > -2 ? RectF(72, 348, W - 144, mode == WORK ? 38.f : 62.f) : RectF(72, 316, W - 144, 92));
+        if (mode == WORK) text(g, T(L"Puedes seguir usando el PC. No cierres esta ventana."), fSmall, C(0x8C9BB0), RectF(72, 386, W - 144, 20), StringAlignmentNear);
         if (mode == DONE) draw_btn(g, B_INSTALL, T(L"¡JUGAR!"), 0); if (mode == FAIL) draw_btn(g, B_INSTALL, T(L"Reintentar"), 0, can_install() || !inst_dir.empty());
         if (bt[B_LOG].on) draw_btn(g, B_LOG, T(L"Ver registro"), 1); if (bt[B_FOLDER].on) draw_btn(g, B_FOLDER, T(L"Abrir carpeta"), 1); if (bt[B_BACK].on) draw_btn(g, B_BACK, T(L"Volver"), 1); if (bt[B_VIDEO].on) draw_btn(g, B_VIDEO, T(L"Vídeos HD"), 1);
     }
     if (launcher()) {   // release notes of the latest version on GitHub
             wstring nv; { std::lock_guard<std::mutex> l(nv_mu); nv = new_ver; }
             wstring nt, nver; int st; { std::lock_guard<std::mutex> l(nv_mu); nt = notes; nver = notes_ver; st = notes_st; }
-            const float ny = mode == IDLE ? 494 : 514; RectF r(48, ny, W - 96, H - 70 - ny - 16); SolidBrush sb(C(0x1A1D30)); fill_rr(g, r, 14, sb); Pen pn(C(0x2C3150), 1); line_rr(g, r, 14, pn);
+            const float ny = mode == IDLE ? 494 : 514; RectF r(48, ny, W - 96, H - 70 - ny - 16); SolidBrush sb(C(0x030A16, 190)); fill_rr(g, r, 5, sb); Pen pn(C(0x9AA2AE, 150), 1.4f); line_rr(g, r, 5, pn);
             bool newer = !nv.empty() && nv == nver;
             text(g, st == 1 ? (newer ? F(L"NOVEDADES DE LA VERSIÓN %ls (DISPONIBLE: pulsa Actualizar)", nver.c_str()) : F(L"NOVEDADES DE LA VERSIÓN %ls", nver.c_str())) : T(L"NOVEDADES"),
-                 fLabel, C(newer ? 0x4ADE80 : 0x8D93B8), RectF(68, r.Y + 10, W - 136, 18), StringAlignmentNear, StringAlignmentNear);
+                 fLabel, C(newer ? 0x4ADE80 : 0x9FB0C6), RectF(68, r.Y + 10, W - 136, 18), StringAlignmentNear, StringAlignmentNear);
             RectF body(68, r.Y + 34, W - 136 - 14, r.Height - 44);
-            if (st != 1) text(g, st == 0 ? T(L"Cargando la lista de cambios…") : T(L"No se pudo cargar la lista de cambios (sin conexión)."), fSmall, C(0x8D93B8), body, StringAlignmentNear, StringAlignmentNear);
+            if (st != 1) text(g, st == 0 ? T(L"Cargando la lista de cambios…") : T(L"No se pudo cargar la lista de cambios (sin conexión)."), fSmall, C(0x9FB0C6), body, StringAlignmentNear, StringAlignmentNear);
             else { StringFormat sf; sf.SetAlignment(StringAlignmentNear); SolidBrush tb(C(0xD9DCF0));
                 RectF big(0, 0, body.Width, 100000), used; g.MeasureString(nt.c_str(), -1, fSmall, big, &sf, &used); notes_max = std::max(0.f, used.Height - body.Height);
                 notes_scroll = std::min(std::max(notes_scroll, 0.f), notes_max);
                 g.SetClip(body); g.DrawString(nt.c_str(), -1, fSmall, RectF(body.X, body.Y - notes_scroll, body.Width, used.Height + 4), &sf, &tb); g.ResetClip();
                 if (notes_max > 0) { float th = body.Height * body.Height / (body.Height + notes_max), ty = body.Y + (body.Height - th) * (notes_scroll / notes_max);
-                    SolidBrush trk(C(0x2A2E48)); fill_rr(g, RectF(body.GetRight() + 6, body.Y, 5, body.Height), 2.5f, trk); SolidBrush th_(C(0x5865A8)); fill_rr(g, RectF(body.GetRight() + 6, ty, 5, th), 2.5f, th_); } }
+                    SolidBrush trk(C(0x2A2E48)); fill_rr(g, RectF(body.GetRight() + 6, body.Y, 5, body.Height), 2.5f, trk); SolidBrush th_(C(0xD21414)); fill_rr(g, RectF(body.GetRight() + 6, ty, 5, th), 2.5f, th_); } }
         }
-    { Pen sep(C(0x23263C), 1); g.DrawLine(&sep, 48.f, H - 70, W - 48, H - 70); }
-    text(g, (wstring(T(TVC_CREDIT)) + T(L"  ·  descarga oficial solo en GitHub\nProyecto de fans sin ánimo de lucro. No incluye archivos del juego.")).c_str(), fSmall, C(0x6C7298), RectF(48, H - 58, 440, 44), StringAlignmentNear);
+    { Pen sep(C(0x9AA2AE, 150), 1.4f); g.DrawLine(&sep, 48.f, H - 70, W - 48, H - 70); }
+    text(g, (wstring(T(TVC_CREDIT)) + T(L"  ·  descarga oficial solo en GitHub\nProyecto de fans sin ánimo de lucro. No incluye archivos del juego.")).c_str(), fSmall, C(0x8C9BB0), RectF(48, H - 58, 440, 44), StringAlignmentNear);
     draw_link(g, B_GH, L"GitHub", 0x8B949E); draw_link(g, B_TW, L"Twitch", 0x9146FF); draw_link(g, B_PT, L"Patreon", 0xFF424D);
     Graphics out(dc); out.DrawImage(&bmp, 0, 0);
 }
@@ -621,14 +637,14 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int) {
     if (_wgetenv(L"TVC_SETUP_TEST")) want_hd = false;
     { DWORD na = 0, sz = 4; if (RegGetValueW(HKEY_CURRENT_USER, REG, L"NoArp", RRF_RT_REG_DWORD, 0, &na, &sz) == ERROR_SUCCESS) want_arp = !na; }   // keep the choice on update / reinstall
     GdiplusStartupInput gi; ULONG_PTR tok; GdiplusStartup(&tok, &gi, 0);
-    { FontFamily ff(L"Bahnschrift"); bool bahn = ff.IsAvailable(); fTitle = new Font(bahn ? L"Bahnschrift" : L"Segoe UI", 76, bahn ? FontStyleBold : FontStyleBold, UnitPixel); }
-    fSub = new Font(ui_font(L"Segoe UI", UL()), 18, FontStyleRegular, UnitPixel); fLabel = new Font(ui_font(L"Segoe UI Semibold", UL()), 12, FontStyleRegular, UnitPixel); fText = new Font(ui_font(L"Segoe UI", UL()), 16, FontStyleRegular, UnitPixel);
-    fBtn = new Font(ui_font(L"Segoe UI Semibold", UL()), 14, FontStyleRegular, UnitPixel); fBig = new Font(ui_font(L"Segoe UI Semibold", UL()), 19, FontStyleRegular, UnitPixel); fSmall = new Font(ui_font(L"Segoe UI", UL()), 13, FontStyleRegular, UnitPixel);
-    fStatus = new Font(ui_font(L"Segoe UI Semibold", UL()), 22, FontStyleRegular, UnitPixel);
+    { FontFamily ff(L"Bahnschrift"); bool bahn = ff.IsAvailable(); fTitle = new Font(bahn ? L"Bahnschrift" : L"Segoe UI", 84, FontStyleBoldItalic, UnitPixel); }
+    fSub = new Font(ui_font(L"Segoe UI", UL()), 18, FontStyleRegular, UnitPixel); fLabel = new Font(ui_font(L"Segoe UI Semibold", UL()), 13, FontStyleBoldItalic, UnitPixel); fText = new Font(ui_font(L"Segoe UI", UL()), 16, FontStyleRegular, UnitPixel);
+    fBtn = new Font(ui_font(L"Segoe UI Semibold", UL()), 15, FontStyleBoldItalic, UnitPixel); fBig = new Font(ui_font(L"Segoe UI Semibold", UL()), 25, FontStyleBoldItalic, UnitPixel); fSmall = new Font(ui_font(L"Segoe UI", UL()), 13, FontStyleRegular, UnitPixel);
+    fStatus = new Font(ui_font(L"Segoe UI Semibold", UL()), 23, FontStyleBoldItalic, UnitPixel);
     WNDCLASSW wc = {CS_DROPSHADOW, wp, 0, 0, hi, LoadIconW(hi, MAKEINTRESOURCEW(1)), LoadCursor(0, IDC_ARROW), 0, 0, L"TvCSetup"}; RegisterClassW(&wc);
     POINT pt = {GetSystemMetrics(SM_CXSCREEN) / 2, GetSystemMetrics(SM_CYSCREEN) / 2}; HMONITOR mon = MonitorFromPoint(pt, MONITOR_DEFAULTTOPRIMARY); UINT dx = 96, dy = 96;
     { typedef HRESULT(WINAPI * GDFM)(HMONITOR, int, UINT*, UINT*); HMODULE sh = LoadLibraryW(L"shcore.dll"); GDFM g = sh ? (GDFM)(void*)GetProcAddress(sh, "GetDpiForMonitor") : 0; if (g) g(mon, 0, &dx, &dy); } S = dx / 96.f;
-    if (launcher()) H = 760; MONITORINFO mi = {sizeof mi}; GetMonitorInfoW(mon, &mi); int ww = (int)(W * S), hh = (int)(H * S);
+    if (launcher()) H = 760; MONITORINFO mi = {sizeof mi}; GetMonitorInfoW(mon, &mi); S = std::min(S, std::min((mi.rcWork.right - mi.rcWork.left) / W, (mi.rcWork.bottom - mi.rcWork.top) / H));   /* 640x480 screens */ int ww = (int)(W * S), hh = (int)(H * S);
     hwnd = CreateWindowExW(WS_EX_APPWINDOW | WS_EX_ACCEPTFILES, L"TvCSetup", launcher() ? L"TvC Stars" : T(L"TvC Stars - Instalador"), WS_POPUP | WS_MINIMIZEBOX | WS_SYSMENU, (mi.rcWork.left + mi.rcWork.right - ww) / 2, (mi.rcWork.top + mi.rcWork.bottom - hh) / 2, ww, hh, 0, 0, hi, 0);
     DWORD corner = 2; DwmSetWindowAttribute(hwnd, 33, &corner, sizeof corner); BOOL dark = TRUE; DwmSetWindowAttribute(hwnd, 20, &dark, sizeof dark);
     ShowWindow(hwnd, SW_SHOW); SetTimer(hwnd, 1, 33, 0); t0 = GetTickCount();

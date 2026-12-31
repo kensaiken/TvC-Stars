@@ -330,7 +330,7 @@ static int vk_init(HWND h,int s,int msaa){hwnd=h;scale=s;EW=640*s;EH=528*s;if(ge
   barrier(dummy.img,VK_IMAGE_ASPECT_COLOR_BIT,VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL,VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL,0,1);dummy.lay=VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL;}
  /* clear EFB once */
  begin_rp();{VkClearAttachment ca[2]={{VK_IMAGE_ASPECT_COLOR_BIT,0},{VK_IMAGE_ASPECT_DEPTH_BIT,0}};ca[1].clearValue.depthStencil.depth=1;VkClearRect cr={{{0,0},{(uint32_t)EW,(uint32_t)EH}},0,1};vkCmdClearAttachments(cb,2,ca,1,&cr);}
- fprintf(stderr,"[vk] %s, msaa %d, %s, %s\n",gpu_s,(int)ms,pmode==VK_PRESENT_MODE_MAILBOX_KHR?"mailbox":pmode==VK_PRESENT_MODE_IMMEDIATE_KHR?"immediate":"fifo",mem_type(~0u,7,0)>=0?"rebar":"no rebar");
+ rb_samples=(int)ms;fprintf(stderr,"[vk] %s, msaa %d, %s, %s\n",gpu_s,(int)ms,pmode==VK_PRESENT_MODE_MAILBOX_KHR?"mailbox":pmode==VK_PRESENT_MODE_IMMEDIATE_KHR?"immediate":"fifo",mem_type(~0u,7,0)>=0?"rebar":"no rebar");
  return 1;}
 static const char*vk_gpu(void){return gpu_s;}
 

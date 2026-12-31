@@ -63,7 +63,7 @@ typedef struct{
 
 extern const RB*rb;
 extern const RB rb_gl,rb_vk,rb_dx;
-extern int rb_scale;
+extern int rb_scale,rb_samples;   /* rb_samples: real MSAA count of the running back end */
 
 /* shared shader sources (render.c) */
 /* api: 0 OpenGL, 1 Vulkan, 2 Direct3D (GLSL -> SPIR-V -> HLSL) */

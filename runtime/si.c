@@ -29,7 +29,24 @@ static uint64_t jb[2][13];static int jbinit;
 static void jb_def(void){if(jbinit)return;jbinit=1;for(int p=0;p<2;p++){uint64_t P=1ull<<32;jb[p][0]=P*4;jb[p][1]=P*8;jb[p][2]=P*2;jb[p][3]=P*1;jb[p][4]=1u<<4;jb[p][5]=(1u<<5)|(1u<<7);jb[p][6]=1u<<6;
  jb[p][8]=1u<<2;jb[p][9]=1u<<1;jb[p][10]=1u<<3;jb[p][11]=1u<<0;jb[p][12]=1u<<9;}}
 static int64_t joyname(const char*v){if((v[0]=='B'||v[0]=='b')&&v[1]>='0'&&v[1]<='9'){int n=atoi(v+1);if(n>=1&&n<=32)return (int64_t)(1u<<(n-1));}
+ if(v[0]&&(v[1]=='-'||v[1]=='+')&&!v[2]){const char*a=strchr("XYZRUV",v[0]&~32);if(a&&*a)return 1ll<<(36+2*(int)(a-"XYZRUV")+(v[1]=='+'));}
  if(!_stricmp(v,"POVUP"))return 1ll<<32;if(!_stricmp(v,"POVDOWN"))return 2ll<<32;if(!_stricmp(v,"POVLEFT"))return 4ll<<32;if(!_stricmp(v,"POVRIGHT"))return 8ll<<32;if(!_stricmp(v,"NONE"))return 0;return -1;}
+/* ---------- any other controller: F1 > Juego > "Configurar mando" asks for every button and stores it as pN.map.<button>.
+   State bits: 0-31 buttons, 32-35 POV, 36-47 axes X Y Z R U V (- then +). pN.map = vendor:product:winmm index */
+static const char*jbit_ax="XYZRUV";static int mapon[2],mapid[2],mapix[2],mapstick[2]={1,1};static uint64_t jm[2][13];
+#ifdef TVC_TESTJOY   /* tests only: device 3 is read from fakejoy.txt "buttons pov x y" (hex) */
+static int fake_rd(JOYINFOEX*j){unsigned b,p,x,y;FILE*f=fopen("fakejoy.txt","r");if(!f)return 1;int n=fscanf(f,"%x %x %x %x",&b,&p,&x,&y);fclose(f);if(n!=4)return 1;j->dwButtons=b;j->dwPOV=p;j->dwXpos=x;j->dwYpos=y;j->dwZpos=0;j->dwRpos=j->dwUpos=j->dwVpos=32767;return 0;}
+static MMRESULT joy_pos(UINT i,JOYINFOEX*j){return i==3?(MMRESULT)fake_rd(j):JOYERR_UNPLUGGED;}
+static int joy_id(UINT i){JOYINFOEX j;return i==3&&!fake_rd(&j)?0x0079<<16|0x0006:-1;}
+#else
+static MMRESULT joy_pos(UINT i,JOYINFOEX*j){return joyGetPosEx(i,j);}
+static int joy_id(UINT i){JOYCAPSA c;JOYINFO ji;if(joyGetDevCapsA(i,&c,sizeof c)||joyGetPos(i,&ji))return -1;return (int)(((uint32_t)c.wMid<<16|c.wPid)&0x7FFFFFFF);}
+#endif
+static int joy_bits(int i,uint64_t*st,JOYINFOEX*j){memset(j,0,sizeof*j);j->dwSize=sizeof*j;j->dwFlags=JOY_RETURNALL;if(joy_pos((UINT)i,j)!=JOYERR_NOERROR)return 0;
+ uint64_t v=j->dwButtons;if(j->dwPOV!=0xFFFF){unsigned a=j->dwPOV;if(a>=31500||a<=4500)v|=1ull<<32;if(a>=13500&&a<=22500)v|=2ull<<32;if(a>=22500&&a<=31500)v|=4ull<<32;if(a>=4500&&a<=13500)v|=8ull<<32;}
+ DWORD ax[6]={j->dwXpos,j->dwYpos,j->dwZpos,j->dwRpos,j->dwUpos,j->dwVpos};for(int k=0;k<6;k++){if(ax[k]<14000)v|=1ull<<(36+2*k);if(ax[k]>51500)v|=2ull<<(36+2*k);}*st=v;return 1;}
+static void jbit_name(uint64_t b,char*o){static const char*pv[4]={"POVUP","POVDOWN","POVLEFT","POVRIGHT"};int n=0;if(!b){strcpy(o,"NONE");return;}while(!((b>>n)&1))n++;
+ if(n<32)sprintf(o,"B%d",n+1);else if(n<36)strcpy(o,pv[n-32]);else sprintf(o,"%c%c",jbit_ax[(n-36)/2],(n&1)?'+':'-');}
 static int keyname(const char*v){static const struct{const char*n;int vk;}t[]={{"UP",VK_UP},{"DOWN",VK_DOWN},{"LEFT",VK_LEFT},{"RIGHT",VK_RIGHT},{"ENTER",VK_RETURN},{"SPACE",VK_SPACE},
  {"TAB",VK_TAB},{"SHIFT",VK_SHIFT},{"LSHIFT",VK_LSHIFT},{"RSHIFT",VK_RSHIFT},{"CTRL",VK_CONTROL},{"LCTRL",VK_LCONTROL},{"RCTRL",VK_RCONTROL},{"ALT",VK_MENU},{"BACKSPACE",VK_BACK},
  {"NUMADD",VK_ADD},{"NUMSUB",VK_SUBTRACT},{"NUMMUL",VK_MULTIPLY},{"NUMDIV",VK_DIVIDE},{"NUMDEC",VK_DECIMAL},{"NONE",0},{0,0}};
@@ -44,28 +61,43 @@ static int padname(const char*v){static const struct{const char*n;int m;}t[]={{"
 int si_cfg(const char*k,const char*v){if((k[0]!='p'&&k[0]!='P')||(k[1]!='1'&&k[1]!='2')||k[2]!='.')return 0;int p=k[1]-'1';const char*r=k+3;
  if(!_stricmp(r,"pad")){padix[p]=atoi(v);return 1;}if(!_stricmp(r,"joy")){joyix[p]=atoi(v);return 1;}jb_def();
  if(!_strnicmp(r,"joy.",4)){r+=4;for(int i=0;i<13;i++)if(gcn[i][0]&&!_stricmp(r,gcn[i])){int64_t x=joyname(v);if(x<0)fprintf(stderr,"[cfg] bad value %s=%s\n",k,v);else jb[p][i]=(uint64_t)x;return 1;}return 0;}
+ if(!_stricmp(r,"map")){unsigned a,b,c;if(sscanf(v,"%x:%x:%u",&a,&b,&c)==3){mapon[p]=1;mapid[p]=(int)((a<<16|b)&0x7FFFFFFF);mapix[p]=(int)c;}else mapon[p]=0;return 1;}
+ if(!_stricmp(r,"map.stick")){mapstick[p]=atoi(v);return 1;}
+ if(!_strnicmp(r,"map.",4)){r+=4;for(int i=0;i<13;i++)if(gcn[i][0]&&!_stricmp(r,gcn[i])){int64_t x=joyname(v);if(x<0)fprintf(stderr,"[cfg] bad value %s=%s\n",k,v);else jm[p][i]=(uint64_t)x;return 1;}return 0;}
  int isk=!_strnicmp(r,"key.",4),isp=!_strnicmp(r,"pad.",4);if(!isk&&!isp)return 0;r+=4;
  for(int i=0;i<13;i++)if(gcn[i][0]&&!_stricmp(r,gcn[i])){int x=isk?keyname(v):padname(v);if(x<0){fprintf(stderr,"[cfg] bad value %s=%s\n",k,v);return 1;}if(isk)kb[p][i]=x;else pb[p][i]=x;return 1;}
  return 0;}
 /* PlayStation / Nintendo pads without XInput (no Steam/DS4Windows): player N uses the N-th such pad found through winmm */
-static volatile int ajx[2]={-1,-1},ajv[2];
+static volatile int ajx[2]={-1,-1},ajv[2],ajm[2]={-1,-1};   /* ajm: winmm index of the pad set up with the F1 assistant, -1 not connected */
 /* winmm enumeration can stall every input read for ~80 ms with some pads: scan only after the HID device list changes */
 static uint64_t hid_hash(void){UINT n=0;if(GetRawInputDeviceList(0,&n,sizeof(RAWINPUTDEVICELIST))||!n)return 1;n+=8;RAWINPUTDEVICELIST*l=malloc(n*sizeof*l);if(!l)return 1;uint64_t h=1;
  UINT r=GetRawInputDeviceList(l,&n,sizeof*l);if(r!=(UINT)-1)for(UINT i=0;i<r;i++)if(l[i].dwType==RIM_TYPEHID)h+=((uint64_t)(uintptr_t)l[i].hDevice+1)*0x9E3779B97F4A7C15ull;free(l);return h;}
 static DWORD WINAPI joy_scan(LPVOID p){uint64_t hl=0;int again=0;(void)p;SetThreadPriority(GetCurrentThread(),THREAD_PRIORITY_LOWEST);for(;;){uint64_t hh=hid_hash();if(hh!=hl){hl=hh;again=2;}else if(again>0)again--;else{Sleep(2000);continue;}int n=0,x[2]={-1,-1},v[2]={0,0};UINT nd=joyGetNumDevs();
- for(UINT i=0;i<nd&&i<16&&n<2;i++){JOYCAPSA c;JOYINFO ji;if(joyGetDevCapsA(i,&c,sizeof c)||joyGetPos(i,&ji))continue;if(c.wMid!=0x054C&&c.wMid!=0x057E)continue;x[n]=(int)i;v[n]=c.wMid;n++;}
+ {int id[16],u=-1;if(mapon[0]||mapon[1]){for(int i=0;i<16;i++)id[i]=joy_id((UINT)i);for(int k=0;k<2;k++){int f=-1;if(mapon[k]){int w=mapix[k];if(w>=0&&w<16&&id[w]==mapid[k]&&w!=u)f=w;for(int i=0;i<16&&f<0;i++)if(id[i]==mapid[k]&&i!=u)f=i;}
+   if(f!=ajm[k])fprintf(stderr,"[pad] P%d configured pad: %d\n",k+1,f);ajm[k]=f;if(f>=0)u=f;}}}
+ for(UINT i=0;i<nd&&i<16&&n<2;i++){JOYCAPSA c;JOYINFO ji;if(joyGetDevCapsA(i,&c,sizeof c)||joyGetPos(i,&ji))continue;if((c.wMid!=0x054C&&c.wMid!=0x057E)||(int)i==ajm[0]||(int)i==ajm[1])continue;x[n]=(int)i;v[n]=c.wMid;n++;}
  for(int k=0;k<2;k++){ajv[k]=v[k];ajx[k]=x[k];}Sleep(2000);}}
 static int auto_joy(int ch){static int st;if(!st){st=1;CreateThread(0,0,joy_scan,0,0,0);}return ajx[ch];}
-static void pad_state(int ch,uint32_t*h,uint32_t*l){XS s;memset(&s,0,sizeof s);int px=ch<2?padix[ch]:-1;int xok=0;
+static const uint64_t*joy_map(int ch,int mj,uint64_t*nb){if(mj>=0)return jm[ch];if(joyix[ch]>=0||ajv[ch]!=0x057E)return jb[ch];
+ memcpy(nb,jb[ch],13*sizeof*nb);nb[8]=1u<<1;nb[9]=1u<<0;nb[10]=1u<<3;nb[11]=1u<<2;return nb;}
+/* pads that are not XInput (PlayStation, Switch, set up with the assistant or by hand in tvc.ini) as XInput button bits, for the F1 menu and the online
+   screen. Same choice of pads as pad_state. Button 9 (Share, -, Select) opens the menu unless it was given another use. */
+unsigned si_menu_bits(int xinput,int*seen){static const unsigned short xb[13]={4,8,2,1,0x100,0x200,0,0,0x2000,0x1000,0x8000,0x4000,0x10};unsigned r=0;jb_def();
+ for(int p=0;p<2;p++){int mj=-1,d;if(mapon[p]){auto_joy(p);mj=ajm[p];}d=mj>=0?mj:joyix[p];if(d<0&&!xinput)d=auto_joy(p);if(d<0)continue;
+  JOYINFOEX j;uint64_t st,nb[13],used=0;if(!joy_bits(d,&st,&j))continue;*seen=1;const uint64_t*mb=joy_map(p,mj,nb);
+  for(int i=0;i<13;i++){used|=mb[i];if(mb[i]&&(st&mb[i]))r|=xb[i];}
+  if(st&~used&(1u<<8))r|=0x20;
+  if(mj<0||mapstick[p]){if(j.dwYpos<12768)r|=1;if(j.dwYpos>52768)r|=2;if(j.dwXpos<12768)r|=4;if(j.dwXpos>52768)r|=8;}}
+ return r;}
+static void pad_state(int ch,uint32_t*h,uint32_t*l){XS s;memset(&s,0,sizeof s);int px=ch<2?padix[ch]:-1;int xok=0,mj=-1;if(ch<2&&mapon[ch]){auto_joy(ch);mj=ajm[ch];if(mj>=0)px=-1;}   /* a pad set up by hand is not read twice */
  /* XInput: a missing pad costs ~0.2 ms per query, so retry disconnected slots once a second */
  {static int miss[4];if(xget&&px>=0&&px<4){if(miss[px]>0)miss[px]--;else{if(xget((DWORD)px,&s)==0)xok=1;else{memset(&s,0,sizeof s);miss[px]=60;}}}}
  XG g=s.g;uint32_t k=0;dz(&g.lx,&g.ly);dz(&g.rx,&g.ry);
  if(ch<2){uint32_t xb=g.b|(g.lt>30?XLT:0)|(g.rt>30?XRT:0);for(int i=0;i<13;i++)if(pb[ch][i]&&(xb&(uint32_t)pb[ch][i]))k|=1u<<i;
   int r_focused(void);if(r_focused())for(int i=0;i<13;i++)if(kb[ch][i]&&(GetAsyncKeyState(kb[ch][i])&0x8000))k|=1u<<i;
-  jb_def();int jx_=joyix[ch];if(jx_<0&&!xok)jx_=auto_joy(ch);if(jx_>=0){JOYINFOEX j;memset(&j,0,sizeof j);j.dwSize=sizeof j;j.dwFlags=JOY_RETURNALL;if(joyGetPosEx(JOYSTICKID1+jx_,&j)==JOYERR_NOERROR){
-   uint64_t pv=0;if(j.dwPOV!=0xFFFF){unsigned a=j.dwPOV;if(a>=31500||a<=4500)pv|=1;if(a>=13500&&a<=22500)pv|=2;if(a>=22500&&a<=31500)pv|=4;if(a>=4500&&a<=13500)pv|=8;}
-   uint64_t st=(uint64_t)j.dwButtons|(pv<<32);{const uint64_t*mb=jb[ch];uint64_t nb[13];if(joyix[ch]<0&&ajv[ch]==0x057E){memcpy(nb,jb[ch],sizeof nb);nb[8]=1u<<1;nb[9]=1u<<0;nb[10]=1u<<3;nb[11]=1u<<2;mb=nb;}for(int i=0;i<13;i++)if(mb[i]&&(st&mb[i]))k|=1u<<i;}
-   int jx=(int)j.dwXpos-32768,jy=32767-(int)j.dwYpos;{SHORT ax=(SHORT)(jx>32767?32767:jx<-32767?-32767:jx),ay=(SHORT)(jy>32767?32767:jy<-32767?-32767:jy);dz(&ax,&ay);if(ax||ay){g.lx=ax;g.ly=ay;}}}}
+  jb_def();int jx_=mj>=0?mj:joyix[ch];if(jx_<0&&!xok)jx_=auto_joy(ch);if(jx_>=0){JOYINFOEX j;uint64_t st;if(joy_bits(jx_,&st,&j)){
+   {uint64_t nb[13];const uint64_t*mb=joy_map(ch,mj,nb);for(int i=0;i<13;i++)if(mb[i]&&(st&mb[i]))k|=1u<<i;}
+   if(mj<0||mapstick[ch]){int jx=(int)j.dwXpos-32768,jy=32767-(int)j.dwYpos;{SHORT ax=(SHORT)(jx>32767?32767:jx<-32767?-32767:jx),ay=(SHORT)(jy>32767?32767:jy<-32767?-32767:jy);dz(&ax,&ay);if(ax||ay){g.lx=ax;g.ly=ay;}}}}}
   if(k&1)g.lx=-32000;if(k&2)g.lx=32000;if(k&8)g.ly=32000;if(k&4)g.ly=-32000;
   if((k&0x40)&&g.lt<200)g.lt=255;if((k&0x20)&&g.rt<200)g.rt=255;}
  if(ch==0){static int sl=-1;static uint32_t ls=~0u;if(sl<0)sl=getenv("TVC_SCENELOG")!=0;  /* tests: scene id at 0x80478598 */
@@ -87,6 +119,26 @@ static void pad_state(int ch,uint32_t*h,uint32_t*l){XS s;memset(&s,0,sizeof s);i
  {int menu_open(void);if(menu_open()){k=0;memset(&g,0,sizeof g);}}
  *h=(k<<16)|0x00800000u|((uint32_t)s8(g.lx)<<8)|s8(g.ly);
  *l=((uint32_t)s8(g.rx)<<24)|((uint32_t)s8(g.ry)<<16)|((uint32_t)g.lt<<8)|g.rt;}
+/* ---------- the assistant (F1 menu): si_map_step -1 off, 0 waiting for the pad, 1..12 waiting for that button ---------- */
+static const int morder[12]={3,2,0,1,11,10,8,9,6,5,4,12};   /* up down left right, left top right bottom face button, L R Z start */
+static volatile int mstep=-1,mcmd,mpl;static volatile LONG mrun;static uint64_t mgot[13];
+int si_map_step(void){return mstep;}int si_mapped(int p){return mapon[p];}void si_map_cmd(int c){mcmd=c;}   /* 1 cancel, 2 skip this button, 3 back to automatic */
+void si_map_name(int i,char*o){if(i>=mstep-1){strcpy(o,"");return;}jbit_name(mgot[morder[i]],o);}
+void cfg_set_str(const char*,const char*);void menu_dirty(void);
+static DWORD WINAPI map_thread(LPVOID a){(void)a;int p=mpl,dev=-1,ok=0,id[16],stick=1,quiet=0,held=1;uint64_t base[16];DWORD ts=0;for(int i=0;i<16;i++)id[i]=-1;memset(mgot,0,sizeof mgot);
+ for(;;Sleep(8)){int c=mcmd;mcmd=0;if(c==1)break;if(c==3){mapon[p]=0;ajm[p]=-1;char k[16];sprintf(k,"p%d.map",p+1);cfg_set_str(k,"0");break;}
+  if(mstep==0){if(!ts||GetTickCount()-ts>2000){ts=GetTickCount();for(int i=0;i<16;i++){int n=joy_id((UINT)i);JOYINFOEX j;if(n>=0&&id[i]<0&&!joy_bits(i,&base[i],&j))n=-1;id[i]=n;}}
+   for(int i=0;i<16&&dev<0;i++)if(id[i]>=0&&i!=(mapon[!p]?ajm[!p]:-1)){JOYINFOEX j;uint64_t st;if(!joy_bits(i,&st,&j))continue;base[i]&=st|~0xFFFFFFFFFull;if(st&~base[i]&0xFFFFFFFFull){dev=i;stick=abs((int)j.dwXpos-32768)<9000&&abs((int)j.dwYpos-32768)<9000;}}   /* chosen with a button, not with a drifting stick */
+   if(dev>=0){held=1;quiet=0;mstep=1;menu_dirty();}continue;}
+  JOYINFOEX j;uint64_t st;if(!joy_bits(dev,&st,&j)){if(++quiet>250)break;continue;}base[dev]&=st|~0xFFFFFFFFFull;uint64_t n=st&~base[dev];
+  if(held){if(n)quiet=0;else if(++quiet>=6)held=0;if(c!=2)continue;}
+  uint64_t b=n&(~n+1);if(c!=2){if(!b)continue;int used=0;for(int i=0;i<mstep-1;i++)used|=mgot[morder[i]]==b;if(used)continue;}else b=0;
+  mgot[morder[mstep-1]]=b;held=1;quiet=0;if(mstep==12){ok=1;break;}mstep++;menu_dirty();}
+ if(ok){char k[24],v[32];memcpy(jm[p],mgot,sizeof mgot);mapid[p]=id[dev];mapix[p]=dev;mapstick[p]=stick;ajm[p]=dev;mapon[p]=1;
+  sprintf(k,"p%d.map",p+1);sprintf(v,"%04X:%04X:%d",(unsigned)id[dev]>>16,id[dev]&0xFFFF,dev);cfg_set_str(k,v);sprintf(k,"p%d.map.stick",p+1);cfg_set_str(k,stick?"1":"0");
+  for(int i=0;i<12;i++){sprintf(k,"p%d.map.%s",p+1,gcn[morder[i]]);jbit_name(mgot[morder[i]],v);cfg_set_str(k,v);}fprintf(stderr,"[pad] P%d configured: %04X:%04X, stick %d\n",p+1,(unsigned)id[dev]>>16,id[dev]&0xFFFF,stick);}
+ mstep=-1;menu_dirty();InterlockedExchange(&mrun,0);return 0;}
+void si_map_start(int p){if(InterlockedExchange(&mrun,1))return;mpl=p;mcmd=0;mstep=0;HANDLE h=CreateThread(0,0,map_thread,0,0,0);if(h)CloseHandle(h);else{mstep=-1;InterlockedExchange(&mrun,0);}}
 static uint8_t bget(int i){return (uint8_t)(buf[i>>2]>>(24-8*(i&3)));}
 static void bset(int i,uint8_t v){int s=24-8*(i&3);buf[i>>2]=(buf[i>>2]&~(0xFFu<<s))|((uint32_t)v<<s);}
 static void transfer(void){int ch=(csr>>1)&3,inl_=(csr>>8)&0x7F;if(!inl_)inl_=128;uint8_t cmd=bget(0);

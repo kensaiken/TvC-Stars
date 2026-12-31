@@ -4,7 +4,8 @@ The output is compared with expected.txt: every PC must produce the same files (
 import sys,os,hashlib,tempfile,shutil,struct,runpy
 H=os.path.dirname(os.path.abspath(__file__));eu,jp,out=[os.path.abspath(p) for p in sys.argv[1:4]];rec='--record' in sys.argv
 # files read from the JP disc (the launcher extracts just these folders)
-NEED=['chr/hak/0000.fpk','chr/hak/0100.fpk','chr/gac/0000.fpk','chrtex/hak/512.fpk','chrtex/hak/512_1.fpk','chrtex/hak/command.fpk','game/0000.fpk','menu/001/0000.fpk','menu/005/0000.fpk','menu/007/0000.fpk','story/cmn/0000.fpk','story/hak/0000.fpk']
+NEED=['chr/hak/0000.fpk','chr/hak/0100.fpk','chr/gac/0000.fpk','chrtex/hak/512.fpk','chrtex/hak/512_1.fpk','chrtex/hak/command.fpk','game/0000.fpk','menu/001/0000.fpk','menu/005/0000.fpk','menu/007/0000.fpk','story/cmn/0000.fpk','story/hak/0000.fpk',
+ *('gallary/chr2d/hak/big/000%d.fpk'%i for i in range(4)),'gallary/chr2d/hak/small/0000.fpk','gallary/movie/hak/0000.fpk']
 def sha(p): return hashlib.sha256(open(p,'rb').read()).hexdigest()
 def tree(d): return sorted(os.path.relpath(os.path.join(a,f),d).replace(os.sep,'/') for a,_,fs in os.walk(d) for f in fs)
 def main():

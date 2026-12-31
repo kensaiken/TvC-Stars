@@ -99,7 +99,8 @@ static const char*FSB=
 "  if(((ce>>19)&1)!=0)rc=clamp(rc,0,255);else rc=clamp(rc,-1024,1023);if(((ae>>19)&1)!=0)ra=clamp(ra,0,255);else ra=clamp(ra,-1024,1023);\n"
 "  R[(ce>>22)&3]=ivec4(rc,R[(ce>>22)&3].a);R[(ae>>22)&3].a=ra;}\n"
 " ivec4 f=R[0]&255;int ac=MISC.y;bool p0=acmp((ac>>16)&7,f.a,ac&255),p1=acmp((ac>>19)&7,f.a,(ac>>8)&255);int lg=(ac>>22)&3;\n"
-" bool pass=lg==0?(p0&&p1):lg==1?(p0||p1):lg==2?(p0!=p1):(p0==p1);if(!pass)discard;\n"
+"#ifdef ATC\n gl_SampleMask[0]=~0;if(xtra.w>1&&xtra.w<=8){float fa=float(f.a),cv=clamp((fa-float(ATC))/max(fwidth(fa),1.0)+0.5,0.0,1.0);int n=int(cv*float(xtra.w)+0.5);if(n==0)discard;gl_SampleMask[0]=(1<<n)-1;}else\n#endif\n"
+" {bool pass=lg==0?(p0&&p1):lg==1?(p0||p1):lg==2?(p0!=p1):(p0==p1);if(!pass)discard;}\n"
 " if(fogi.x!=0){int zc=int(gl_FragCoord.z*16777215.0);float ze=fogi.x>=8?fogf.x*float(zc)/16777216.0:fogf.x*16777216.0/float(fogi.y-(zc>>fogi.z));float fg=clamp(ze-fogf.y,0.0,1.0);int ft=fogi.x&7;\n"
 "  if(ft==4)fg=1.0-exp2(-8.0*fg);else if(ft==5)fg=1.0-exp2(-8.0*fg*fg);else if(ft==6)fg=exp2(-8.0*(1.0-fg));else if(ft==7){fg=1.0-fg;fg=exp2(-8.0*fg*fg);}\n"
 "  int iv=int(round(fg*256.0));ivec3 fc=ivec3((fogi.w>>16)&255,(fogi.w>>8)&255,fogi.w&255);f.rgb=(f.rgb*(256-iv)+fc*iv)>>8;}\n"
@@ -115,20 +116,34 @@ static const char*CFS="void main(){vec4 c=texture(s,uv);if(prm.z!=0.0)c.a=1.0;in
 "float I=prm.y!=0.0?dot(c.rgb,vec3(0.257,0.504,0.098))+16.0/255.0:c.r;\n"
 "if(mode==1)o=vec4(I);else if(mode==2)o=vec4(vec3(I),c.a);else if(mode==3)o=vec4(c.a);else if(mode==4)o=vec4(c.g);else if(mode==5)o=vec4(c.b);else if(mode==6)o=vec4(vec3(c.r),c.g);else if(mode==7)o=vec4(vec3(c.g),c.b);else o=c;}\n";
 /* present: prm.x filter (0 none 1 CAS 2 CRT), prm.y sharpness 0..1 */
-static const char*PFS="void main(){vec2 t=1.0/vec2(textureSize(s,0));vec3 c=texture(s,uv).rgb;int mode=int(prm.x);\n"
-" if(mode==1){vec3 a=texture(s,uv+vec2(0,-t.y)).rgb,b=texture(s,uv+vec2(-t.x,0)).rgb,d=texture(s,uv+vec2(t.x,0)).rgb,e=texture(s,uv+vec2(0,t.y)).rgb;\n"
+static const char*PFS=
+"vec3 S(vec2 p){return texture(s,p).rgb;}\n"
+"vec3 cub(vec2 uv,vec2 sz){vec2 p=uv*sz-0.5;vec2 f=fract(p);p=floor(p)+0.5;vec2 w0=f*(-0.5+f*(1.0-0.5*f)),w1=1.0+f*f*(-2.5+1.5*f),w2=f*(0.5+f*(2.0-1.5*f)),w3=f*f*(-0.5+0.5*f);\n"
+" vec2 w12=w1+w2,a=(p-1.0)/sz,b=(p+w2/w12)/sz,c=(p+2.0)/sz;\n"
+" return clamp((S(a)*w0.x+S(vec2(b.x,a.y))*w12.x+S(vec2(c.x,a.y))*w3.x)*w0.y+(S(vec2(a.x,b.y))*w0.x+S(b)*w12.x+S(vec2(c.x,b.y))*w3.x)*w12.y+(S(vec2(a.x,c.y))*w0.x+S(vec2(b.x,c.y))*w12.x+S(c)*w3.x)*w3.y,0.0,1.0);}\n"
+"vec3 crt(){float H=1.0/max(abs(dFdy(pp.y)),1e-5);float L=H>=1900.0?480.0:240.0;vec2 q=pp*2.0-1.0;q*=1.0+q.yx*q.yx*vec2(0.012,0.018);vec2 e=1.0-abs(q);if(e.x<0.0||e.y<0.0)return vec3(0.0);\n"
+" vec2 p=q*0.5+0.5;float y=p.y*L,i=floor(y);vec3 r=vec3(0.0);\n"
+" for(int k=-1;k<=1;k++){float cy=i+float(k)+0.5;vec3 v=vec3(0.0);for(int j=-1;j<=1;j++)v+=S(rect.xy+vec2(p.x,(cy+float(j)*0.33)/L)*rect.zw);v=pow(v/3.0,vec3(2.2));vec3 w=mix(vec3(0.27),vec3(0.42),sqrt(v));float d=y-cy;r+=v*exp(-d*d/(2.0*w*w));}\n"
+" int mw=H>=1900.0?2:1,mx=(int(gl_FragCoord.x)/mw)%3;vec3 mk=mx==0?vec3(1.0,0.76,0.76):mx==1?vec3(0.76,1.0,0.76):vec3(0.76,0.76,1.0);\n"
+" r*=mk*1.5*(1.0-0.12*dot(q,q)*0.5);r=pow(clamp(r,0.0,1.0),vec3(1.0/2.2));vec2 z=smoothstep(vec2(0.0),vec2(0.006),e);return r*z.x*z.y;}\n"
+"void main(){vec2 sz=vec2(textureSize(s,0)),t=1.0/sz;int mode=int(prm.x);if(mode==2){o=vec4(crt(),1.0);return;}\n"
+" vec2 r=max(abs(dFdx(uv)),abs(dFdy(uv)))*sz;vec3 b0=S(uv),c=b0;\n"
+" if(max(r.x,r.y)>1.02){ivec2 n=ivec2(clamp(ceil(r),1.0,4.0));c=vec3(0.0);for(int j=0;j<n.y;j++)for(int i=0;i<n.x;i++)c+=S(uv+((vec2(i,j)+0.5)/vec2(n)-0.5)*r*t);c/=float(n.x*n.y);}\n"
+" else if(min(r.x,r.y)<0.98)c=cub(uv,sz);\n"
+" if(mode==1){vec2 u=t*max(r,1.0);vec3 a=S(uv+vec2(0,-u.y)),b=S(uv+vec2(-u.x,0)),d=S(uv+vec2(u.x,0)),e=S(uv+vec2(0,u.y));\n"
 "  vec3 mn=min(c,min(min(a,b),min(d,e))),mx=max(c,max(max(a,b),max(d,e)));vec3 amp=sqrt(clamp(min(mn,2.0-mx)/max(mx,1e-4),0.0,1.0));\n"
 "  vec3 w=amp*(-1.0/mix(8.0,5.0,prm.y));c=clamp((c+w*(a+b+d+e))/(1.0+4.0*w),0.0,1.0);}\n"
-" else if(mode==2){float ln=pp.y*480.0;float sl=0.62+0.38*pow(abs(cos(3.14159*ln)),1.6);int mx=int(gl_FragCoord.x)%3;\n"
-"  vec3 mk=mx==0?vec3(1.0,0.8,0.8):mx==1?vec3(0.8,1.0,0.8):vec3(0.8,0.8,1.0);vec2 q=pp-0.5;float vg=1.0-dot(q,q)*0.45;c=c*sl*mk*1.35*vg;}\n"
-" o=vec4(c,1.0);}\n";
+" float h=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(0.06711056,0.00583715)))),h2=fract(h*7.31+0.37);\n"
+" vec2 k=vec2(cos(h*6.2832),sin(h*6.2832))*(4.0+10.0*h2)*sz.y/1056.0*t,l=vec2(-k.y*sz.y/sz.x,k.x*sz.x/sz.y);\n"
+" vec3 d0=S(uv+k)-b0,d1=S(uv-k)-b0,d2=S(uv+l)-b0,d3=S(uv-l)-b0;vec3 md=max(max(abs(d0),abs(d1)),max(abs(d2),abs(d3)));\n"
+" c+=(d0+d1+d2+d3)*0.25*step(md,vec3(2.6/255.0));o=vec4(c+(h2-0.5)*0.98/255.0,1.0);}\n";
 static const char*MFS="void main(){o=texture(s,uv);}\n";
 
-static char vs_b[3][16384],fs_b[3][2][24576],post_b[3][4][8192];
+static char vs_b[3][16384],fs_b[3][2][24576],post_b[3][4][12288];
 const char*gx_vs_src(int api){char*b=vs_b[api];if(!*b)snprintf(b,sizeof vs_b[0],"%s%s%s",head(api),UBDECL,VSB);return b;}
 const char*gx_fs_src(int api,int early){char*b=fs_b[api][!!early];if(!*b)snprintf(b,sizeof fs_b[0][0],"%s%s%s%s%s",head(api),early?EARLY:"",UBDECL,UBER_DEFS,FSB);return b;}
 const char*gx_post_src(int api,int which){char*b=post_b[api][which&3];if(!*b){const char*h=head(api);
-  if(which==0)snprintf(b,8192,"%s%s%s",h,PC_DECL,PVS);else snprintf(b,8192,"%s%s%s%s",h,PC_DECL,PIN,which==1?CFS:which==2?PFS:MFS);}return b;}
+  if(which==0)snprintf(b,12288,"%s%s%s",h,PC_DECL,PVS);else snprintf(b,12288,"%s%s%s%s",h,PC_DECL,PIN,which==1?CFS:which==2?PFS:MFS);}return b;}
 
 /* specialized fragment shader: the per-draw TEV setup (B = BP registers) baked in as constants */
 static void cat(char**o,const char*fmt,...){va_list a;va_start(a,fmt);*o+=vsprintf(*o,fmt,a);va_end(a);}
@@ -143,8 +158,12 @@ char*gx_spec_src(int api,const uint32_t*B,int early){static char src[3][32768];c
  cat(&o,"const int c_ind[16]=int[16](");for(int i=0;i<16;i++)cat(&o,"%d%s",i<ns?(int)(B[0x10+i]&0x1FFFFF):0,i<15?",":");\n");
  cat(&o,"const int c_iss[8]=int[8](%d,%d,%d,%d,%d,%d,%d,%d);\n",(int)(B[0x25]&15),(int)((B[0x25]>>4)&15),(int)((B[0x25]>>8)&15),(int)((B[0x25]>>12)&15),(int)(B[0x26]&15),(int)((B[0x26]>>4)&15),(int)((B[0x26]>>8)&15),(int)((B[0x26]>>12)&15));
  cat(&o,"#define TEV(i) c_tev[i]\n#define SWP(i) c_swp[i]\n#define MISC c_misc\n#define IND(i) c_ind[i]\n#define ISS(i) c_iss[i]\n#define IREF %d\n",(int)(B[0x27]&0xFFFFFF));
+ {uint32_t t=B[0xF3];int f0=(t>>16)&7,f1=(t>>19)&7,lg=(t>>22)&3,r0=t&255,r1=(t>>8)&255,nt=lg==0?7:0,r=-1;   /* plain "alpha above r" test: edges can use sample coverage */
+  if(lg<2){if((f0==4||f0==6)&&(f1==nt||(f1==f0&&r1==r0)))r=r0*2+(f0==4);else if((f1==4||f1==6)&&f0==nt)r=r1*2+(f1==4);}
+  if(!early&&r>=64&&r<=460)cat(&o,"#define ATC %d.%d\n",r/2,(r&1)?5:0);}
  strcpy(o,FSB);return s0;}
 
 /* key for the shader caches: changes whenever any shader text changes */
-uint64_t gx_shader_key(void){uint64_t h=1469598103934665603ull;const char*ss[6]={HEAD_GL,HEAD_VK,HEAD_DX,UBDECL,VSB,FSB};
+uint64_t gx_shader_key(void){uint64_t h=1469598103934665603ull+2;   /* +n: generated part changed */
+ const char*ss[6]={HEAD_GL,HEAD_VK,HEAD_DX,UBDECL,VSB,FSB};
  for(int i=0;i<6;i++)for(const char*p=ss[i];*p;p++){h^=(uint8_t)*p;h*=1099511628211ull;}return h;}

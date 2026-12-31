@@ -1,9 +1,9 @@
 #!/bin/sh
 # Source folder for the installer ("fuente"): tracked files + the third-party code needed for Vulkan / DirectX 11, without tests.
-# usage: tools/pack_src.sh <out_dir>
+# usage: tools/pack_src.sh <out_dir>   (PACK_REF: another commit or tree, for test packages)
 set -e
 OUT="$1"; [ -n "$OUT" ] || { echo "usage: $0 <out_dir>"; exit 1; }
-mkdir -p "$OUT"; git archive HEAD | tar -x -C "$OUT"
+mkdir -p "$OUT"; git archive "${PACK_REF:-HEAD}" | tar -x -C "$OUT"
 T="$OUT/third_party"; mkdir -p "$T/Vulkan-Headers/include"
 cp -r third_party/Vulkan-Headers/include/vulkan third_party/Vulkan-Headers/include/vk_video "$T/Vulkan-Headers/include/"
 cp third_party/Vulkan-Headers/LICENSE.md "$T/Vulkan-Headers/" 2>/dev/null || true

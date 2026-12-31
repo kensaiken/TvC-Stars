@@ -111,6 +111,7 @@ static void mods_apply(void){char ex[MAX_PATH],md[MAX_PATH+8];GetModuleFileNameA
  char path[MAX_PATH];path[0]=0;uint64_t nxt=0x200000000ull;int n=0;mods_walk(F,st,&i,cnt,path,0,md,&nxt,&n);
  {char rel[MAX_PATH];rel[0]=0;mods_scan(md,rel,0,&nxt,&n);fsz=ld32(0x8000003Cu);}
  if(n){free(vf[fi].mem);uint8_t*fc=malloc(fsz);memcpy(fc,F,fsz);vf[fi].mem=fc;fprintf(stderr,"[mods] %d files replaced\n",n);}}
+const char*rt_files_dir(void){static char d[1100];snprintf(d,sizeof d,"%s/files",g_root);return d;}
 void ios_init(const char*root){snprintf(g_root,sizeof g_root,"%s",root);char p[1024],fd[1024];long n;
  snprintf(p,1024,"%s/sys/boot.bin",root);uint8_t*b=rd(p,&n);vf_add(0,0x440,p);
  uint32_t dol=be32(b+0x420),fst=be32(b+0x424)<<2,fsz=be32(b+0x428)<<2;free(b);
@@ -212,9 +213,9 @@ static void flag_parse(int set,const char*e){while(e&&*e){int a=atoi(e),b=a;whil
  for(int i=a;i<=b&&i<512;i++)if(i>=0)g_flagforce[set][i>>3]|=1u<<(i&7);if(*e)e++;}}
 void rt_flag_force(int set,const char*list){flag_parse(set,list);}
 void rt_unlock_all(int on){memset(g_flagforce,0,sizeof g_flagforce);flag_parse(0,getenv("TVC_FLAGA"));flag_parse(1,getenv("TVC_FLAGB"));g_flaginit=1;
- /* A: 0-29 = character available (id-1; 25-29 = Tekkaman Blade, Joe, Yatterman-2, Zero, Frank), 31-85 = gallery (chars, stages, movies, illustrations), 86-141 = shop; B: other unlocks */
- if(on){flag_parse(0,"0-7,9-29,31-141");flag_parse(1,"0-127");}
- {extern int g_newchar9;if(g_newchar9)flag_parse(0,"8");}}
+ /* A: 0-29 = character available (id-1; 25-29 = Tekkaman Blade, Joe, Yatterman-2, Zero, Frank), 31-85 = gallery (chars, stages, movies, illustrations), 86-141 = shop, 142-172 = ending illustrations (id-1); B: other unlocks */
+ if(on){flag_parse(0,"0-7,9-29,31-172");flag_parse(1,"0-127");}
+ {extern int g_newchar9;if(g_newchar9)flag_parse(0,"8,42,150");   /* the EU shop does not sell him: his gallery pages are always open */}}
 unsigned rt_flag_get(unsigned set,unsigned n,unsigned v){if(!g_flaginit){extern int cfg_unlock_all;rt_unlock_all(cfg_unlock_all);}
  {static int lg=-1;static uint8_t seen[2][64];if(lg<0)lg=getenv("TVC_FLAGLOG")?atoi(getenv("TVC_FLAGLOG"))+1:0;{extern uint32_t g_frames;static int rs;if(lg&&!rs&&g_frames>=(uint32_t)(lg-1)){rs=1;memset(seen,0,sizeof seen);}}if(lg&&set<2&&n<512&&!(seen[set][n>>3]>>(n&7)&1)){extern uint32_t g_frames;seen[set][n>>3]|=1u<<(n&7);fprintf(stderr,"[flag] f=%u set%u %u =%u\n",g_frames,set,n,v);}}
  if(set<2&&n<512&&(g_flagforce[set][n>>3]>>(n&7)&1))return 1;return v;}

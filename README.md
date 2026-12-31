@@ -31,11 +31,12 @@ and the launcher only accepts signed updates. Forks must create their own key wi
 
 - 60 fps estables y ritmo suave (en pantallas de 144/165 Hz pone 120 Hz mientras juegas).
 - Tres motores gráficos: **Vulkan** (por defecto), **DirectX 11** y **OpenGL**, elegibles en el menú F1.
-- Resolución interna configurable (hasta 4x o más), antialiasing MSAA, filtrado anisotrópico.
+- Resolución interna automática o configurable (hasta 8x), antialiasing MSAA, filtrado anisotrópico.
 - Filtro de nitidez (CAS) o filtro CRT; contorno de personajes ajustable.
 - Pantalla panorámica 16:9 o 4:3.
 - Vídeos de la intro y la galería con audio y escalado bicúbico.
 - Mandos nativos: **Xbox (XInput), DualSense/DualShock 4 y Switch Pro**, sin DS4Windows ni Steam.
+- Cualquier otro mando, stick arcade o adaptador: **F1 → Juego → Configurar mando** y pulsa cada botón cuando te lo pida.
 - Los iconos de los menús se adaptan al mando conectado (PlayStation, Xbox o Switch).
 - Disposición por defecto: □ flojo, △ medio, ○ fuerte, ✕ ayudante.
 - Teclado para dos jugadores, botones reasignables en `tvc.ini`.
@@ -43,6 +44,7 @@ and the launcher only accepts signed updates. Forks must create their own key wi
 - **Hakushon Daimao jugable** y **banda sonora japonesa** (opcional): se crean en tu PC a partir de tu disco japonés (*Cross Generation of Heroes*), al instalar o desde el launcher.
 - Ilustraciones de los personajes al triple de resolución, creadas en tu PC durante la instalación.
 - Instalador, launcher, menú F1 y online en 9 idiomas.
+- **El juego traducido** (menús, historia, frases de victoria, tienda, galería y rótulos) al español, francés, italiano, alemán, catalán y gallego: sigue el idioma del menú F1.
 - Desbloquear todo (F1 > Juego) sin modificar la partida guardada.
 - Comprobación de archivos al arrancar, con reparación automática desde el launcher.
 - Carpeta `mods`: sustituye cualquier archivo del disco por su misma ruta.
@@ -119,20 +121,21 @@ El jugador 2 usa el segundo mando o el teclado numérico. Todo se puede cambiar 
 
 | Clave | Valores |
 |---|---|
-| `scale` | Resolución interna (1 = Wii, 2, 3, 4…) |
+| `scale` | Resolución interna: 0 = automática según el monitor y la memoria de la gráfica, 1-8 = múltiplos de 480p |
 | `msaa` | Antialiasing: 0, 2, 4, 8 |
 | `aniso` | Filtrado anisotrópico: 1–16 |
 | `filter` / `sharpness` | 0 ninguno, 1 nitidez, 2 CRT / intensidad 0–100 |
 | `outline` | Grosor del contorno (100 = como en Wii) |
 | `widescreen` | 1 = 16:9, 0 = 4:3 |
-| `ui_lang` | Idioma del menú F1, el launcher y el online (-1 = el de Windows). El juego europeo solo trae textos en inglés |
+| `ui_lang` | Idioma del menú F1, el launcher y el online (-1 = el de Windows) y de los textos y rótulos del propio juego: español, francés, italiano, alemán, catalán y gallego (en japonés y en partidas online los textos siguen en inglés) |
 | `refresh` | 1 = pasar pantallas de 144/165 Hz a 120 Hz mientras juegas |
 | `pads` | `auto`, `ps`, `xbox`, `switch` (iconos de los menús) |
 | `hires` / `dumptex` | Cargar texturas HD / volcar texturas del juego |
+| `texup` | Suavizar las texturas originales ampliándolas al cargarlas (0/1) |
 
 ## Estado
 
-Versión 0.5.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
+Versión 0.5.4: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
 Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en un *issue*.
 
 ## Cómo funciona
@@ -149,7 +152,7 @@ Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en u
 
 ## Licencia
 
-Desde la versión 0.5.0, [PolyForm Noncommercial 1.0.0](LICENSE): puedes usar, estudiar, modificar y compartir el código sin fines comerciales, conservando el aviso de autoría («TvC Stars, por ilesraider»). No se permite venderlo. Las versiones hasta la 0.4.3 se publicaron con licencia MIT y la conservan. Los componentes de terceros mantienen sus propias licencias.
+Desde la versión 0.5.0, [PolyForm Noncommercial 1.0.0](LICENSE): puedes usar, estudiar, modificar y compartir el código sin fines comerciales, conservando el aviso de autoría («TvC Stars, por ilesraider»). No se permite venderlo. Las versiones hasta la 0.4.3 se publicaron con licencia MIT y la conservan. Los componentes de terceros mantienen sus propias licencias. La letra de los menús es Russo One, de Jovanny Lemonad (SIL Open Font License 1.1, incluida en `runtime/russo_one.h`).
 
 ## Aviso legal
 

@@ -77,6 +77,15 @@ for fn in sorted(glob.glob(os.path.join(G,'rc_*.c'))):
             b=b.replace('c->r[3]=c->r[3]&c->r[0];','c->r[3]=c->r[3]&c->r[0];{unsigned rt_flag_get(unsigned,unsigned,unsigned);c->r[3]=rt_flag_get(%d,fl_,c->r[3]);}'%set_,1)
             assert 'rt_flag_get' in b,a_
             s=s[:m.start()]+b+s[m.end():]
+    kt='void f_8013809C(Ctx*c){g_lastfn=0x8013809Cu;'   # a message takes its text (r5): translated copy (runtime/trad.c)
+    if kt in s and 'rt_text' not in s:s=s.replace(kt,'uint32_t rt_text(uint32_t);\n'+kt+'c->r[5]=rt_text(c->r[5]);',1)
+    kt='void f_801372D4(Ctx*c){g_lastfn=0x801372D4u;'   # letter lookup of a font: widths of the accented letters
+    if kt in s and 'rt_glyph' not in s:s=s.replace(kt,'void rt_glyph(uint32_t,uint32_t);\n'+kt+'rt_glyph(c->r[3],c->r[4]);',1)
+    kt='void f_80152A7C(Ctx*c){g_lastfn=0x80152A7Cu;'   # unpack file (r3 name) to r4: accents are drawn into the font
+    if kt in s and 'rt_unpacked' not in s:s=s.replace(kt,'void f_80152A7C_body(Ctx*c);void rt_unpacked(uint32_t,uint32_t);\n'
+      +'void f_80152A7C(Ctx*c){uint32_t n_=c->r[3],d_=c->r[4];f_80152A7C_body(c);if(c->r[3])rt_unpacked(n_,d_);}\n'+kt.replace('f_80152A7C(','f_80152A7C_body('),1)
+    kt='void f_801A211C(Ctx*c){g_lastfn=0x801A211Cu;'   # line of the plain system letters (r3 text, cursor in memory): options, pause, training
+    if kt in s and 'rt_sys' not in s:s=s.replace(kt,'void f_801A211C_body(Ctx*c);void rt_sys(Ctx*c);\nvoid f_801A211C(Ctx*c){rt_sys(c);}\n'+kt.replace('f_801A211C(','f_801A211C_body(',1),1)
     k='void f_802D5714(Ctx*c){g_lastfn=0x802D5714u;'   # OSPanic(file,line,fmt,...): write it to the log
     if k in s and 'rt_panic_log' not in s:s=s.replace(k,k+'{extern void rt_panic_log(Ctx*);rt_panic_log(c);}',1)
     if s!=o:open(fn,'w').write(s);print('patched',os.path.basename(fn))

@@ -1,0 +1,1949 @@
+0008745aa13fa1f9	Alex\n{41}Ihr schießt auf einen Unbewaffneten? Ich\n wusste doch, dass ihr zwielichtig seid.{41}
+001c83cebd9678f4	Wow, so ein großer Hund! Ob er mich reiten lässt?
+00fa31fe7d013642	Schloss Aensland
+0101547ae3e01b4f	Für welches Ziel führst du deine Klinge?
+01210fc9d38094b7	Ken der Adler\n{41}Wir sind... die Wissenschafts-Ninja!{41}
+0135e8c333e0bd7c	Doronjo\n{41}Schreckschraube, du Göre!? Wer zur\n Dorombo-Bande will, muss zahlen!\n Boyacky, kassier die Gebühr!{41}
+01399be65fa7ac96	Du hast mich getäuscht. Ich hielt dich für einen\nbesseren Pegas, aber ein Mensch steuert dich.
+013b46194b18cba9	Deine Klinge ist so scharf, wie meine\nFaust stark ist. Wir sind gleichauf!
+013e5512bf17c3af	 \n \n{48}TATSUNOKO VS. CAPCOM{49}\nSpeicherdaten erstellen?
+014c7eb81a7e0b3c	Schütze zuerst die, die dir lieb sind.\nMit Willenskraft zählt Größe nicht!
+019c2dd5f1565d54	Was für eine Zeitverschwendung! Wer\nnicht kämpfen kann, bleibt daheim!
+01c5b63eab83155d	Noch ein Barbar, der nur Fäuste kennt!\nWarum treffe ich immer auf Robertos?
+01cd9ea96d6df249	Wow, du bist viel stärker, als du aussiehst!
+02027888895e2f33	Aua! Verdammt... Dass mich\nmal ein Held verprügelt...
+02715cad5fac8391	Tekkaman\n{41}Wer Böses tut, bekommt meinen Zorn\n zu spüren! Pegas, auf mein Zeichen!{41}
+029698b073dee1a7	Du tust, was gegen das Böse nötig\nist... Ich verstehe deine Bürde.
+02a7f981ac902a47	Coole Digitalkamera! Darf ich mal sehen?\nNein? Nur für die Arbeit? Wie öde...
+02de40943894392c	4. Farbe: {48}Tekkaman{49}
+02de7456a75a6aee	Bewegung vertreibt Wut und\nTrauer. Geht's dir jetzt besser?
+02f8dc8e1ac2314c	Es gibt eben solche und solche.\nDas gilt wohl auch für Helden.
+030034c570d28f42	 \n \nKein Zugriff auf den Wii-Systemspeicher.\nSiehe Wii-Bedienungsanleitung.
+038afcc4480a87ed	Du bist echt gruselig, weißt du\ndas? Ein zweites Date gibt's nicht!
+03ac0fe5fc626ec4	Hey, du! Es ist gefährlich, mit zwei\ngroßen Schwertern herumzulaufen!
+03c1824f61e6d56b	Sorry, ich muss los. Bis dann!
+03dbd41aabe618d9	Wow, dein Anzug ist super stabil und\nso schön! Gibt's den in meiner Größe?
+03eb0350aa870b63	Das Symbol {48}Rainball{49}\nist jetzt in den Spieleroptionen.
+0402d80b32611787	Du bist wirklich Fotograf!? Ich dachte,\ndu wärst ein Wrestler mit Showrolle.
+04118e6b56a84635	Strategen verzetteln sich in Details. Du\nhättest gleich direkt kommen sollen.
+0420cb6aed442672	{4701}{1}Yami\n{41}Grooooarrr...!{41}\n
+0433a8478436655a	Bist du der echte {4801}{1}? Ich dachte, du bist besser.
+043fbe3e28bb4dc1	Mit so einem Körper könntest du der nächste\nTekkaman werden... oder auch nicht.
+045c34df5d908113	Moment, du bist echt bei der Erdverteidigung!?\nIch dachte, das ist Cosplay!
+0488159aa24932df	Die 3. Farbe von {48}Hakushon 2{49}\ngibt es in der Figurenauswahl.
+04efd34d97957e24	{4801}{1}:Wählen {4801}{2}:OK {4801}{3}:Zurück
+04f234392db6e0aa	Frank\n{41}Kann man so sagen. Falls ich je ein Buch\n mit meinen besten Fotos mache, ist es drin.{41}
+053c5a92d715bb19	Noch nie kam mir ein fast\nUnbewaffneter so mächtig vor!
+054ce1800b8027ac	Ein prachtvoller Körper, ein Riesenschwert und\nSpinnweben... Kabuki ist spannend geworden!
+055cbca339fe652b	Wenn du nur Macht willst, kannst\ndu gleich zur Andro-Armee gehen!
+05687c2220ccd5a8	{6b9}:Blättern {6b8}:Kategorie {6ac}:Zurück
+05a57dab21a0017d	Geist-Bilstein\n{41}Töten-töten-töten-töten! Groooaar!{41}
+05ae010247c6bfee	...Du bist nur als Vogel verkleidet...\n...Darum bist du schwach...
+05f258e49af65255	Gib auf. Es ist sinnlos, gegen mich zu kämpfen.
+05f7cf48cec157e8	Yami\n{41}Groooaarrr!{41}
+0618b75a388140e2	Edle Worte, aber bei deiner Größe ist\ndas kein fairer Kampf. Das ist gemein!
+0640819b2a370f91	Ich habe versprochen, heil\nzurückzukommen! Ich verliere jetzt nicht!
+065f2cb765102373	So gelassen und schön! Wäre\nich doch nur halb so gut wie du!
+066e6a4d5e27bb3b	Hayato\n{41}Ich bin Hayato, Kopfgeldjäger. Der\n Kerl hat was mit uns beiden zu tun!{41}
+06de554a5caaf65f	Ken der Adler\n(Dein... dein Höschen... das kann jeder sehen...)
+0748256ffa76049a	Das Symbol {48}G-Emblem{49}\nist jetzt in den Spieleroptionen.
+0756f428cca3656f	Wir machen keine Straßenkämpfe. Unsere\nPflicht ist es, den Frieden zu wahren.
+07615193c1ce1e03	Du bist stark! Wirklich Journalist?\nZeig mal deinen Ausweis!
+07bac0accb8f8180	Kämpfe online gegen\nSpieler aus aller Welt.
+07c9055c41adf80d	So ein Temperament! Schlecht fürs\nKämpfen. Einen Tee zur Beruhigung?
+083aa6dea30dad17	Xavier\n{41}Mit ihren rechten Händen Xavier und Dave!{41}
+086d27afcc4a13c7	{4701}{3}Stimme hören
+086f2067a8d905dd	Genug langweiliges Gerede. Denk\nlieber an das, was dir guttut.
+088ce2cac3c80161	Boyacky und Tonzura\n{41}Jawohl! Hau ruck! Hau ruck! Hau ruck!{41}
+089ffa08465b826a	Chun-Li\n{41}Danke, Leute! Gemeinsam schaffen\n wir das! Bereit für die Schurken!?{41}
+08df19b49adccd74	Das Symbol {48}Fleischbrötchen{49}\nist jetzt in den Spieleroptionen.
+08edcf48f864894e	Das Symbol {48}Bandana{49}\nist jetzt in den Spieleroptionen.
+08fe3a7ab15afeec	Yatterman{3c}1\n{41}Wow! Alle sind total aufgedreht!\n Sag, wann es losgeht, Chun-Li!{41}
+091cfb0e7aaa5032	Im Weltraum hättest du vielleicht gewonnen.
+0941c032a0aac488	Galerie: {48}PTX-40A{49}
+094a1a0f79160c6b	Du greifst stur geradeaus an, leicht zu\nlesen. Aber Mumm hast du, immerhin.
+09569e486164986b	Wir sind gegen Riesenroboter ausgebildet. Ich\nwusste schon vorher, wie ich dich schlage.
+09889bb03a250ffa	Ich hoffe, du weißt wieder, warum du\nkämpfst. Danke mir, indem du weitergehst!
+09c79d8a854a09c8	Deine Kleidung ist linksrum! Was!? Das\nist ein Wendeanzug!? Was es alles gibt...
+09e65c8044cd3da3	Deine Seele gehört dem Bösen. Diesen Weg\nfürchten alle... Vielleicht ist er mein Schicksal...
+09f64f5aaba3faf7	Die 4. Farbe von {48}Tekkaman Blade{49}\ngibt es jetzt im Shop.
+0a39240053485eae	{48}Spezialillustration 3{49}\ngibt es jetzt im Shop.
+0a3be1280488b7e4	{6c0}{6bf}:Figur {6b9}:Blättern {6b8}:Kategorie {6ba}:OK {6bb}:Zurück
+0a4ea89e33b665f7	{6b9}:Blättern {6b8}:Kategorie {6bb}:Zurück
+0a52ae523101e29e	Die 4. Farbe von {48}Batsu{49}\ngibt es jetzt im Shop.
+0a5d74af54f9cf67	Das war schwer... Ohne Gan-chan\nfinde ich keinen Rhythmus.
+0adea1703bbcbc00	Yatterman{3c}1\n{41}Der Boden! Er reißt auf...!\n Oh nein! Ai-chaaaaan!{41}
+0aef88e650e76050	Oh, schon vorbei? Wie öde!\nKomm! Gleich noch mal!
+0b01936ad5d3b01e	Ich schieße auf alles, was vor\nmir steht. Ein Kampf ist kein Spiel.
+0b01d2cd4081cfac	Yatterman{3c}1\n{41}Och nö... Schon wieder die Dorombo-Bande...{41}
+0b65dddfaa4239fa	Entschuldige, {4801}{1}. Reichst du mir den Eimer?
+0b89da574210b0bc	Die 3. Farbe von {48}Alex{49}\ngibt es in der Figurenauswahl.
+0bfd45f19afa9892	{6b8}:Kategorie {6b6}:Zurück
+0c07c60038f39910	Starke Tritte für einen Menschen. Das\nwürde mich ein paar Teile kosten.
+0c2b1c1834e6637e	Die 3. Farbe von {48}PTX-40A{49}\ngibt es in der Figurenauswahl.
+0c4274fc8980516d	Galerie: {48}Hakushon 2{49}
+0c49acd3c2024fe3	Noch ein Sieg, Doronjo! Wir hören\ngar nicht mehr auf zu gewinnen!
+0c72c91296571158	Kämpfe weiter, bis deine\nEnergie aufgebraucht ist.
+0c86bc2be0bcc397	Du hast mich, Hurricane Polimar, verletzt!\nNicht schlecht... für einen Samurai-Dieb!
+0c98aaf496f9361a	Angreifen kannst du gut,\naber du hast keine Deckung.
+0ceb611f60277dc1	Wut steht dir nicht.
+0cf10ecaf3d18faf	Bleib liegen, Süße. Viel hab\nich von dir eh nicht erwartet.
+0cf96611f24c5959	Yatterman-2\n{41}Was haben wir vergessen...?{41}
+0d19f36abbfbe508	Sorry, ich glaube nicht an Okkultes.\nIch mag, was man abschießen kann.
+0d657186b008d8f8	Nicht schlecht, Jun. Behalt\ndiesen Biss auch im Einsatz.
+0d752617de0ee990	4. Farbe: {48}Ippatsuman{49}
+0d7af6819b2894fc	Du bist zäh. Zum Glück haben wir die ganze\nNacht, um deine Energie zu verbrauchen.
+0dc2a1d94165dc76	Sorry, in meinem Leben gibt's schon\ngenug verrückte ältere Frauen!
+0ddb17fff2c863c4	{4a01}{1}\n \n~Shadaloo-Basis~\n
+0e137ada09d8ce11	Hey, deine Knie müssen gewartet werden!\nSchlechtes Material kann Leben kosten!
+0eb54fa329505726	Ken der Adler\n{41}Ja, er redet zwar viel, aber er ist\n ein Held, und ein verdammt guter!{41}
+0ec4fa1ba56eab17	3. Farbe: {48}Doronjo{49}
+0ec785b5d8bc7c66	Du gibst Vollgas! Das mag ich! So macht man das!
+0ec89ebcec7ace81	{4a01}{1}\n{4701}{1} \n{32}Rumpel, rumpel!{32}\n
+0ed11aedf3f7fd51	Ich bin Freelancer, Mann: zu allem bereit.\nStrahlen und Raketen schrecken mich nicht.
+0edcebc8be39a5ba	Casshan\n{41}Ein komischer Kauz. Vielleicht...\n sehen wir ihn ja wieder?{41}
+0f36f8f2335c73d6	So eine Rüstung habe ich noch nie gesehen.\nDr. Nambu bekommt ein Stück davon.
+0f513229487b52ec	Du erinnerst mich wirklich an meinen Bruder...
+0f6377803b5d2207	Ich hab Spezialwaffen für fast alles.\nDas macht Kämpfe spannend, oder?
+0f7ad5fe3c81a947	Galerie: {48}Frank West{49}
+0f86da7cf9af3a0f	Die 4. Farbe von {48}Frank West{49}\ngibt es jetzt im Shop.
+0fca6e871aebb429	Karas\n(... Yami hat die Grenzen der\n Dimensionen gelöscht... Auch die\n Barriere um die Stadt ist fort...)
+10147d54bba54ffe	{6b5}:Start {6b6}:Zurück
+103fa213f4c9b83e	3. Farbe: {48}Jun der Schwan{49}
+104a3ca9143e04ce	Jun der Schwan\n{41}Endlich haben wir es geschafft... Galactors\n Armeen bedrohen diese Welt nie wieder.{41}
+1051cfb25e39cf2d	Das Symbol {48}Yo-Yo{49}\nist jetzt in den Spieleroptionen.
+106c755a769e3159	MegaMan\n{41}Roll wird sich über so ein\n wertvolles Stück riesig freuen!{41}
+1073f86203bfa049	 \n \nDer Wii-Systemspeicher ist beschädigt.\nSiehe Wii-Bedienungsanleitung.
+107c8eca2d8fb408	Fiona\n{41}Aaaah!{41}
+1097fe6f3590f5fa	Du siehst so traurig aus... Warum kämpfst du?
+10d57e7a39f68c16	Bei dem Niveau würd ich dir nicht mal meine\nSchule anvertrauen, geschweige denn die Erde...
+10e7c6f32dad21dc	Andere Controller sind nicht nutzbar,\nsolange ein GameCube Controller\nan Buchse 1 angeschlossen ist.
+10f6977bc9f53166	Rückzug!? Niemals! Wenn ich aufgebe,\nschnappt mir einer die Story weg!
+110258944803d1c9	4. Farbe: {48}Frank West{49}
+110376892746cebd	{48}Joe der Kondor{49} ist jetzt spielbar.
+11149a77235cae64	Leidenschaft und Pflichtgefühl, beeindruckend.\nRuh dich aus, ich schütze die Menschheit.
+112c6d007645562e	Batsu\n{41}Du solltest mir Schläge zeigen, nicht mich\n den Wasserfall runterwerfen! Du bist mies!{41}
+114779769e933861	Sekobichi\n{41}Und die Vielversprechendsten\n sind wir! Atasha, Dowalski und\n Sekobichi, das böse Elite-Trio!{41}
+11513d54c6f2f7a0	Das ist deine Arbeitskleidung? Du Arme. Ich\ndachte, du hast einen komischen Geschmack.
+1169c1d09369fbf2	{4a01}{1}\n{4701}{1} \n{32}Rumpel, rumpel! Krach!{32}\n
+11702bc9d45bdfb7	Intro-Video 2
+11c297a6c35486c9	Mit so schwachen Angriffen willst du\nTekkaman Blade verletzen? Eine Beleidigung.
+11dd76bf02cd69ef	??\n{41}Grr... Hey! Alles okay!?{41}
+11e5109e15693c02	Warum denken junge Leute nur an\nGerechtigkeit? Mir wird schlecht!
+11ee101c917f09b7	Nein
+11f12c71f7852fa9	Das Ende von {48}Gold Lightan{49}\nist jetzt in der Galerie.
+1203aa1e236def31	??\n{41}...Du... ...meine größte Erfindung...\n ...Du... ...alles, was ich habe...{41}
+120f5edae0c42b4c	Wunderbar, {4801}{1}, einfach wunderbar! Ich\nbin beeindruckt. Einfach genial. ♥
+123d358b316f38ed	Viewtiful Joe\n{41}Meint ihr... wir sollten mitmachen?{41}
+129d239e621a3430	Übrigens, {4801}{1}, du wärst ein guter Rekrut.\nKämpfst du mit uns gegen das Böse?
+12b79d0fb80155c0	{6c0}{6bf}:Figur {6b9}:Blättern {6b8}:Kategorie {6bd}:3D-Modell {6bb}:Zurück
+12f2f209b6017f49	Wer seine Waffe beherrscht, holt mehr\nheraus. Aber dieser Besen ist bei dir tödlich.
+130e904d5fd8f1b0	Spielhallenpersonal\n{41}Tut mir leid, die Regeln sagen: Wer\n verliert, macht Platz für den Nächsten.{41}
+1340938f426688df	Die 4. Farbe von {48}Yatterman-1{49}\ngibt es jetzt im Shop.
+135aee60d8671016	Akane\n{41}Diese Löcher sehen alle gleich\n aus... Was tun wir, Soki?{41}
+137a32568bd97f2d	Das Ende von {48}Ken der Adler{49}\nist jetzt in der Galerie.
+137e2d7647da3c0a	Die 4. Farbe von {48}Joe der Kondor{49}\ngibt es in der Figurenauswahl.
+1385e66ecb0efc8a	Zero\n{41}Und wir kommen wohl gerade rechtzeitig.{41}
+13865e28b2db1b5b	Schön, wenn Freunde einem helfen.\nMeine können auch kämpfen!
+13e42a7f43974d36	Ich bin wohl nicht dein erster\nRiese. Das war ein harter Kampf.
+13ebfa0b89aefd98	Ob Abwehr oder Angriff, ich\ngebe alles! Das ist Yatterman!
+143c71e46d5fd921	Mist, mein ganzes Kleid ist\nschmutzig! Das gibt's doch nicht!
+143ced862cac878d	Sorry, ich muss prüfen, ob diese\nKamera für Böses benutzt wird!
+148a7edfc2d70889	Die Weltraumritter? Unglaublich, es gibt\nnoch Organisationen, die ich nicht kenne...
+14b81af16f1c64be	Du kämpfst miserabel, und deine\nzwei Handlanger sind Feiglinge!
+14cff61217c6939f	Schneepirat 2\n{41}Das war's für uns. Aus und vorbei, Mann!{41}
+14e5f7d85dfa98a2	Viewtiful Joe\n{41}Neiiiiiiiiiiin!{41} 
+14e9dfe6324de0ce	Arthur\n{41}Ha ha ha! Du gefällst mir! Ist Guinevere\n gerettet, helfe ich dir gern beim Dämonentöten!{41}
+14ffcbb1d914ffd5	Hör auf herumzuspringen. Wenn\ndu kämpfen willst, dann direkt!
+155ede6bb9263985	Die 3. Farbe von {48}Yatterman-1{49}\ngibt es in der Figurenauswahl.
+15918d756b92fadd	Dir fehlt Kraft... Etwas Training täte\ndir gut... Ach, kämpf, wie du willst.
+1599c178b77a35dd	{6b8}:Wählen {6b5}:OK
+15a40a0b228cc1c9	Zivilist\n{41}Aaaah! Die Soldaten von Galactor!{41}
+15b71ee81d446c51	Kraft und Mobilität sind beachtlich.\n...Was Dr. Nambu wohl sagen würde?
+15cac81e2fde96f4	3. Farbe: {48}Joe der Kondor{49}
+15cb499cb6f6dafa	Die 4. Farbe von {48}Karas{49}\ngibt es jetzt im Shop.
+15d37d726ffbef70	Du bist seltsam... Warum fällt es dir so\nschwer, mit Freunden auszukommen?
+1600471434dd6bb0	Du bist also ein... Wissenschafts...\nNinja? Na ja. Klingt nach Billigcomic.
+1608271c8f8ba4d8	GALERIE
+16330d8d87809e08	Tonzura\n{41}Ihr könnt hier nicht aufkreuzen und\n die bessere Version von uns spielen!{41}
+164883662a19550e	Die 4. Farbe von {48}Gold Lightan{49}\ngibt es in der Figurenauswahl.
+165e6c9e14d3e3dc	Zero\n{41}Bereit, uns anzuführen?{41}
+1686938c3ac01583	Dein Körper ist fast unverwundbar, aber die\nGelenke sind schwach. Da hab ich hingezielt.
+169be0cfb07ec7ed	Die Galerie von {48}Tekkaman Blade{49}\ngibt es jetzt im Shop.
+16b9ef6aedf45825	Ich mag Glitzer, aber du bist zu auffällig.\nSchlichter Schmuck ist mir lieber.
+16c52a76daca4560	Bravo, Yatterman. Du bist jünger als\nich und kämpfst schon für das Gute!
+1723c954c7bbe62b	Dein schwerer Anzug taugt nichts gegen meinen!\nUnd mit Blei wolltest du mich schlagen? Echt!
+1777abd39ecd6fc8	Wähle eine Illustration.
+1798bb14318cd7c7	Menschen und Roboter... in Frieden?\nNichts dagegen, aber ich bezweifle es.
+17dffd75014958d9	4. Farbe: {48}Yatterman-1{49}
+17ff883d4b6002fc	Große Roboter bin ich gewohnt.\nIch kenne ihre toten Winkel!
+1800f30aa8dd3017	Das Symbol {48}Gatling-Kanone{49}\nist jetzt in den Spieleroptionen.
+1804ef4701da2b09	Die Rüstung ist voller\nSpielereien! Gibst du mir eine ab?
+182388dc80cbaedc	Meine Technik ist der Gipfel des menschlichen\nKönnens! Eine Pistole hält mich nicht auf!
+1882ec3909215148	Deine Gelenke sind rostig und\nschmutzig. Soll ich sie putzen?
+18dfd091a920e7cc	{4a01}{1}\n \n{32}Klack, klack! Zip! Bup! Biep!{32}\n
+1904c113bad8986c	... Deine Art zu kämpfen... ...\nschadet der Stadt zu sehr...!
+190eb3a101dc8aae	{48}Intro-Video 2{49}
+1927c5064203ec62	Frontal anzugreifen ist nicht\nfalsch, aber leicht zu kontern.
+19357f4f66724c19	Brad\n{41}Meint ihr das Foto von der Halloween-Party?\n Die Kostüme sind echt cool.{41}
+194c80000e7c9768	Was machen Wissenschafts-Ninja\nso? Den ganzen Tag Helme polieren?
+195164431d5fb62b	4. Farbe: {48}Doronjo{49}
+197d1d1ec83e042c	Doronjo\n{41}Gut gemacht, Boyacky! Auf dich ist\n Verlass! Und du warst auch brav, Tonzura!{41}
+19e9287a65380eca	Galactor-Soldat\n{41}Schreit, so viel ihr wollt! Niemand\n hilft euch! Niemand hält uns auf!\n Galactor beherrscht die... Gyaaah!!?{41}
+1a07d811a96c362c	Meine Rüstung hält, wenn ich\nVolltreffer meide. Ich gebe nie auf!
+1a157b076d661216	Ich habe Leben und Tod überwunden für diesen\nunzerstörbaren Körper. Du verletzt mich nie!
+1a82fad97a47aad7	Die 3. Farbe von {48}Polimar{49}\ngibt es jetzt im Shop.
+1a96eaa283cc874d	...Hey, versprochen ist versprochen! Ich\ndarf in den Roboter! Und ich will ein Foto!
+1b45b28e862a765f	Du kämpfst mit Ehre und Ausdauer.\nHoffentlich sehen wir uns als Freunde wieder.
+1b98280c29f6167f	Du hast mir Angst gemacht, aber böse\nbist du wohl nicht... Tut mir leid...
+1b9ad6b7ee7e242d	Oh... So kaputt wollte ich dich nicht\nmachen. Ich repariere dich ruckzuck!
+1bb568c5ecd6b9f6	Steck das Schwert weg. Ich\nwill deiner Stadt nichts Böses.
+1bc95c76599dab1e	Besondere Infos zu {48}Ippatsuman{49}\nin der Figurengalerie.
+1bda8e95684d5056	Oooh... ♥ Je mehr ich dich sehe, desto besser\ngefällst du mir. Wie grausam, dich zu bekämpfen!
+1c223d266139d145	Du hast mich gezwungen, dich zu\nzerquetschen. Lass es dir eine\nLehre sein: Verlass den bösen Weg.
+1c22a94a57a79212	Mehr kannst du nicht, {4801}{1}? Ich gehe\nallein. Wirf dein Leben nicht weg.
+1c34928fceef660e	Soki\n{41}Ja, ich freue mich auch, Ohatsu. Tenkai,\n findest du den Weg nach Hause?{41}
+1c40d81fb8296678	Die 4. Farbe von {48}Morrigan{49}\ngibt es jetzt im Shop.
+1c4cdf3548310e8c	Versuch nicht, meine Angriffe nachzumachen.\nDein zarter Körper hält das nicht aus.
+1c541e06093bac71	Galerie: {48}Galactor-Basis{49}
+1c71a2d1383d5067	Tekkaman Blade\n{41}Ich laufe nicht weg... Wer die\n Menschheit bedroht, ist mein Feind!{41}
+1c9412161418c22c	Ich bin Casshan der Neoroider! Du bist gewarnt!
+1ca424f80d84adc5	Schöne Haare für einen Roboter...\nWelches Shampoo nimmst du?
+1cb6228b070bf888	NINTENDO Wi-Fi CONNECTION
+1cc88cd53f1c7237	Danke für den Kampf, Lightan! Six\nMajin würde deine Moves gern lernen!
+1d4dc2b2e20db964	Hey, hey, hey! Fuchtel nicht mit dem\nRiesending herum! Wenn was kaputtgeht!
+1d5eef37a82fc88c	Japans Spezialeinheit lässt dieses Mädchen\ndas Land verteidigen? Was denken die sich?
+1dbc4e5803164edf	{67f}:Zurück
+1dfe4094be030bcd	Hayato\n{41}Ich kümmere mich um ihn! Wenn\n du laufen kannst, verschwinde!{41}
+1e19230e4262f7e4	Die 3. Farbe von {48}Roll{49}\ngibt es in der Figurenauswahl.
+1e1dac2fcdab3e75	Ich sagte doch, dass ich mich nicht\nzurückhalte. Und jetzt verschwinde!
+1e25d863b2f39ef2	Besondere Infos zu {48}Ryu{49}\nin der Figurengalerie.
+1e2e266ccd7ecb5e	{6af}{6b0}:Figur {6b8}:Kategorie {6b5}:Ansehen {6b6}:Zurück
+1e53a87699d3808f	Das Symbol {48}Z-Saber{49}\nist jetzt in den Spieleroptionen.
+1e8d274896a53d42	Packungsmotiv
+1e9f0c67d8c202d5	Glaubst du, Mumm allein reicht zum\nSieg? Komm auf den Boden zurück.
+1eb2ca1a40c582ac	 \n \n \nWii-Speicher wird geprüft...
+1ee89c38149b8503	Deine Rüstung zerdrücke ich wie\neine Traube! Darum hast du verloren!
+1f2fd86b710c2bc6	Sieh dir {48}Daigo-Tempel (Kirschblüte){49}\nin der Stage-Galerie an.
+1f3be1ba040c4648	Ken der Adler\n{41}Na ja... Es ist... äh... weißt du...{41}
+1f6518d2cb10558e	{41}Wir sind fünf Krieger, die wie einer\n handeln. Schnell wie der unsichtbare Wind!{41}
+1f8a1178873c29b8	4. Farbe: {48}Roll{49}
+1ff00d3d883c3309	Sorry, ich war in voller Größe. Nächstes\nMal schrumpfe ich. Ist das okay?
+201bd538c99e7eda	Die 3. Farbe von {48}MegaMan Volnutt{49}\ngibt es jetzt im Shop.
+201ca21aa3db2af4	Komm mal nach Rainbow Village! Dort\nwollen dich viele tolle Leute kennenlernen!
+202988702ac258dd	Vielseitig für einen Roboter. Aber der\nLook ist altmodisch. Werd doch ein Tier...
+206bd5509e19c5bc	{41}Jaaaa!{41}
+20b69fd00dcf956c	Santana\n{41}Na, was sagst du? Die besten Mechas sind\n bei diesem Super-Roboter-Turnier dabei.{41}
+20c55f5fb765937a	Saki\n{41}Ich verstehe euch, aber an freien Tagen\n trage ich weder Rüstung noch Waffen!{41}
+212d93f8a91cc1c1	Das Ende von {48}Joe der Kondor{49}\nist jetzt in der Galerie.
+21653724c3e95012	Ryu\n{41}...{41}
+216aaec96ecfce3d	Mit dem Kimono kannst du\nfliegen? Felsen brechen? Klingen\nablenken!? Das ist nicht gerecht.
+21a903dab2c167f0	ICH HABE... GESIEGT! Aua!\nMir zittern noch die Hände!
+21d2d64532db9663	Junge, Junge... Du warst überall!\nDa musste wohl Stress raus.
+21f0cf7f5055ce96	Galerie: {48}{4c02}{37}{46}Frachtraum des Orbitalrings{4c02}{41}{46}{49}
+22196b39c06cdee1	Die 3. Farbe von {48}Casshan{49}\ngibt es jetzt im Shop.
+2236befdbf272e08	Ich gehe immer mit gutem Beispiel voran,\nalso muss ich jeden Kampf gewinnen.
+229b17b86046d237	Mit dem Schwert bist du stark, aber\ngegen den Orkan-Stil ist das nichts!
+229c836a3d3ceb16	Komm, Friender! Unser wahrer Feind wartet!
+22b7c411640feeec	Shadaloo-Soldat A\n{41}Block A, alles ruhig.{41}
+22c887dd29d8d402	Boyacky\n{41}Ha! Und wir haben euren Spott\n satt! Ihr bezahlt für jeden Unfug!{41}
+236f4367f472e907	Tekkamans wahre Kraft braucht Ruhe. Bewundere\nauch im Kampf die Schönheit des Universums.
+237c24b5d90cfb57	Keine Gruppe, kein Emblem. Ein\nHightech-Krieger wie mein Team und ich...
+23c38d2b9eb95341	Zurückhaltung ist ungesund. Wenn ich\nstillhalte, schlägst du dann richtig zu?
+23c7776e2161f823	Die 4. Farbe von {48}Polimar{49}\ngibt es jetzt im Shop.
+23e45f0afbc66555	Du kannst die Zeit bremsen und beschleunigen!?\nDamit wären meine Fotos noch besser!
+23f4defd474e94ba	Steh auf und kämpf! Du hast\nnoch Kraft! Das sehe ich!
+240cdd524cee8a78	{48}Spezialillustration 5{49}\ngibt es jetzt im Shop.
+24651ea2356bf9c4	Was, du kennst Hurricane Polimar nicht!? Ich\nbin der Beschützer von Washinkyo! Wie blöd!
+24d862a305a7ab1c	Galerie: {48}Gesellschaft (Sturm){49}
+2506ff0d130d4599	Ja
+2521a312f843437d	Du hast mich überrascht. Ich dachte\nnicht, dass jemand mithalten kann.
+256005e96759e0f8	OPTIONEN
+25912166d01ab69f	Rüstung und große Kanone, du hast's\ngut. Ich frage Dr. Light auch danach!
+259adaef390a7152	So starke Agenten hat Interpol? Wir dürfen\ndas Training nicht vernachlässigen!
+25ac095bce418fee	Erzähl deinen Vorgesetzten nichts von\nmir. Wüsste es die Welt, gäbe es Panik.
+25dee70c66a29f2c	Washinkyo? War von dort jemand\nbeim Internationalen Weltraumgipfel?\nWarst du dort Wache?
+2667167e9052d2b8	3. Farbe: {48}Karas{49}
+267c00b275a853ff	Schön, so viel Gerechtigkeitssinn zu\nsehen. Die Jugend leistet ihren Beitrag!
+2687e7602d75a844	So ein öder Kampf, dass ich\nbeim Parieren gähnen musste.
+269273ce07f725c9	Beeindruckend... Aber ich bin nicht\numsonst Hunter der Klasse SA.
+26b49395c4e71d65	Hauzer\n{41}GROOOAAAAAAAAARRR!{41}
+26d84ddd4e93d85d	Prinzessin Devilotte\n{41}Wir sind das wahre böse Trio! Das\n Gute siegt am Ende der Folge nicht\n mehr! Ich werde Königin der Welt!{41}
+271d84a71ab835e2	Raizo\n{41}Du bist nicht mehr Batsu, du bist\n Burning Batsu! Kämpf weiter mit\n Kraft und Gerechtigkeitssinn!{41}
+274da913f84bc906	Wozu ein Objektiv? Komm, ich zeige\ndir, was kein Foto einfangen kann.
+275f95bc34974f65	{6b9}:Wählen {6b5}:Ansehen {6b6}:Zurück
+27779cc164ed9314	{4801}{1} gibt mir Deckung. Zeigen wir unsere wahre Kraft!
+27848ad93e23f3a2	Der Beweis: Die Polizei ist machtlos\ngegen die Dorombo-Bande!
+278be1b67ab6194c	{6b9}:Wählen {6ba}:OK {6bb}:Stopp
+27991852587e6ff7	Gegen Schwerter hab ich schon gekämpft.\nDeine Samurai-Nummer macht mir keine Angst.
+27af1d4834db1e28	Vector\n{41}AUFTRAG: BADEWANNE PUTZEN, ERLEDIGT.\n SCHMUTZ VOLLSTÄNDIG ENTFERNT{41}
+27bca654d1a7862c	Weißt du überhaupt, warum du kämpfst?\nOhne Training schlägst du mich nicht.
+27ca2fe97988d40d	4. Farbe: {48}Polimar{49}
+27ccec0df6b8a232	Was für ein schneller Roboter! Selbst mit\nmeinem Objektiv warst du schwer einzufangen.
+2832a047b13e6323	{6b5}:Start
+285ff14a1fd197aa	Leihst du mir dein Schwert? Mein\nRücken juckt und ich komme nicht ran!
+28664369442a9792	Ist es nicht traurig, allein zu kämpfen?\nIch würde auch gern... Äh... Vergiss es!
+28b83c0048068924	Weißt du überhaupt, warum\ndu dein Schwert ziehst?
+29225c1d3c317a3e	Du bist so stark, wie ein Mensch sein kann.\nGegen einen Neoroider reicht das nicht.
+2928e54f68b507ad	Habt ihr einen Platz frei, ruft mich! Eule,\nSchwalbe oder Kondor, ich mach alles!
+294c7767865633b2	Dein Tekset ist Menschenwerk. Nicht\nschlecht, aber gegen die Radam nutzlos.
+29902f2a5ca33ba9	 \n \nFehler beim Zugriff auf den Wii-Speicher.\nSiehe Wii-Bedienungsanleitung.
+29aa4feafa43fa91	Wie befreiend, allen Glauben zu verlieren. Wie\nHaut, die man Schicht für Schicht ablegt.
+29adf26b1199b9f9	Aah! Mein Gewehr ist kaputt!? Ist es\nbis zum nächsten Kampf repariert...?
+29af6117fb05421d	Unentschieden
+29c625bf451cbbba	Roll\n{41}Wir sind deine neuen Weltraumritter!\n Wir halten dir den Rücken frei!{41}
+29d15c8a4252b1cf	Tempo und Kraft hast du, Mann,\naber dir fehlt die Disziplin!
+29d7c9387882d8cb	Willst du dich nicht hinlegen und schlafen?\nDeine endlosen Reisen machen sicher müde.
+29dc9229464edc15	Ich weiß, du träumst vom Frieden,\naber dafür musst du mehr trainieren.
+2a386f7ab1868a0b	Das wird eine Riesenreportage.\nUnd das verdanke ich dir, {4801}{1}.
+2a3c4a8a7c28a7bf	So entschlossen und sicher! Dir würde\nich ohne Zögern in den Kampf folgen!
+2a4e1224540481d8	Ich sehe den Frust in deinen Augen. Ich\nerschaudere. Sieh mich weiter so zornig an...
+2a7e49cd9325a337	Mit dir hab ich vor keinem Angst! Los, {4801}{1}!
+2aa031026f8932c2	Bist du einer von uns? Was\nmachst du auf diesem Planeten?
+2aa71254f7907b17	Besondere Infos zu {48}Frank West{49}\nin der Figurengalerie.
+2aa745b80ffbf5a4	 \nSpeichern?
+2aa8bb47096817da	Alex\n{41}Komisch. Ich bin gar nicht mehr müde. Ich\n zeig euch, was mein {41}Talent{41} so kann.{41}
+2ac200390470a3b8	Ein spektakulärer Kampf! Bis zum nächsten\nMal, wenn du richtig kämpfen kannst!
+2ad4923cdbb0fa77	{4c02}{3c}%Illustrationen von Ippei Kuri (Tatsunoko Production)
+2adbc868f3b0f80f	Besonnen und mit Heldenausstrahlung.\nDu wirst noch besser kämpfen!
+2af0757f608562c5	Saki\n{41}Danke, Leute! Das bedeutet mir viel!{41}
+2af332db9bf1251f	Nehmt euch in Acht! Ippatsuman und\n{4801}{1} ruhen erst, wenn die Welt gerettet ist!
+2b8c6eebaa4a537c	{4a01}{1}\n \n{32}Wusch!{32}\n
+2bd317eaaa0a3167	{41}Hast du das gesehen?{41}
+2bf0f5a154280a95	Frank\n{41}Hmm... Mm... Okay, ich hab's. Wenn wir\n hier rauskommen, rahme ich es ein.{41}
+2c0a0865a772b6b0	??\n{41}...Zero... ...Zero...{41}
+2c0fe86ba93b5b16	Die 3. Farbe von {48}Tekkaman{49}\ngibt es jetzt im Shop.
+2c32163de5c0bf0c	Raizo\n{41}Was regst du dich auf!? So einen\n Angriff hättest du wegstecken müssen!\n Du willst doch immer trainieren!{41}
+2c39b1747b6b1e53	Je größer sie sind, desto tiefer\nfallen sie! Und jetzt aus dem Weg!
+2c4f279c15c8bf9e	Du hast nicht etwa mit Shadaloo zu\ntun? Irgendwas stimmt da nicht...
+2c57979964fa392d	2P SIEGT!!
+2c7a0c2cb9aac354	3. Farbe: {48}Ken der Adler{49}
+2ce36798a1901fa4	Du hast nicht mal gesehen, wie meine Fäuste\ndie Luft zerteilen! Das ist der Orkan-Stil!
+2cf783b9d9842686	Schneepirat 2\n{41}Wer bist... Moment! Du bist\n ja nicht mal bewaffnet!{41}
+2d5527292e08c214	{48}Tekkaman Blade{49} ist jetzt spielbar.
+2d71647718ee3fb6	Besondere Infos zu {48}Roll{49}\nin der Figurengalerie.
+2d9fddbdab5f59e9	Deine Kleidung ist ganz\nzerrissen. Soll ich sie nähen?
+2db38f6fdecb1c3c	Sokkyu Go\n{41}Ich habe mich zu sehr auf den Anzug\n verlassen und meinen Körper\n vernachlässigt. Das muss sich ändern!{41}
+2dc9a7429ef661c1	Sieh dir {48}Spezialillustration 2{49}\nin der Illustrationsgalerie an.
+2dfaf7a09e7b3835	D-D-Du bist Tekkaman!? Echt!? Super!\nIch seh jede Wiederholung von dir!
+2e2f5672485c4993	Niemand hält mich auf, bis\ndie Radam vernichtet sind!
+2e4217d64c2b2890	3. Farbe: {48}Zero{49}
+2e5b67967ed18594	Daigo-Tempel (Mondlicht)
+2e6bb61c38641524	\nDie Datei von {48}TATSUNOKO VS. CAPCOM{49}\nist beschädigt und nicht nutzbar.
+2e733edababd3f2f	Doronjo\n{41}Ja! Endlich! Ohne Yatterman sind wir die\n Weltmeister von Tatsunoko-Capcom!{41}
+2e9b59065efc5a15	Aua... Du bist ein echter Kämpfer. Danke\nfür die Lektion und die Fotos, bis dann!
+2ef560e69c81adcc	Auch Stehlen zeigt Liebe. Ziel\nauf mein Herz und drück ab.
+2ef71b5e152ffda3	Frauen wie du machen mich verlegen.\nSuch dir jemand weniger Tugendhaften.
+2efd595655f6651c	Arche von Yamato
+2f2580ee6078e2f5	Egal welche Waffen du nutzt,\ndie Tek-Lanze besiegt dich!
+2f31628f66853911	3. Farbe: {48}Polimar{49}
+2f5846c3316d27ea	Du erinnerst mich an eine Freundin...\nIhr solltet nicht so wild sein.
+2fbacf0c96b7c6f7	Joji Minami\n{41}Ich bin gerade erst zurück und\n muss schon wieder los? Tut mir leid,\n Pegas, die Reparatur muss warten.{41}
+2fd01368101405c8	Joe! Befehl ist Befehl! Keine\nVogelrakete ohne meine Erlaubnis!
+2ffd12d7407d0250	Kämpfe gegen Freunde\nund zeige, was du kannst.
+300b185cdb4180e5	Für jeden Angriff eine Waffe?\nPfff... Mir reicht mein Kendamagic.
+3024496bc6994491	Das Symbol {48}Zan-Emblem{49}\nist jetzt in den Spieleroptionen.
+302f56112ad34d39	{6b9}:Wählen {6b5}:Kaufen {6b6}:Zurück
+3050d8fe10c715cb	Tekkaman Blade\n{41}Wir müssen dieses Monster stoppen, wenn\n wir die Völker des Universums retten wollen!{41}
+3072b3358ee22bd8	Ein süßer Roboter und auch noch\nDienstmädchen? Übertreiben wir's nicht.
+30828caa32e586d3	Gutes Training! Nichts für ungut, aber für\neinen alten Psycho-Roboter kämpfst du gut.
+30aeaba1b0d8ad02	Besondere Infos zu {48}Viewtiful Joe{49}\nin der Figurengalerie.
+30f8be537110799a	Hauzer\n{41}GRAAAAARGH!{41}
+30ff46fb46e4c9b2	... Du bist nicht der Karas von hier... ...\nDas ist meine Stadt... Geh in deine...
+310c9b3516a732fd	{6b9}:Wählen {6ab}:OK {6ac}:Zurück
+31486ee9d5616e55	{6af}{6b0}:Stage {6b5}:OK {6b6}:Zurück
+316016567c3376e3	Das Symbol {48}Yatterman-Emblem 2{49}\nist jetzt in den Spieleroptionen.
+3163aa7e7f702a30	Hakushon 2
+31a5006912519ea5	{6ab}:Start
+3225c49946cac09a	Die 3. Farbe von {48}Ippatsuman{49}\ngibt es jetzt im Shop.
+328c293a33c905f7	{4a01}{1}\n \n{32}Biep, biep!{32}\n
+329e5c432da7cec5	Ken der Adler? Eher Ken der Spatz!
+32b77a958f24d9c3	Schluss mit Superheld spielen.\nGeh heim, bevor du dir wehtust.
+33add1b104005135	Die 3. Farbe von {48}Frank West{49}\ngibt es in der Figurenauswahl.
+33e64fe541fbaa57	Wahre Freundschaft entsteht aus der Asche\ndes Kampfes. Es gibt keinen größeren Schatz!
+34120142c2e9b67a	{6b9}:Wählen {6b5}:OK {6b6}:Stopp
+34353c5b4e56aefe	Schachmatt. Dir bleiben keine Züge mehr.
+344286f6c1e51f16	Verloooren! Verloooren! Hey, nicht sauer\nsein! Lass es an deinen Aliens aus!
+3457a9d6fa5edb0d	Das Symbol {48}VS.-Emblem{49}\nist jetzt in den Spieleroptionen.
+3485206799432d28	Hi hi! Ich glaube, du fängst an, mir zu gefallen.
+34d34ad8b39f5e16	Sosehr ich es versuche, einen Schwätzer\nwie dich kann ich nicht hassen...
+34fe0f43c8cd1ff6	Egal, wer du bist. Kämpf auf deine Art für das Gute!
+3547407c56a5a2c1	...Dein Platz ist nicht im Kampf... ...Geh...
+35cb42e73733ab11	{4a01}{1}\n \n{4701}{1}{32}Rumpel, rumpel!{32}\n
+35e1fce98d18c3e2	{48}Spezialillustration 5{49}
+366374eb11747f64	{6c0}{6bf}:Figur {6b8}:Kategorie {6ba}:Ansehen {6bb}:Zurück
+3690fcfc29461537	Hmm, Familie Bonne war schwieriger als ihr...
+3691b40f66ed7ee7	Du willst die Ausgrabung fotografieren?\nEtwa im Schlaf auf dem Boden?
+369605a831f41335	Puh! Der Kampf war so\nschnell. Ich war außer Atem!
+36ed47837a580f75	Äh... Ich sag es ungern, aber\nKämpfen ist nicht deine Stärke.
+36eeee542bb8d2ba	Ihr drei seht aus wie Zeichentrickschurken.\nWas? Nein, das war kein Kompliment!
+3729c58b5d54cd0f	Artikel nicht kaufen.
+375105a9ea2e9b8b	Moment... Das ist kein Kostüm? Das\nsieht nach biologischen Teilen aus!
+37634c7d02f59784	Ja... Du bist stark... Für einen Amateur.\nGegen einen Profi reicht das nicht.
+3772390710e48dfb	Sieh dir {48}Intro-Video 2{49}\nin der Galerie an.
+37754129acb17186	Die 4. Farbe von {48}Joe der Kondor{49}\ngibt es jetzt im Shop.
+37ba8347b5732576	Kinder mit Maschinengewehren\nund Bohrern, wie Profis. Wahnsinn!
+37efcc65e16e3a85	Pegas\n{41}...{41}
+38288a1fb1ec4e66	Meine Rüstung hat gerade so\ngehalten! Ich muss Roll danken.
+3835c4b121d2c711	Joji Minami\n{41}Tekset!{41}
+3835ee18cf57da3f	Mein Körper ist fast unverwundbar.\nDu hast mich nicht mal gekratzt.
+3853fe2ce656c083	Etwas an dir ist... seltsam.
+387b936cd47e2816	Das Symbol {48}CAPCOM-Logo{49}\nist jetzt in den Spieleroptionen.
+3899c6b8d1dc0235	{48}EXTRASPIEL{49} ist jetzt\nim Hauptmenü.
+38b12ea9c8ce2120	So viel Überzeugung und Kraft habe ich\nnoch nie erlebt! Solche Gegner sind selten!
+38dcdec62f384dfa	Verdammt, so 'ne Waffe hab\nich in Brooklyn nie gesehen!
+38f1875d49865ce7	♥ Meine Güte! Was für ein hübscher Junge! ♥\nHoffentlich kämpfst du mal an meiner Seite.
+390082fdfbd593b5	3. Farbe: {48}Chun-Li{49}
+3906099739e1fcc3	Tekkaman Blade\n{41}Heh... Egal, was du bist, ich mach dich fertig...!{41}
+3921ad0af7af3d64	Santana\n{41}Hey! Sorry, wollte dich nicht erschrecken!\n Nenn mich Santana. Lust auf ein Turnier?{41}
+3956902d22184f4c	Und das Original gewinnt! Sorry,\nNachmacher haben bei mir keine Chance!
+39d0a536154a3583	Du meinst, du hättest gewinnen\nmüssen? Sorry, dir fehlt das Zeug dazu.
+3a8388bd949b83e0	Chun-Li\n{41}Zur Verteidigung reichen Kung-Fu und\n gutes Chi. Keine komplizierten Waffen...{41}
+3aac7eeddd6d029a	Du beherrschst die Waffe, aber was\nbringt's, wenn du keinen triffst?
+3ab8c614e8de9fbc	Die 3. Farbe von {48}MegaMan Volnutt{49}\ngibt es in der Figurenauswahl.
+3b7790fba377ae3b	Yatterman-1\n{41}...{41}
+3bcf615eadef61bb	Besondere Infos zu {48}Polimar{49}\nin der Figurengalerie.
+3bd3c2ccf376e0d7	Sieh dir {48}Galactor-Basis{49}\nin der Stage-Galerie an.
+3be15c82550ad101	{4a01}{1}\n \n{32}Gyaaaagh!{32}\n
+3c4d3ff4a56b02ae	Yatterman{3c}1\n{41}Hast du mich erschreckt! Ich\n bin froh, dass es dir gut geht...{41}
+3c7f9195dcbb3246	Das Drama der Verlierer: Sie\nglauben, sie hätten fast gewonnen.
+3c9d6c266236690b	{48}Yatterman-2{49} ist jetzt spielbar.
+3c9fe4735d63565f	Du siehst aus, als könntest du feiern.\nKommst du mit ins Land der Albträume?
+3cca99903eb3f68f	Morrigan\n{41}Oh... Nein, nicht so schnell! Lass\n dir Zeit. Keine Eile... Ganz sachte...{41}
+3cd551d57b53550a	 \n \n \nDatei erstellt.
+3d317f838ca705b9	4. Farbe: {48}Chun-Li{49}
+3d5cbcd3b786b7f1	Ich hab das Zielen gelassen und alles\nabgefeuert. Darum nennt man mich logisch.
+3dcb0645be9e6510	Verstehe. Du lädst die Energie in der\nKanone, bevor du schießt. Nettes Spielzeug.
+3de4cac9961b40a3	Viewtiful Joe\n{41}Hey, hey, hey! Was ist los!? Wackelt das\n Gleichgewicht der Dimensionen noch immer?{41} 
+3e07fda6d5f23212	Manabu\n{41}Ha ha! Schon wieder gewonnen! ♪{41}
+3e0a08016c6aa918	Du bist lächerlich. So ein Clown besiegt mich nie.
+3e40db7e96e5aab2	Warte auf den Gegner.
+3e59c7bb25ba7c68	So ein starkes Mädchen, wer hätte\ndas gedacht! Die Welt ist groß, was?
+3eb0eae32dc96578	Meine Fäuste sind perfekt geschärft.\nDein zerbrochener Stahl beweist es!
+3eb7a770c4e3bb49	Galactor-Soldat\n{41}Hä!? Wer war das!?{41}
+3ec5c6f0085b872d	 \n \n \nWirklich ohne Speichern\nund Laden fortfahren?
+3ee5c8dae0bd97ba	Besondere Infos zu {48}Zero{49}\nin der Figurengalerie.
+3ef74d51c09a73b3	Das war das Brüllen des\nOrkans? Sorry, ich zittere nicht.
+3f30990b2251bd7d	Das Ende von {48}Karas{49}\nist jetzt in der Galerie.
+3f40368161eb510f	ARCADE
+3fe5c13c334ebbc3	Was, du warst nicht bereit?\nHab ich dir so Angst gemacht?
+3fecd5970421979f	Du hast Talent, warum also\nso schmutzige Tricks!?
+400ef0f30f08cb33	Ein großartiger Kampf. Deine Schwerttechnik\nist perfekt. Bis bald, Weltraum-Samurai.
+406ae406cccade73	Pilot\n(Habe ich ein Ziel...? Eine Mission...?\n Ich habe nichts, gar nichts...!)
+40733a37e110bed1	Das Symbol {48}V-Watch{49}\nist jetzt in den Spieleroptionen.
+40833ff5f68be11c	Die 3. Farbe von {48}Ken der Adler{49}\ngibt es in der Figurenauswahl.
+409cd37a65178f28	{4a01}{1}\n \nEine Woche später...\n
+411ed63eafe89167	Wooow ♪ Schüchtern und sexy zugleich!\nKlasse! (Silvia könnte sich was abgucken...)
+4131dd74aa55f987	Steck die Lanze weg. Du redest gut, aber\ndein Training reicht an unseres nicht heran.
+416ec87d2adc9270	Ohatsu\n{41}Soki! Du lebst! Was für ein Glück!{41}
+4173091451a17762	Ich weiche all deinen Laserstrahlen\naus! Das ist der Orkan-Stil!
+41902572834f9554	Partner wechseln... Jaaa! Wie in\n'nem echten Tag-Team-Match!
+41b2dce2cc1ad6aa	Du weißt, was es heißt, für das Gute zu\nkämpfen. Bleib dabei und du wirst stärker.
+422dbac7f0be16d5	{4701}{1}Karas\n{41}Mein Dasein gehört dieser Stadt. Dich zu\n besiegen ist nur eine meiner Aufgaben...!{41}\n
+424c0e8892ad3ec0	Jaaa, Baby! Das ist ja so viewtiful!
+42708202803e6ce5	Das Ende von {48}Zero{49}\nist jetzt in der Galerie.
+42a3e82be9320603	Das Symbol {48}Sakis Helm{49}\nist jetzt in den Spieleroptionen.
+4326dbe6a74ae5a5	Nur ein paar Kratzer und kaum Munition\nverbraucht. Perfekt fürs Budget!
+4336de9baa2c861a	Das Kostüm ist so toll! Darf\nich es anprobieren? Bitte?
+4393284b46d26004	Die 3. Farbe von {48}Jun der Schwan{49}\ngibt es jetzt im Shop.
+43efeb2e46980f20	So gut bewaffnet hätte ich dich nicht\ngeschätzt. Deine Rüstung ähnelt meinem VS.
+440efd361234269f	Morrigan\n{41}Oooh! Na schön! Wenn das so ist!{41}
+44345536848f5729	{4a01}{1}\n \n{32}Klick!{32}\n
+44526d0819fd9a69	Erst zielen. Dann schießen!\nHörst du mir zu, Kumpel?
+447e7d49025699f2	Casshan\n{41}Gya... argh...!{41}
+447edc61c9ed22b2	Nur mein Hass auf die Radam treibt mich an!
+44cff0c05c735fa9	Das Symbol {48}Mobi-Chan{49}\nist jetzt in den Spieleroptionen.
+44d1d8f67777f868	Hoffentlich denkt keiner, ich haue\ngrundlos Mädchen. Ich geh lieber heim.
+44d32b4a1f024f3e	Ich hab gewonnen, aber als Frau\nfühl ich mich besiegt. Warum nur?
+4540bef6792260ec	Die Galerie von {48}Zero{49}\ngibt es jetzt im Shop.
+4571cb9dbe3724bf	Besondere Infos zu {48}Tekkaman Blade{49}\nin der Figurengalerie.
+457d57af903ac2ba	Yatterman{3c}1\n{41}Wenn du in Gefahr bist, komme\n ich immer und rette dich!{41}
+45b8d9989f40602e	... So einen Dämon sah ich noch\nnie... ... Das Böse hat viele Formen...
+45e1c52b9056e830	4. Farbe: {48}Batsu{49}
+460073c776fee337	Boyacky\n{41}Aber ja! Ganz sicher! Eben noch kam das\n Signal des Totenkopfsteins genau von hier!{41}
+46108ef35067254f	Die 3. Farbe von {48}Doronjo{49}\ngibt es in der Figurenauswahl.
+4632c90613911bbd	Eine Welt, in der Menschen und Roboter\nin Harmonie leben? Kaum zu glauben...
+4637c2494c1612e5	So viel Rüstung für Schläge, denen du\nausweichen könntest. Denk mal nach.
+46916a0fb605c166	Alex\n{41}Und wer seid ihr?{41}
+4699c3429c220416	Was will Interpol von mir? Von der\nAntwort hängt ab, wie weh es tut.
+46b1d99b4e125494	Wer uns im Weg steht, wird\nverletzt. Auch Gören wie du.
+46c5b36d926faaba	MegaMan\n{41}Super! So viele Refraktoren! Die\n haben die Reaverbots also bewacht.{41}
+4717f123df1d618a	Was weißt du von den Freuden der\nFinsternis? Nun gut. Ich zeige sie dir.
+47182bf8cb35abbd	Doronjo\n{41}Ha ha ha! Ihr seid sprachlos! Wie\n selten! Und es gibt noch mehr Trios!{41}
+47a8eda9f558036c	... Die Stadt... ... Sie... sie wächst...
+47d16e5d86b03c08	{41}Alarm! Alarm! Unbekannter Energiekörper\n nähert sich mit hoher Geschwindigkeit!\n Tekkaman, mach dich kampfbereit!{41}
+47de42ad7d62278b	Kein Mitleid mit Verlierern. Hass nicht\nmich, sondern deine eigenen Schwächen.
+4851f1bfe775fbbb	 \n \n \nDatei wird erstellt...
+4857364803598dbd	Das Symbol {48}Friender{49}\nist jetzt in den Spieleroptionen.
+487b6b1548b96751	Galerie: {48}Casshan{49}
+48b0aa9ff9aa7ece	Die 4. Farbe von {48}Alex{49}\ngibt es jetzt im Shop.
+48e29903d30c67d8	Bei jemandem, der mich so gut\nkennt, darf ich nicht nachlassen!
+490298aed3ba6fdf	Wow, der echte Polimar!? WIE COOL! Signierst du\nmeinen Helm!? {41}Für Joe, meinen größten Fan{41}!
+492d07e57c74a8b0	Auch der schlimmste Wirbel legt sich.\nZum Glück hat sich Geduld ausgezahlt.
+493cef6f0bd43fdc	4. Farbe: {48}Karas{49}
+494a485c54ccd9d5	Länger als gedacht. Beim nächsten\nMal rede ich nicht, ich schlage zu!
+49618fe35b763d28	Galactor-Soldat\n{41}Vergesst den Auftrag! Feuer! Feuer!{41}
+496421c0d8ce447a	Galerie: {48}Ippatsuman{49}
+497bce1c59bbb167	Besondere Infos zu {48}Yatterman-1{49}\nin der Figurengalerie.
+498be327bd717b88	Die haben wir weggefegt! ♥
+49aa35e281dcfeeb	Ken der Adler\n{41}Das verdanken wir dir. Du hast die\n Realität gerettet. Wir alle danken dir.{41}
+49b3022bb3475a12	Ich gebe es ungern zu, aber du\nbist stark, {4801}{1}. Das war harte Arbeit.
+49df83bb36415efe	Guter Kampf. So unter Mädels könnten\nwir über unsere Exfreunde reden.
+49eb346cde31a51c	Das Ende von {48}Chun-Li{49}\nist jetzt in der Galerie.
+49f0ff6ba9da1baa	{41}ROOAARRRR!!{41}
+4a0b26c2f2292b32	Sieh an... Du bist wohl nachlässig geworden, Ken.
+4a1728a634764add	Du bist so süß und höflich!♪\nTrainieren wir mal wieder?
+4a2bf08f74909532	Sieh dir {48}Frachtraum des Orbitalrings{49}\nin der Stage-Galerie an.
+4a4be5c7bf6705bc	Eine gute Lektion. Ich kenne hunderte\ngroße Kämpfer, aber keinen Fotografen!
+4a4d465552af3b20	Lightan\n(Ich muss einen Weg finden! Ich\n finde ihn! Ich werde stärker!)
+4a57300e5c24ec3a	Du bist von der Polizei? Sag mir, was hier los ist!
+4a5877281cad74f6	Um wie ich zu werden, musst du\ndeine Schwertkunst vervollkommnen.
+4a706b3df90c4f05	Schläge tun viel mehr weh als\nKugeln und Laser... Aua, aua!
+4a750727ce68fa6b	Unerforschtes China
+4a7556b83624d6b7	Galerie: {48}Yatterman-1{49}
+4a76214abc9899d6	{6b9}:Wählen {6ab}:OK {6ac}:Stopp
+4aa9fe1dffc3f117	Argh! Du hast meine Servos erwischt!\nWas für eine Schützin, kein Zweifel!
+4ab22cf210d5dc6e	Sieh dir {48}Gesellschaft (Sturm){49}\nin der Stage-Galerie an.
+4ae9fde974da4d42	Shadaloo-Soldat B\n{41}Block B, alles ruhig. Ich prüfe das Gelände.{41}
+4af980642e31dc4f	{6b9}:Wählen {6ba}:OK {6bb}:Zurück
+4b45a2286c7432c5	Die Wissenschafts-Ninja stehen\nauf festem Fundament: Teamwork!
+4b51900c72920ece	Galactor-Soldat\n{41}Ha ha ha! Nehmt, was ihr\n wollt, und zerstört alles!{41}
+4b6f63d72fba4efc	Ich wusste nicht, dass du zum Bohrer\nwirst! Du hättest mich fast verletzt!
+4b91d6eb454cb9a5	... Du bist ein böses Omen... ...\nIch vernichte alle Dämonen...!
+4b95d0d96f062f85	Yatterman{3c}2\n{41}... Hä...?{41}
+4bad2ed0ad3d7323	Genug für heute. Dein hübsches\nGesicht soll nicht schmutzig werden.
+4bfabb8d9ec789da	Ich gebe es zu, du bist sehr schön... Na und?
+4c06526661f8ee24	4. Farbe: {48}Ryu{49}
+4c336445ea46f84b	Ich riskiere täglich mein Leben. Du schlägst\nzu wie jemand, der es nie getan hat.
+4c388fb7768caa4b	So harte Schläge hab ich noch nie gesehen.\nIch war nur dein Tempo nicht gewohnt.
+4c70b0114679b465	Revanche jederzeit. Was, im\nWeltraum? Es wäre mir eine Ehre!
+4c7906ba53e9ca9f	Morrigan\n{41}Weil du schummelst! Hmpf! Ich hasse es zu\n verlieren! Sei netter! Warum gewinne ich nie!?{41}
+4c9c95c7db89dfc7	Galerie: {48}Chun-Li{49}
+4d0f5d185e704fae	{41}Gyaaarrrgh!!{41}
+4d2b5c9a607f6cf1	Meine Gründe sind nicht so edel wie\ndeine, aber... ich darf nicht verlieren.
+4d50c38375f3be0c	Das Ende von {48}Tekkaman Blade{49}\nist jetzt in der Galerie.
+4d6374b83aa568a0	 \n \n \nKeine Speicherdaten.
+4d67cd7e396b00fb	Ken der Adler
+4d67e0ff686ada52	Tonzura\n{41}Als Vertreter von Team Tatsunoko\n durften wir nicht verlieren!{41}
+4d8ce94773787e02	Galerie: {48}Unerforschtes China{49}
+4dbf8d72fd4eeae3	Prinzessin Milenjo\n{41}Euch zu zerquetschen bringt\n uns dem Feuervogel näher!\n So will es Prinzessin Milenjo!{41}
+4e009cc977ba5d26	Aaah... So hab ich mich lange nicht\nbewegt. Morgen hab ich Muskelkater.
+4e1781677add23e1	Unglaublich, so gut ganz ohne Waffen\nzu kämpfen. Ich bin beeindruckt.
+4e298ac5a2150eee	Takeshi Yoroi\n{41}Alles klar! Ich halte mich nicht zurück!{41}
+4e328faf589c194a	X\n{41}Zero! Ah, ein Glück! Du bist wach!{41}
+4e3a46035d556722	Die 4. Farbe von {48}Batsu{49}\ngibt es in der Figurenauswahl.
+4e6abb71ccd11a3e	Packungsmotiv (andere Version)
+4e8d9ccb4a1edae1	Ich will deiner Stadt nichts tun. Ich verfolge\ndie Dorombo-Bande. Darf ich durch?
+4ef15b7ca0bd0a49	Die 4. Farbe von {48}Hakushon 2{49}\ngibt es in der Figurenauswahl.
+4f0c016f66de4c9a	Takeshi Yoroi\n{41}Ich dachte, ich trainiere, um\n Schurken besser zu besiegen, aber...{41}
+4f0f595c08407a69	Los, {4801}{1}. Die Siegerpose! Yatter! Yatter! Yatterman!
+4f133b7a310e96e6	Gibt dir die kleine Pistole Sicherheit?\nDamit wolltest du mich treffen?
+4f382330cd6ab657	Das Ende von {48}PTX-40A{49}\nist jetzt in der Galerie.
+4f480beca1602a6b	Du steckst gut ein, und viel, bei deiner Größe.
+4f63e265a83e2c3c	Gut... Du und die zwei Trottel habt\ndrei Sekunden zum Verschwinden.
+4fb784900c5cc3a5	Hey, wenn dich was bedrückt,\nkann ich dir einen Rat geben!
+4fbd5eff10b1bba0	Ken der Adler\n{41}Wir geben nicht auf! Alle bereit!?\n Wissenschafts-Ninpo: Tornado!!{41}
+503df78b61b9107e	Morrigan\n{41}Komm, noch einmal! Bitte? Ich schwöre\n bei meinem Leben, dass ich gewinne!{41}
+504684f276a8c576	Früher war ich die einzige Kämpferin. Ich\nmuss mehr trainieren, um oben zu bleiben!
+505f7381d481b31d	Was? Ich darf nicht unter die Rüstung\nsehen? Jetzt will ich es erst recht.
+50635abb6abae4a2	Deine Angriffe sind mies, alles steckt\nim Kostüm. Bist du Straßenkünstler?
+5079447330c2785c	Manabu\n{41}...{41}
+50a7d1829fd747f0	Das Symbol {48}Dorombo-Emblem{49}\nist jetzt in den Spieleroptionen.
+50b39ebce0b83c27	Yatterman{3c}2\n{41}Hä? Kyaaaaaah!{41}
+50da5cd2ad27404c	Ich hielt dich für einen Schurken. Dass du einer\nGeheimorganisation angehörst... Verzeihung.
+51a2c4dfb154af79	Mit meinem Namen täuschst du keinen!\nHochstapler, ich lasse dich verhaften!
+51af70f2d955c752	Das Symbol {48}Science-Ninja-Emblem{49}\nist jetzt in den Spieleroptionen.
+51c509ebb7ae0c31	Chun-Li\n{41}Mit solchen Wachen habe\n ich gerechnet. Zum Glück...{41}
+51c9ffbb10f1c28e	Wer sich wie ich anzieht, zahlt Lizenzgebühren.\nPromis kopiert man nicht umsonst!
+51d08da0bc6fb19a	Los, Pegas! Die Zukunft der\nMenschheit liegt an uns!
+529364cc70796356	Meine Federshuriken fliegen\nmit Schallgeschwindigkeit. Du\nbist eine Schnecke. Zu leicht.
+52b51e7e38690d2c	Joe der Kondor\n{41}Ruhig, Jun! Auch wenn es schlimmer wird,\n können wir nur eins tun. Stimmt's, Ken?{41}
+52dcadc3466802f9	Das Ende von {48}Roll{49}\nist jetzt in der Galerie.
+530579f0f9c8fa9c	Tut mir leid, ich bin im Dienst der\nMenschheit. Keine Zeit für Versuchungen.
+5319ccec018fb739	Bring beim nächsten Mal dein Team mit!
+53295f6bbc3ee892	Die 4. Farbe von {48}Viewtiful Joe{49}\ngibt es jetzt im Shop.
+5374579c2c6f9146	Wie fühlt es sich an zu fallen?\nSo schön, wie du dachtest?
+53893c642a32e728	Übrigens, {4801}{1}, du wärst ein guter Rekrut.\nKämpfst du mit uns gegen das Böse?
+542db9a74d6dfba6	Besondere Infos zu {48}Alex{49}\nin der Figurengalerie.
+54442cc2c4e5631d	Das Foto nenne ich {41}Mysteriöser\nKarateka, der Energie lenkt{41}. Okay?
+545b81dc8945cd4f	Du hast ein gutes Herz. Hoffentlich\nstiehlt es dir nie jemand!
+545fcd2004ad1e93	Wow! Nicht schlecht, {4801}{1}! Den letzten hab ich gespürt!
+54664282231307cd	Du bist stark, klar! Aber dafür gabst du\nMenschlichkeit auf, und das ist deine Schwäche.
+547f13c6ec926d16	... Dieser Mann... ist nicht ganz Mensch...!\n... In ihm fließt Dämonenblut...!
+54890e1a3ac66a28	Wer immer geradeaus stürmt, ist leicht\nzu schlagen. Wechsle mal die Taktik.
+549646f55accfaaf	Wow... ♥ Was für eine reife,\nstarke Frau! Du bist ein Vorbild!
+54a3db9e5e305ffb	Ihr drei seid gar nicht so übel. Wollt\nihr nicht ein neues Leben anfangen?
+54bdf8a2d4eaf137	Die 4. Farbe von {48}Saki{49}\ngibt es jetzt im Shop.
+54efac18695da699	Zero\n{41}X...? ...Oh... Ich bin zurück...{41}
+55147e1fbad52afe	Hi hi! Die Dorombo-Bande\nsiegt wieder! Guter Kampf, {4801}{1}!
+556343c13e620367	Erbärmlich... Ich kehre zur Basis zurück!
+5584ed86aab1f540	{4a01}{1}\n \n{32}Rumpel, rumpel!{32}\n
+559aeb16605981c6	Das VS ist nicht für Kämpfe gegen Menschen\ngebaut. Ich halt mich nicht zurück, das liebt jeder.
+55a47bd554b25277	VERSUS
+55e8ede39b6a7bea	Das Symbol {48}Zombie-Porträt{49}\nist jetzt in den Spieleroptionen.
+55eb425f1215d0a2	{41}Echter Straßenkämpfer{41} im Lebenslauf\nhilft dir nicht bei der Jobsuche.
+55fdbbe102b30371	Tekkaman\n{41}Eure erste Mission: den Eindringling\n Pylon zurückschlagen! Seid ihr bereit!?{41}
+560768ce78b90805	Raizo\n{41}Ruhig, Junge. Da brodelt\n die Kraft deines Geistes!{41}
+562f24d08aab8711	{48}Spezialillustration 2{49}
+564c02842db315df	Du kommst von weit her, aber sei nicht\nschüchtern. Ich hab Blei zur Begrüßung.
+566e87167c791edd	Yatterman{3c}1\n{41}Wir müssen schnell hier\n weg! Der Raum selbst bebt!{41}
+56b7f56a9d370368	Wow, ein falsches Ich! Und so detailgetreu!\nNachahmung IST ein Kompliment.
+56d346bf947cbc9d	Ich schütze diesen Planeten\nvor jedem, der ihm schaden will!
+57543dd7b0870fb3	Ich bin Soki, Dämonentöter!\nIch bin der Oni der Asche!
+57ce950d94c36093	Joe der Kondor\n{41}Sorry, keine Zeit. Meine Sensoren haben noch\n eine böse Organisation entdeckt. Ich bin weg!{41}
+57e2ef0a2c71576b	Jun der Schwan\n{41}Ich glaube, ich werde wieder\n ein normales Mädchen.{41}
+5804a3a49a73e295	... Du bist nur ein Küken... ... Vergiss\nalles und kehr ins Nest zurück...
+58313dd1662de9c8	{6b8}:Wählen {6b5}:OK {6b6}:Zurück
+5837e51716c382ed	Yatterman{3c}1\n{41}Yatter-Wan! Sammle alle ein\n und bring sie in Sicherheit!{41}
+5851774a7d4d7e24	Du bist zu impulsiv. Plane deine\nAngriffe, bevor du losstürmst.
+58791b22f6714771	{48}Spezialillustration 4{49}\ngibt es jetzt im Shop.
+58955454ef5cab0d	Wenn du nur Fotos machst, gewinne ich natürlich!
+58a2002037410ac0	4. Farbe: {48}MegaMan Volnutt{49}
+58a395f0ea32f60a	Mit den lahmen Angriffen willst du mich\nschlagen!? Leg Herz und Seele rein!
+58dbc12b370aa996	Wow!? Du bist ein Profi! Bringst\ndu mir deine Beinarbeit bei!?
+59094b1f0bb09b80	Das Symbol {48}Besen{49}\nist jetzt in den Spieleroptionen.
+5912bd33520f0404	Wenn du genug herumgehüpft bist\nwie ein Hase, geh aus dem Weg.
+591c8f371c956d1e	Das Symbol {48}Schwarzer Gürtel{49}\nist jetzt in den Spieleroptionen.
+591e7134d881b85c	Hast du ein Problem, ruf\nYatterman und ich komme!♪
+595a8486e9b4a5ba	Besondere Infos zu {48}Tekkaman{49}\nin der Figurengalerie.
+5995d98c1edfb067	{4a01}{1}\n{4701}{1} \n{32}Rumpel, rumpel{32}\n
+5998819016902bf2	Ich verstehe deinen Hass nach dem Verlust\nder Familie. Doch Hass macht nicht stärker.
+599c354d5cfcb9b3	Takeshi Yoroi\n{41}Beim Training mit dir und Alex\n spüre ich ein höheres Ziel. In\n euren Fäusten liegt etwas Reines.{41}
+59f6da20f1b5dd91	Hmm... Shimazu-Karate, oder?\nDas macht heute echt jeder.
+59f849dfa204568f	Sieh dir {48}Daigo-Tempel (Mondlicht){49}\nin der Stage-Galerie an.
+59f9c8ee89d907d8	Mich wundert, dass du diesen Job machst.\nSo sorglos schützt man die Erde nicht.
+59fd9580d351be06	Ändere die Spieleinstellungen.
+5a018d69e93b2ce4	Ich besiege alles Böse auf\nder Welt! Hurricaaaaane!
+5a5be0e96af461a0	Die 4. Farbe von {48}PTX-40A{49}\ngibt es in der Figurenauswahl.
+5ac723e4882e1e27	Yatterman{3c}1\n{41}Du hast es geschafft, Saki! Es ist\n toll, an deiner Seite zu kämpfen!{41}
+5afccd08701be4a4	Hmm... Er rührt sich nicht. Ihr zwei! Pilot\nraus und der Roboter in die Sammlung!
+5b27ab76d14a196b	{6b2}{6b1}:Figur {6b9}:Blättern {6b8}:Kategorie {6ab}:Stimme {6ae}:3D-Modell {6ad}:Farbe {6ac}:Zurück
+5b4ecb6c3eda43a6	... Ich lösche dich aus... ... Deine\nFäulnis breitet sich nicht mehr aus...
+5b81aed04e17ed11	Ninja, die Wissenschaft nutzen?\nVerstehe ich nicht. Was ist euer Ziel?
+5b9f9cacc462ca84	Zu einer Schießerei bringt man\nkein Schwert mit. Lektion gelernt?
+5ba7dd7004f024b5	Galactor-Soldat\n{41}Wollen Sie wirklich ewig einem dummen\n japanischen Straßenkämpfer nachlaufen?{41}
+5bb13e7d822ace63	Ich hatte schon so viele irre Roboter, da\njuckt mich ein Riesenfeuerzeug nicht.
+5be7bf24f1f336a4	Galerie: {48}Les Vagas{49}
+5bfc7f33c5a9633e	Galerie: {48}Kaijin no Soki{49}
+5c063247f2f76827	Wenn mich so gewöhnliche\nAngriffe nur täuschen könnten...
+5c414b59e644d314	Stadtbewohner\n{41}Aaaah! Ein Monster! Hilfe!{41}
+5c6e04f61f849d89	Genug Superheldin gespielt,\nKleine? Geh heim, bevor es wehtut.
+5c85a5c3f58e1ac2	Du...! Du bist kein Mensch! Was bist du!?
+5cb01dd3e923b092	Wahre Kraft kommt nicht von Tempo\noder Muskeln. Das solltest du wissen.
+5d0681c5258fc004	Casshan\n{41}Ungh! Lange halte ich nicht mehr durch.\n Ich muss das irgendwie beenden...{41}
+5d13237b36ac7887	Alles okay, {4801}{1}? Bleib nächstes Mal hinter mir.
+5d52660404c24a76	Bist du stark! Lust auf eine Vollzeitstelle\nals Beschützerin des Planeten?
+5d9102845ea779ef	Besondere Infos zu {48}Chun-Li{49}\nin der Figurengalerie.
+5dac81c3d2f0fe2b	Ich prüfe alle Möglichkeiten und\ngebe nie auf. Ich lebe wie ein Digger!
+5ddf50479d99cbc4	Soki\n{41}Da wir nicht wissen, welches\n es ist, probieren wir alle!{41}
+5e29111fdcd9732d	Wenn du weiter Groll hegst, verletzt\ndu am Ende die, die du liebst.
+5e3f2591ca72156e	Die 4. Farbe von {48}MegaMan Volnutt{49}\ngibt es jetzt im Shop.
+5e4293dbd3d4b4d7	Riesenroboter und Explosionen sind\nja gut, aber übertreibt ihr nicht?
+5e5953577fbc3bc5	Batsu\n{41}Hä... Bin ich im Krankenhaus? Wie\n soll's mir gehen? Hey! Was zum...!?{41}
+5e619728b4726210	Der Umhang ist voll cool! Aber stört der\nnicht? Vielleicht zieh ich 'nen Mantel an...
+5e6ca73e994c9f37	Die 3. Farbe von {48}Hakushon{49}\ngibt es in der Figurenauswahl.
+5e70e92131c9cc78	{4a01}{1}\nJun und ihre Freunde kehrten heim.\nSofort griffen sie die Festung von\nGalactor an und vernichteten sie.\n
+5e861d51a9251ff8	Wenn du nur aus Rache hier\nbist... Dann halte ich dich auf!
+5e92fb29e5c83949	Geist-Bilstein\n{41}Gyooor... Aaaaaaggh...!{41}
+5f3d9aa375ae0720	Das ist mal eine Heldin! Willst du mit\nSilvia tauschen? ...Nein? Schade.
+5f42656c7a6d3538	4. Farbe: {48}Joe der Kondor{49}
+5f5e1ad722cd50ed	Kämpfe gegen den Computer\nund besiege den Endgegner\nfür ein besonderes Ende.
+5f7e00388d084804	{4701}{1}Roll\n{41}Kyaaaah!{41}
+5fbb4a85abf7341a	Bist du etwa...? Verstehe... Du ermittelst\nverdeckt. Viel Glück bei der Mission.
+5fbedac062d99862	Soki\n{41}Akane? Aber...? Und Ohatsu,\n Roberto und Tenkai auch!{41}
+5fcd32da715cca2b	Schön, wenn junge Leute die Welt schützen.\nPech für dich, ich darf nicht verlieren!
+5fcfbee903e05da8	Du bist Journalist. Sag der\nWelt, wie böse Galactor ist.
+5feaa00bc3dbbc46	Sieh dir {48}Spezialillustration 1{49}\nin der Illustrationsgalerie an.
+600cf761bbc255f9	Niemand stoppt Viewtiful Joe!\nNa ja... Außer Silvia vielleicht...
+600efc3e6a0d12a5	Ken der Adler\n{41}Jawohl! Die Wissenschafts-Ninja\n sind bereit. Die größte Kampftruppe\n der Welt hört auf dein Kommando!{41}
+606c448650ac685a	Die 4. Farbe von {48}Ken der Adler{49}\ngibt es in der Figurenauswahl.
+607d98a715fcaecf	 \n \n \nAutospeichern wird deaktiviert.
+609e5f1d91cd78ac	Jun, gib mir die Kamera! Ich hab\ndie Höschenfotos gelöscht, ehrlich!
+60b76fdbabc600d9	... Ich... glaube... ... Eine Erinnerung kehrt zurück...
+60c00e60778089bc	Lightan\n(Wenn ein Wesen wie Yami sie erneut stört...)
+60ed7c4916c38f8a	Wie weit muss ich zurück, damit\nich ganz aufs Foto passe?
+60f888bf977b7f24	Chun-Li\n{41}Endlich hab ich euch gefunden... Shadaloo!{41}
+60f9c5ede6179775	Casshan\n{41}Die Kraft der Überzeugung macht\n uns zu Menschen! Das trennt die\n Andro-Armee von einem Neoroider!{41}
+610708f6d60f928d	Yatterman{3c}2\n{41}Gan-chan... ♥{41}
+610a1377dcda74a3	Die 4. Farbe von {48}Chun-Li{49}\ngibt es in der Figurenauswahl.
+6154ec2a97920203	Das Symbol {48}Gold Lightans G{49}\nist jetzt in den Spieleroptionen.
+6161ab9f86465fe2	{680}:Start
+61629179cb127a17	Ohne Speichern/Laden weiter
+61680ec336d11c8e	Boyacky\n{41}Einer davon äfft sogar meine Stimme nach!{41}
+61993c463b51605e	Die 4. Farbe von {48}Kaijin no Soki{49}\ngibt es in der Figurenauswahl.
+61bdd261df8d9400	Das Symbol {48}Yatterman-Emblem 1{49}\nist jetzt in den Spieleroptionen.
+61c067f05454828a	Du erinnerst mich an früher. Frisst dich\ndie Rache auf, schützt du niemanden.
+61d6313626cf4532	Gan-chan, wach auf! Jetzt wird nicht geschlafen...
+61fa7b192f21fc2f	Jun der Schwan\n{41}Und beim Spionieren? Was\n ist die Mindestausrüstung?{41}
+622b83fd12660e10	Ich habe keine Zeit mehr für Spiele.\nGegen mich hast du keine Chance.
+6245116a9b2ac408	Die 4. Farbe von {48}PTX-40A{49}\ngibt es jetzt im Shop.
+62ff4e4815e71531	Das Symbol {48}V-Emblem{49}\nist jetzt in den Spieleroptionen.
+63045112da64ce29	Tekkaman\n{41}Ja... Vielleicht... Ja...{41}
+6362baa08800c6a8	Das Symbol {48}Vogelrakete{49}\nist jetzt in den Spieleroptionen.
+63bccf09f4bc17e9	... Schreist du mal leiser? Meine Mikros\nsind empfindlich. Mein Trommelfell ist hin.
+63c290745a836a60	Geheimer Ninja oder nicht, hier Raketen\nabzufeuern ist gefährlich. Weiß dein Chef davon?
+6425aaaec6e5fd28	{4701}{1}Karas\n{41}Yami... Yurine hat mir von dir erzählt. Du\n bist ein böses Wesen der dunklen Welt.{41}\n
+6464c55764ed4fde	Die 4. Farbe von {48}Viewtiful Joe{49}\ngibt es in der Figurenauswahl.
+64e775b14ca1096f	... Ein Karas hat seine Pflicht...\n... Nichts anderes zählt...
+650e304673237506	Sokkyu Go\n{41}Sie sind so stark, ganz ohne\n Kampfanzug und Riesenroboter.{41}
+6517a6cdcea1b26f	Gib jetzt auf, bevor es richtig\nwehtut. Das ist besser für dich.
+65272dcbf7116504	Frank\n{41}Puh... Hoffentlich liegt der ganze\n Wahnsinn jetzt hinter uns.{41}
+657d2300f5934689	Frachtraum des Orbitalrings
+6598438cec9d4d5e	Dein Schicksal gleicht meinem, aber\ndas macht uns nicht zu Freunden.
+65a2af3d66a12002	Galerie: {48}Joe der Kondor{49}
+65b3d6f3d42a1c82	Ich wusste nicht, dass Schwerter\nStrom leiten... Tut mir leid...
+65eabeaafc157398	Zittere nicht. Entfessle deine Kraft\nund lass die Finsternis herein!
+65f4377fcf0ab939	Du hast meine Rüstung mit Tritten\nverbeult? Mancher Akrid ist schwächer!
+6615c67d7aa0fc76	{41}So ein Unsinn! Wer findet\n das denn in Ordnung!?{41}
+665160444b91b2e9	Lästig... Werd Schauspieler, wenn\ndu so viel Aufmerksamkeit willst.
+666ccf8367d7664b	Oh, Verzeihung. Ihr drei\nerinnert mich an Bekannte.
+6678e71d4b22e5ab	Hayato\n{41}Du willst mit mir kämpfen? Von mir\n aus. Wie heißt du noch gleich?{41}
+667ae57c635aa5e3	Tonzuras Muskeln, Boyackys Hirn, {4801}{1}s\nAngriffe und meine Schönheit: unschlagbar!
+66a894d28a75eb8a	Guter Kampf. Ich weiß, dass du für\nden Frieden kämpfst, genau wie ich!
+66de2ae26cc34405	Ein bezaubernder Abend\nerwartet uns, {4801}{1}. Gehen wir?
+66e14ac81cbf845e	Keine Sorge! Die Erdverteidigung ist da!
+6735c4aad1635e71	Du erinnerst mich so an X... Zu\nwelcher Hunter-Einheit gehörst du?
+673aad137f96dc74	Roll\n{41}Gute Arbeit! Du mähst den Rasen und du\n bringst den Müll aus dem Labor raus!{41}
+6780611c9a8ead2f	Alex\n{41}Ihr werdet Hilfe brauchen. Ich hau\n euch alle um, bevor ihr schießt!{41}
+6793004cbaa95272	Keine Eile. Wenn wir weitermachen,\nfinden wir wohl unsere Antworten.
+67c2a7d1f67dbe3d	Zero\n{41}Lass nur. Mir geht's gut.\n Verschwinden wir von hier.{41}
+6805054e21eb3654	Sorry. Ich würde gern plaudern, aber\nich bin im Einsatz. Ein andermal, okay?
+68154fdf0c73abaa	Doronjo\n{41}Äh, Boyacky? Ist es wirklich hier?\n Ich sehe kein Totenkopfzeichen...{41}
+687ccf74a7401cd3	H-H-Hey! Es könnten Kinder zusehen!\nHast du keine Scham? Benimm dich!
+68ac71eed245d8ad	{4a01}{1}\nDie Helden der Welt freuten sich\ndarüber. Doch beim Fest fehlte Lightan.\n
+68b12bf045fd8432	Die 3. Farbe von {48}Alex{49}\ngibt es jetzt im Shop.
+68c40e10fd676946	Mission erfüllt. Sendet die\nKoordinaten des nächsten Ziels.
+68d52d277bf929b9	{48}Extravideo{49}\ngibt es jetzt im Shop.
+69151b43ca538880	Sieh dir alle Bilder an,\ndie du gesammelt hast.
+69258c60995f632b	Jun der Schwan\n{41}Ich kann nicht aufhören. Ich bin\n eine Wissenschafts-Ninja! Meine\n Pflicht ist der Kampf gegen das Böse!{41}
+692f11bbaef49d64	Ich ertrage diese finsteren, düsteren\nMänner nicht! Ich hasse sie!
+696e7f4d17ecb6f0	Ryu\n{41}Hm... Tut mir leid, ich weiß keine Antwort.\n Ich muss selbst noch viel lernen.{41}
+696ec1f99d1a2cb2	Die 3. Farbe von {48}Joe der Kondor{49}\ngibt es jetzt im Shop.
+69997f8cdd5ba001	Die 3. Farbe von {48}Polimar{49}\ngibt es in der Figurenauswahl.
+699ac4610412d2b0	Das Symbol {48}Ryus Handschuh{49}\nist jetzt in den Spieleroptionen.
+69cbc727d7bafddb	Du kannst nicht gewinnen, wenn du\nden echten Polimar nicht erkennst!
+6a2683b2f59ec1ac	Raizo\n{41}Dein Wunsch, deine Freunde zu\n schützen, wurde zur Flamme!{41}
+6a54e5eef5acfded	Das Symbol {48}Yatter-Herz{49}\nist jetzt in den Spieleroptionen.
+6a68500e07944663	In mir ist nur Platz für Mumm und\nGerechtigkeit! Nicht für Bücher und Unterricht!
+6a69c388e480b460	Brennendes Ödland
+6a923c0eb26d93c9	{48}Hakushon{49}
+6a9fef247a83209f	{4701}{3}Typ wechseln
+6ad99dd9a00eb505	Halt mein Ninja-Jo-Jo nicht für Spielzeug.\nDas wäre eine böse Überraschung!
+6b0328a81c0fb579	Schneepirat 1\n{41}Wir sollen abhauen!? Und du!?{41}
+6b7b776dc8af0f7f	Die 4. Farbe von {48}Chun-Li{49}\ngibt es jetzt im Shop.
+6bca660f8c2bc8e5	Eins hab ich gelernt. Kraft ist nicht\nalles. Man braucht auch Präzision.
+6bdd397f535e0946	Galerie: {48}Tekkaman{49}
+6c12e6b0a18a471e	Das Symbol {48}Wappen der Taiyo-Schule{49}\nist jetzt in den Spieleroptionen.
+6c3669fce444db13	Schwarze Rüstung! Leuchtende\nAugen! Und du rufst nie deinen\nNamen! Bist du sicher kein Schurke?
+6c3bbc4ef700e788	Damit kannst du fliegen?\nPraktisch für Luftaufnahmen.
+6c4b64052032c81c	Danke! Von den Wissenschafts-Ninja\nhabe ich viel gelernt!
+6c9e72c45a963339	Gut gemacht, Yatter-Wan! Du kriegst einen Ölkeks!
+6ca1f3f561fe4add	Du musst stärker werden, um\nden Namen Adler zu verdienen.
+6cbf6ffe2612ab7b	Heh... Ziel eliminiert. Auf zur nächsten Mission.
+6cc78bae07c1e2b7	Wow... Eine kugelsichere Rüstung.\nSo eine könnte ich auch brauchen...
+6cd4ea0a285e30d0	Zur Datenverwaltung
+6cd6ba60532353a1	Was!? Das ist ein echtes Schwert!? Ich hielt\nes für Spielzeug! Und ich war noch nett!
+6ce57440570372e0	Dein ganzer Helm ist voll Wasser! T-Tut mir leid...
+6d01d77b3d6009d0	Yatterman-2\n{41}Genau! Ein Riesenroboter muss nicht\n sein. Aber ein Stab ist doch normal, oder?{41}
+6d54117930cf7b73	Du bist so langsam, dass\nich jede Bewegung lese...
+6d5e8a4d07b15630	Dich hätt ich hier nicht erwartet,\nRyu. Hab wohl Glück gehabt!
+6d8ffffd1093838c	Hey, Schnecke! Was du nicht\nsiehst, kannst du nicht blocken!
+6dd7765da6d2728b	{4a01}{1}\n \n{32}Wusch!{32}\n
+6e14e7edda2de278	Ich hab auch ohne deine Hilfe gewonnen,\n{4801}{1}. Danke für den moralischen Beistand...
+6e3c7c318813909e	Galerie: {48}Viewtiful Joe{49}
+6e4b3410877de79a	Saki\n{41}Jun, Tekkaman, ihr alle...\n Ich enttäusche euch nicht!{41}
+6e525e7c483d5478	Roll\n{41}Ich weiß, was ich mache!{41}
+6e7119e5cc989185	Du musst wieder ins Fitnessstudio,\nfalls du je in deine Welt zurückfindest!
+6e7824b8bee27669	Beschützer der Erde, Gipfel der Wissenschaft...\nNichts wert, wenn man dich schlägt!
+6f1816e092f011c3	Bei Tempo, Stil und Wahnsinn\nschlag ich dich jedes Mal!
+6fa4d188bd07c694	Das Symbol {48}Alex' Handschuh{49}\nist jetzt in den Spieleroptionen.
+6fb299712de8a1a0	X\n{41}Alles wird gut. Ich bringe dich\n zur Reparatur. Tut es weh?{41}
+703847820080150c	Wie du siehst, halte ich mich nicht zurück.\nSelbst in der Luft tanz ich dir auf der Nase!
+7049d71a3cc7ce6d	Besondere Infos zu {48}Casshan{49}\nin der Figurengalerie.
+704dc7c9869062fb	Kannst du gut putzen? Zeigst du es mir?
+70576472d58c3354	Dieses Gebiet ist zu gefährlich für\nZivilisten. Ich bringe dich in Sicherheit.
+70673f774bcba3c4	Du weißt, dass der Held am Ende\nalles dreht! Wir könnten Freunde sein.
+70754b39ab072f58	Diese Phantomadlerkrallen siehst\ndu erst, wenn sie dich zerreißen!
+707fb6fe59ec60e2	4. Farbe: {48}Jun der Schwan{49}
+708e058e172c354e	... Ich spüre eine sanfte\nBrise... ... aus deinen Fäusten...
+70d7559e85f0ae79	 \n \nDer Wii-Systemspeicher ist voll.\nSiehe Wii-Bedienungsanleitung.
+70e1b96ba91debcd	Hewie\n{41}Wuff, wuuuuuff!{41}
+70f39f84d112381a	Besondere Infos zu {48}Gold Lightan{49}\nin der Figurengalerie.
+710f0ac9c633cf3f	Wow! Du bist stark, {4801}{1}. Ich\nnehme ein paar Dinge zurück!
+713117e8ab3463de	Egal, warum du kämpfst. Steh mir\nim Weg und ich zerbreche dich.
+71773dd2b70ff374	Die 4. Farbe von {48}Yatterman-2{49}\ngibt es in der Figurenauswahl.
+717cdc5a687591ff	Das Symbol {48}Kendamagic{49}\nist jetzt in den Spieleroptionen.
+71a2f726e0e9c6ec	Mach dir nichts vor. All deine Kämpfe\nzusammen sind keinen von meinen wert.
+71a484534354c56d	Genug Training für heute. Du\nwirst jedes Mal besser, Jun!
+71b5f0b6b42f90d5	Das Ende von {48}Ryu{49}\nist jetzt in der Galerie.
+71dde476b3073a3c	Du bist 'n harter Brocken. Sind\nalle Fotografen so wie du?
+71de55083da31da8	... Du willst den Planeten schützen...\n... Deine Kraft reicht nicht...
+71ebf9fde1a75003	Wie schade, dass deine Ambitionen\nnicht so groß sind wie du.
+72136cd7706da51d	Das Ende von {48}MegaMan Volnutt{49}\nist jetzt in der Galerie.
+724a17333803e4ad	Die 3. Farbe von {48}Tekkaman Blade{49}\ngibt es in der Figurenauswahl.
+7257a4b8348642e9	Yaaargh! Komm her! Tekkaman\nweist dich in die Schranken!
+729e9293457a7db5	{41}...??{41}
+729f8f3196e9e652	Wenn du dich austoben willst, komm wieder.\nIch hau euch gern, bis ihr's kapiert.
+72beacc2fe108853	{4a01}{1}\n \n{32}Krach! Pow! Bumm!{32}\n
+72c6c32b0e8a8f58	Ha! So ein Entlein wollte die große,\nschöne Doronjo besiegen!?
+72d67ff2938f9e9d	Ich sähe dich gern ohne diese raue\nSchale, um dein wahres Ich zu kennen.
+72e200039c105137	{4701}{1}Karas\n{41}Ein Übel wie du hat kein Recht zu existieren...{41}\n
+72eb3c711bae97d6	Steh mir nächstes Mal bloß\nnicht im Weg. Verstanden, {4801}{1}?
+72ebd573390c1bdd	Tekkaman\n{41}Hä? Was macht ihr hier?{41}
+738a8e09ca269684	Besondere Infos zu {48}Yatterman-2{49}\nin der Figurengalerie.
+738cee0fce8a7854	Das Symbol {48}Yami{49}\nist jetzt in den Spieleroptionen.
+73c926605b2b5f1d	Frank\n{41}Dieses Foto heißt Ultimate\n All-Stars! Was sagt ihr dazu?{41}
+73f92c8b987525ab	Erst Zombies, jetzt diese angeblichen\nHelden. Denen zeig ich's!
+744e1f539946389a	Astaroth\n{41}Was ist das für ein Höllenlärm!?{41}
+745e0da3a5866140	Keine Sorge, {4801}{1}, diesen Kampf vergesse ich nicht.
+747cbb5a1ee90b58	Die 3. Farbe von {48}Yatterman-2{49}\ngibt es jetzt im Shop.
+747e7dba30a385e9	Siegquote
+748d8f8563e15124	{4701}{1}{41}...ro... Zero...!{41}\n
+74f1af2e30adeaa0	Die 3. Farbe von {48}Tekkaman{49}\ngibt es in der Figurenauswahl.
+751b8a5510c76105	Wow! Bist du so eine Art Android?\nDas muss ich Gan-chan erzählen!
+7541518bedfa7f76	Was für ein komisches Kerlchen! Ich\nverkaufe dich wohl an einen Zirkus.
+754d045881257216	...Das Mädchen ist Baumarkt\nund Waffenladen in einem!
+75758a731ea93223	{48}Frank West{49}
+75b47872bfdf0406	Nicht schlecht... Mach nächstes Mal gleich\nErnst, dann hast du eine Chance. Vielleicht.
+75cabfdd9470af1b	{41}Wir sind die Wächter des Weltraums,\n die Beschützer der Gerechtigkeit!{41}
+75e17c24f761426b	Ein Trugbild überraschte mich, doch dein\nwahres Ich schrie, da wusste ich es.
+75e2f51b017ac6cf	REMIS
+75fc2a82f291a4e7	Roll\n{41}Hey, Tekkaman! Wir helfen dir!{41}
+7678b6c082a59328	 \n \n \nLaden
+7697d19582a33353	Bis heute Abend muss ich ins Labor\nzurück. Morgen ist Müllabfuhr!
+76dd4b8d83f16293	Wir beide schützen die Erde,\nalso hör nie auf zu trainieren!
+7701a688c7bb4153	Schneepiraten 1 und 2\n{41}...!?{41}
+7720d1b2849d1038	Doronjo\n{41}So spricht man nicht mit Höhergestellten!\n Ihr zwei! Schafft mir dieses Pack vom Hals!{41}
+775a9e0d268aca09	Jun der Schwan
+775ffd735c0d01c8	Yatterman{3c}2\n{41}Mir geht's gut. Danke. Ich dachte, das war's.{41}
+7776325fbb096438	Was nützt Unverwundbarkeit,\nwenn du ständig verlierst?
+77863760fa840034	3. Farbe: {48}Batsu{49}
+77b1c4bdf65e9189	Besondere Infos zu {48}Hakushon{49}\nin der Figurengalerie.
+77de856cab0dd5f6	4. Farbe: {48}Yatterman-2{49}
+7875b661b5defeb9	Diesen Artikel kaufen?
+7888f93edce12ec0	{41}Groaaaarrr!!{41}
+78c6caf58736a217	{4a01}{1}\n \nErste Sitzung des Vereins zur\nErschaffung normaler Frauen\n
+78e02ceff350ba4a	Besondere Infos zu {48}Kaijin no Soki{49}\nin der Figurengalerie.
+78fc75b8c2bdbf90	3. Farbe: {48}Kaijin no Soki{49}
+790b5b4078481762	Wow, bist du hart! Zum Glück war ich in Form!
+792a623048ae77f1	Auch die Besten schießen daneben.\nWichtig ist, dass der nächste sitzt!
+79496a615768d3f1	Du bist 'n Weltraumritter? Der\nLook käme in der Bronx nie an!
+7961df582d4af963	Deine Leidenschaft strahlt wie die\nSterne. Fast hätte ich gezögert...
+796952a468c02016	Die 3. Farbe von {48}Gold Lightan{49}\ngibt es jetzt im Shop.
+79b7375a80c8141f	??\n{41}... Mein Sohn...{41}
+79d4bb90d8f38756	Pilot\n{41}...{41}
+79ee4762f7af4a87	Vor Yatterman und Yatter-{4801}{1} kann\nsich das Böse nirgends verstecken!
+7a129409d29e2dfc	Sorry, {4801}{1}! Als Feind von Viewtiful Joe\nwar deine Niederlage besiegelt!
+7a41cef4dc94e6c0	Putzen ist für Schwache, nicht für\nSchöne. Nimm den Mopp, es gibt Arbeit. ♥
+7a51a9463bd1a703	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {6b5}:Stimme {67f}:3D-Modell {680}:Farbe {6b6}:Zurück
+7aa14cfd8999f2a4	Hä, ich hab gewonnen...? Das\nNahkampftraining hat was gebracht!
+7aaca9adc1c2ba8b	Wusste ich's doch. Diese\nKleidung ist in Mode, nicht wahr?
+7b0a69bdc9aab74f	Pilot\n{41}W-Wer bist du!? Was machst du da!?{41}
+7b781c68cb94d1d3	Du scheinst eine schwere Last zu\ntragen. Weiß dein Team davon?
+7b7cd7b407784f60	Alles okay, {4801}{1}? Ruh dich aus, den\nnächsten Kampf übernehme ich!
+7b877a652af22b00	Wenn ich es richtig verstehe, bist du\nWachmann... Stellt die Firma das Schwert?
+7ba57b596db1e906	Das war weniger lustig als gedacht.\nWollen wir uns nicht entspannen?
+7bad50461bd14823	4. Farbe: {48}Hakushon{49}
+7bb646b0413a5f86	Sexy Schurkinnen kenne ich genug! Du\nbist übrigens viel heißer als Doronjo.
+7bcb8b4553aa55e0	Oh nein, dein Umhang ist zerfetzt! Soll\nich ihn fli... Was? Der muss so sein?
+7bd5a9115c3fa833	Die Dorombo-Bande bleibt mir im Kopf...\nals die miesesten Ganoven aller Zeiten!
+7c66c4730ed5bf5f	{6c0}{6bf}:Figur {6b9}:Blättern {6b8}:Kategorie {6ba}:Stimme {6bd}:3D-Modell {6bc}:Farbe {6bb}:Zurück
+7c77b2271047e0bd	Jetzt weißt du, dass Hurricane\nPolimar unbesiegbar ist!
+7ca51153114aa64e	Befreie die Leidenschaft in dir.\nZeig mir, was du verbirgst...
+7cd24230a713558d	{4a01}{1}\nViel Glück, Ippatsuman!\nDie Welt zählt auf dich!\n
+7ce21985fcf5aa15	Ein Anführer muss ruhig bleiben, aber auch\nsein Team anspornen. Lern, deinen zu achten.
+7cedff10232c161e	Du bist hart wie ich, aber so\ndurchgeschüttelt hat dich noch keiner, was?
+7d61f07b5c840e7a	{4701}{1}Lightan\n{41}Die Dimension stabilisiert sich... Die\n Realität sollte sich normalisieren.{41}
+7d630783eee3939a	{41}Tatsumaki Senpukyaku!{41}
+7dce75ebdb534bfb	Blauer Oni oder grün und blau geschlagener\nOni, egal! Mir widerspricht keiner! Klar!?
+7de0baae0f7498eb	Geben wir unser Bestes, um die Erde zu schützen!
+7dee9c9dc7840f8f	Pilot\n(Warum... warum bin ich hier? Wozu das alles?)
+7e0bdf08348d75fc	3. Farbe: {48}Roll{49}
+7e1d2dc0b777ea3c	Sieh dir {48}Spezialillustration 3{49}\nin der Illustrationsgalerie an.
+7e6276232d3aa563	Dich zu treffen ist der größte\nKnüller meines Lebens!
+7e9ce1e4f67df2eb	Komische Typen bin ich gewohnt!\nKomm jederzeit wieder! Hyaagh!
+7ebfdf238bcfefff	Mein Job ist es, Gefahrgut zu beseitigen,\nund du bist wandelndes Gefahrgut!
+7ec8cb0cd93bc462	Friender deckt mich auch von weitem! Wir\nbesiegen dich, selbst wenn du fliehst!
+7edb80d38089d3f5	Du bist stark für so einen Schmalen,\nCasshan. Halt dich nicht zurück!
+7ee72ad83089df82	Ergibst du dich brav oder muss\nich noch mal zuschlagen?
+7eedd9da0435e09b	...Deinen Schmerz mag ich mir nicht\nausmalen... ...Freunde und Familie zu jagen...
+7f031f41ff310731	Du nimmst den Kampf nicht ernst.\nDeine Gegner waren wohl schwach.
+7f149202cd28a814	Tonzura\n{41}Könnte es sein... dass uns\n jemand zuvorgekommen ist?{41}
+7f3b3aca9ff9e5d0	Du... beherrschst den Blitz...? Einen\nMoment hielt ich dich für einen Dämon!
+7f3e55210f999762	Roll\n{41}Gut! Prima gemacht! Mal sehen, was\n noch... Los, alle fegen das Labor!{41}
+7f8262b3445421df	Ich bin noch nicht gut genug...\nIch muss besser werden!
+7fdd39646400d61e	Keine Ahnung, was dir passiert ist,\naber es war hart. Viel Glück, Mann.
+7ffe7c984e646bfe	Mein Leben gilt dem Sieg über die Radam.\nSie nahmen mir Familie und Leben.
+800cc646537dca36	Das Ziel ist egal. Wichtig ist, dass\ndu deinem eigenen Weg folgst!
+80359f00faeb226d	Karas\n(Die Stadt braucht einen Karas...\n Ohne Stadt kein Karas!)
+803d6455034ef60c	Casshan\n{41}Etwas in mir ist anders. Ich kann\n noch kämpfen! Mit Willenskraft\n gibt es keine Grenzen!{41}
+808b76e0004664de	Galerie: {48}Ryu{49}
+80f98187894f28bd	Aus meinen Augen! Mit einem miesen\nHochstapler verschwende ich keine Zeit!
+810d94063759ad10	Jun der Schwan\n{41}Was!?{41}
+8153f666537ff541	Daigo-Tempel (Kirschblüte)
+81a05cd230b21438	Gut gemacht, Yatter-{4801}{1}! Was? Ich\nsoll dich nicht so nennen? Warum?
+81e9d1cfcfeab70d	Du warst sauer und schlecht\nangezogen. Ich dachte, du bist von der\nDorombo-Bande. Bist du nicht, oder?
+81f05ce485a9d75d	Sokkyu Go\n{41}Ich frage mich... Wie weit käme ich,\n wenn ich Körper und Geist trainiere?{41}
+8219d91e92ea0165	Deine Kanonen sind stark, aber\nlahm. Meine Fäuste sind Blitze!
+822e6beb218c0f41	{6b9}:Wählen {6ab}:Ansehen {6ac}:Zurück
+823c4534e27d69f4	Das Symbol {48}VS Caliber{49}\nist jetzt in den Spieleroptionen.
+8251b5d594efdf78	Sokkyu Go\n{41}Beschlossen. Ich trainiere richtig!\n Dann wird Ippatsuman noch stärker!{41}
+82a61a9839cc7bef	{4a01}{1}\n{4600}\n{4701}{1}{32}BZZZZZZ!{32}\n{4701}{2}\n
+82c34079dc4c1e11	Polimar\n{41}Hyaah! Ki-yah! Hi-yaah!{41}
+82e8606b732f4c60	4. Farbe: {48}Alex{49}
+834dce07ef7fb58e	Galerie: {48}Karas{49}
+835cd01fcb448d17	Galerie: {48}Saki{49}
+83d47cefdee5ef86	...Auch wer kein Mensch ist, kann\nmit Mut... ...wohl stark sein...
+84007c3107ba8cce	Dave\n{41}...{41} (Schurken, die ihr euch von der\nWeltherrschaft ausgeschlossen fühlt,\nkommt zu uns!)
+84090086af10485a	Uff! Mit Konzentration bin ich den Kugeln\nausgewichen! (Das ist übrigens geschummelt!)
+840cd11b41501a8e	Was machst du hier? Du bist\neine Haushalts-Reploid... Geh\nheim, bevor du kaputtgehst.
+8435d595a1e99ca6	Viewtiful Joe\n{41}Juhuu! Dich hat's voll erwischt, Monster!{41}
+84505af830386b58	Ein echter Mann verlässt sich nicht\nnur auf Waffen, er nimmt die Fäuste!
+845f70c986fe0ef9	Die Taiyo-Schule? Gab's da\nnicht Schlägereien? Und jetzt?
+847fc11224cbcc4f	Ken der Adler\n{41}Der Kerl war keine Minute still.{41}
+8496d3d5b1754dc4	{4701}{2}Ken der Adler\n{41}Die Dimensionsenergien\n sind noch in Bewegung!{41}
+84a1d6580d1781db	Diese Fäuste zermalmen Stahl und\nBerge. Da hilft dir auch kein Block!
+84b4521fdd246ac6	Dass nur Träume dich tragen, stört mich\nnicht. Hauptsache, du langweilst dich nicht...
+84b873f3bbbac884	Viewtiful Joe\n{41}Ich kann nie wieder mit diesen\n japanischen Anime-Superhelden kämpfen!!{41}
+84d292064d15d2c7	Argh! Mir ist noch schwindlig... Im\nKampf gepackt werden, wie nachlässig!
+84e6172fa758cb59	Gut, dass du alle Angriffe ausprobierst.\nMit Erfahrung wirst du besser.
+84e7242f0d769fc2	Das Symbol {48}Fröhliches Schwein{49}\nist jetzt in den Spieleroptionen.
+84ea2fa145d42600	Soki\n{41}Keine Entschuldigung, mein\n Freund! Dafür lebe ich!{41}
+858b1f2a225c4f0f	Du nennst dich Ninja, aber du fällst\nauf. Stört dich diese Kleidung nicht?
+85b2ea2754026ca2	Boyacky\n{41}Wer hat das gesagt? Warst du das?{41}
+85baae073012476b	{48}Tekkaman Blade{49}
+85bf148118dd9425	Oh oh. Roll wird sauer, wenn\nich keine Munition spare...
+85c0587a5a61c904	Die 3. Farbe von {48}Joe der Kondor{49}\ngibt es in der Figurenauswahl.
+86038a309a917157	Sieh dir {48}Arche von Yamato{49}\nin der Stage-Galerie an.
+86047a625a63464a	Die 4. Farbe von {48}Tekkaman{49}\ngibt es jetzt im Shop.
+861b7f24f1925381	Geist-Bilstein\n{41}Ooooh...! Hayatoooo...! Töten...! Zerstören...!{41}
+862a4d8772605429	Ein wahrer Krieger kämpft eins\ngegen eins, nicht in Überzahl.
+864e36eaea518543	Blind losstürmen bringt nichts.\nKonzentrier dich, dann greif an!
+865d837c232c950a	Ah, der Mopp. Gute Waffe gegen normale\nZombies. Robust. Es gibt Schlechteres.
+8673b44351768842	Batsu\n{41}Moment! Ich weiß es wieder! Du\n warst das! Du wolltest mich vom\n Berg werfen! Spinnst du, Papa!?{41}
+8691c5d69186108d	Jaaa! Tut das gut! Etwas\nBewegung ist gut für die Haut! ♥
+86995eb63f40e287	... Wer einen Karas verletzen\nwill... ... will die Stadt verletzen...
+869d1619a146e050	Pilot\n(Alle anderen hatten Feuer in den\n Augen, einen Grund zu leben...)
+86b15b22d24a29d2	Die Galerie von {48}Yatterman-2{49}\ngibt es jetzt im Shop.
+86f07a87e632bab1	Ich knack deine Deckung und du\nhaust ab. Du bist echt anstrengend!
+86fcfa9f19c29825	Saki\n{41}Alle mal herhören! Versteckt\n euch und bleibt, wo ihr seid!{41}
+871f23e06d5a3174	Wow! Das war klasse! Halt dich beim\nnächsten Mal nicht zurück, okay?
+8733cdfeb809989d	Das Symbol {48}Sakis Brustemblem{49}\nist jetzt in den Spieleroptionen.
+8738fc3739304069	W-Was für Raketen... Damit würde ich\nmich beim Graben selbst verschütten!
+8755b46aa014eb1f	Du bist keine Naturgewalt, aber du hast\nein gutes Herz. Das ist ein guter Anfang.
+876a6a0cab9c5766	Ich liebe den Sternenhimmel! Ich\nschütze ihn, auch mit meinem Leben!
+8772483347ab0a9f	Du hast die Kraft eines Dämons? Klingt spannend,\naber ich habe nur Zeit, dich zu besiegen!
+878c98e115f07efe	Die 3. Farbe von {48}Viewtiful Joe{49}\ngibt es jetzt im Shop.
+87a9d9e0bcd34aee	Erbärmlich! Nur wahre Schönheit\nsiegt, und die verkörpere ich!
+87f21529e6d5f86f	Das Symbol {48}Servbot{49}\nist jetzt in den Spieleroptionen.
+883d4a176149e6a6	Zusammen oder einzeln, egal. Ich\nsauge euch so oder so das Leben aus.
+885636fcc1009238	Das Symbol {48}Mega Buster{49}\nist jetzt in den Spieleroptionen.
+885dfa3ec26207e8	Die 4. Farbe von {48}Morrigan{49}\ngibt es in der Figurenauswahl.
+886cf391abbde9fe	Die 4. Farbe von {48}Ryu{49}\ngibt es in der Figurenauswahl.
+88a166a8b762684e	Ich tadle deine Gerechtigkeitsliebe\nnicht. Aber stark macht sie nicht...
+88a8971afe6aaa79	Ich habe noch so viel zu tun. Für\nKämpfe mit dir fehlt mir die Zeit!
+88bce35165745246	Wer kämpft denn in Latzhosen? Die\nhättest du im Schrank lassen sollen.
+88c345da35fd6089	Auf Distanz hätte ich verloren.\nDarum habe ich es schnell beendet.
+88e206681ae8218c	Das Symbol {48}Symbol der Freundschaft{49}\nist jetzt in den Spieleroptionen.
+88ef2a2a90b34dae	Die Rache frisst dich so auf, dass\ndu das Wichtige nicht mehr siehst.
+89184b190b480bdb	Angriff um Angriff... Da möchte man\nsich lieber woanders vergnügen.
+8934b085c9e29fd4	Galactor-Soldat\n{41}Gyaagh!{41}
+893cae29c96db969	Das Symbol {48}Fledermaus{49}\nist jetzt in den Spieleroptionen.
+89428ceeb1b51fe3	Unsere Arbeit ist geheim. Ich\nmuss den Film beschlagnahmen.
+897b4a6208882968	{6c0}{6bf}:Figur {6b9}:Blättern {6b8}:Kategorie {6bb}:Zurück
+897ec4ee1dccd0dd	Fiona\n{41}Hä? Was?{41}
+89825e6dec804724	Tekkaman\n{41}Nicht so schüchtern. Du\n warst toll. Was für ein Kampf!{41}
+8992cc78ee09aef4	Du erkältest dich noch mit so... so\nwenig an. Hast du keine Jacke?
+8a04ad5a7bae5561	 \n \nDer Wii-Systemspeicher ist beschädigt.\nSiehe Wii-Bedienungsanleitung.
+8a1fced9d4b38019	Einst fürchtete man Musketen.\nHeute sind sie nur Licht und Lärm.
+8a33f9536c57eb90	Juhu! Das Tontaubenschießen\nwar doch zu was gut!
+8a55382466b4b403	Sieh dir {48}Brennendes Ödland{49}\nin der Stage-Galerie an.
+8a8df0e054529b05	{4a01}{1}\n \n{32}Tipp, tipp, tipp{32} ENTER!\n
+8abdba2e99d49eb0	So stark und so arm! Ich fasse es\nnicht. So ist das Leben, wie man sagt!
+8ac4a29f6ad59452	Ich will deine vor Leidenschaft glühende\nSeele. Diamanten sind für gewöhnliche Leute.
+8af32e9b6836deea	Wenn ich meine Seele für gefestigt\nhalte, belehrt mich jemand wie du.
+8afb62501cb66625	Die Galerie von {48}Frank West{49}\ngibt es jetzt im Shop.
+8b1295dd578a4474	Hurri-CAAAAAAAAAAAAANE!
+8b214130f517f59d	Was mich antreibt? Hmm... Ich\nputze so gern Dr. Lights Büro!
+8b2cb1ba08be1306	Pilot\n{41}Ein Turnier...?{41}
+8b3606433e184fb8	Anzahl der Kämpfe
+8b81f0c1c173e2d9	{41}Was weißt du schon, du Hohlkopf!?{41}
+8b8672eccf33562e	Kommt uns mal im Labor besuchen! Mein\nBruder und Rush würden sich freuen!
+8c0568190d6b5dd8	Keine Interviews. Und sprich mich nie wieder an.
+8c0985f2738c7c39	Aua, aua, aua! Warum haust du\nso fest? Immer mit der Ruhe!
+8c2b63868df03d25	So jung und willst die Erde schützen?\nAch, die Jugend und ihre {41}Gerechtigkeit{41}.
+8c31664e693f4b2c	Gib auf, bevor es wehtut. Fordere\nmich ruhig heraus, ich gewinne immer.
+8c6a332e1f488b6b	Du bist ein Held der Gerechtigkeit, aber deine\nSprüche sind mies! Toller Auftritt, trotzdem!
+8cb49ac83c7d8b5a	Galerie: {48}{4c02}{37}{46}Daigo-Tempel (Kirschblüte){4c02}{41}{46}{49}
+8cd395e4f44f82b2	Mist. Du hast nur geschossen!\nSammle wenigstens deine Hülsen auf!
+8d6be6cd5b5d9220	{4701}{1}Roll\n{41}Ein Erdbeben?{41}
+8dab4b7867e87ac8	Die 3. Farbe von {48}Ryu{49}\ngibt es in der Figurenauswahl.
+8dff7eb8fe03369a	Du bist schnell, okay. Aber dein Lehrbuchstil\nhilft nicht gegen den, der es schrieb!
+8e01d0d7092723cf	TRAINING
+8e02b632ea8474a3	Das Symbol {48}Gesicht von Gold Lightan{49}\nist jetzt in den Spieleroptionen.
+8e1d17249c391ad1	Du willst dich nicht ändern. Die erste\nLektion hat wohl nicht gereicht.
+8e36d977e83c8789	B-Bitte! Mach dich nicht über mich lustig!
+8e3bdd3a57707508	Deine Kleidung kommt aus dem\nHelm? Kann man die so waschen?
+8e43dd938c534e4f	Komm, so fest war das nicht!\nHör auf zu schauspielern!
+8e59fb93935c4573	Du hast vielleicht mehr Geist,\naber nicht so viel Mumm wie ich!
+8e69956fb46b4f03	Gute Arbeit, {4801}{1}! Weiter so bei der nächsten Mission!
+8e8042c4efbd6b85	Die 4. Farbe von {48}Casshan{49}\ngibt es in der Figurenauswahl.
+8e9fc634e70973ab	Meine Vogelrakete jagt das\nBöse und löscht es überall aus!
+8ea0c7c515a20a83	Du suchst jemanden, der mir ähnlich sieht?\nSchon gut. Leider kann ich nicht helfen.
+8eaadfa271d82018	Nimm's nicht persönlich! Ich\nkämpfe für die Zukunft der Erde!
+8edb000eb17afb04	Tonzura\n{41}Hä?{41}
+8ef80e0919aee0d4	Galerie: {48}Yatterman-2{49}
+8f0808601f70b5fc	Das Ende von {48}Frank West{49}\nist jetzt in der Galerie.
+8f097ea756b691eb	... Beschützt auch du diese Stadt...?
+8f0e762254815cb5	... ... ... Wie du willst... ... Dein\nWunsch ist mir Befehl, Yurine...
+8f14cc141c48b46f	Das war völlig fair. Was? Sieg\nist Sieg! Sei still und geh heim!
+8f51460a0dffe0f3	Du erinnerst mich an Data, so voller Energie.
+8fb0c38497c80040	Komische Waffen... Ich\ndachte, das wäre Putzzeug...
+8fd9e2b0e23279b0	Wow, zweimal ich!? Verrückt. Und wenn\nich ein Foto mit mir selbst mache...
+8fe9966199be039c	Prinzessin Devilotte\n{41}Wo immer Gutes geschieht, wird\n Prinzessin Devilotte es vernichten!{41}
+9067333d033b396f	{6b7}Wählen {6b5}OK {6b6}Zurück              
+9083361028041962	Dachtest du, der Trick klappt?\nEine Kopie besiegt mich niemals!
+9090f9b9f2492f5d	Soki\n{41}Macht euch bereit!{41}
+90da02cd90c18aa0	{41}Wenn Casshan scheitert, wer schafft es dann?{41}\nSoll das ein Witz sein? Ich, Viewtiful Joe!
+90f1dd6798e52319	Wissenschafts-Ninja? Nie gehört. Ist\ndas ein Vogelbeobachter-Verein?
+90fcc4a908bf5de4	Sokkyu Go\n{41}Ryu... Alex... Chun-Li... Batsu...{41}
+912094daa1220a1b	{48}Extravideo{49}
+913bb20ad84da2d8	Das war 'ne Prügelei! Aber du\nmusst nicht so fest zuhauen!
+915a655ae2e87707	Ken der Adler\n{41}Genau, Joe. Wir retten so\n viele Leben wie möglich!{41}
+91ad2d9de43e06a5	Mun-Mun\n{41}Vom Schneidebrett bis zur Rakete, Skull\n Lease ist da! Das ist das ultimative böse Trio!{41}
+91ae8ecdf3ccffb8	Besondere Infos zu {48}Jun der Schwan{49}\nin der Figurengalerie.
+91b1324f6999fc50	3. Farbe: {48}Ryu{49}
+91e790d66ac0cbf5	Da bist du ja, Joe! Geh zurück zur\nBasis und entschuldige dich bei Ken.
+91f37d6f85c9c382	Die 4. Farbe von {48}Roll{49}\ngibt es in der Figurenauswahl.
+91fdea8c7b8428c2	Mein Vorgänger hatte eine Waffe, die\nihre Form ändert. Ist es dein Arm?
+92076f4e0d923612	Ich bin der Schnellste im Team,\nund du hast mitgehalten! Ich habe\nStraßenkämpfer unterschätzt!
+9241801ce57ce9f5	Das Ende von {48}Tekkaman{49}\nist jetzt in der Galerie.
+92680db1a0a0c4ac	Ich will deine Tränen sehen und deinen\nZorn hören! Alles, was dein ist, wird mein!
+92845b2935dda7b6	... Verschwinde... ... Geh dorthin, woher du kamst...
+9293ec911ba30d23	Santana\n{41}Genau! Auch in einer verrückten Welt\n wollen die Leute feiern und wetten.\n Bist du dabei? Das macht wach!{41}
+929579c21e06bd7a	Das war alles? Mit etwas mehr Mühe\nhättest du eine Chance gehabt...
+92aa721aa4b67e5e	Selbst zu dritt besiegt ihr mich nicht.\nIch schlage das Böse um jeden Preis.
+92afffb7d82f3423	Ich bin dein Vorbild? Echt? Warum\ngreifst du mich dann grundlos an?
+92b431f672af0333	Chun-Li\n{41}Und ich wiederhole: Normale Mädchen\n laufen nicht bewaffnet herum!{41}
+92d6eb0913780898	Die Galerie von {48}Joe der Kondor{49}\ngibt es jetzt im Shop.
+930ef884dac66558	Roll\n{41}Einspruch! Waffen gehören zum Leben\n einer Frau. Man muss sich wehren können.{41}
+9320c5c77638fd7f	{4a01}{1}\n \n{32}BAM!{32}\n
+935ebe1ad476837e	Na? Verschwindest du oder\nwillst du noch eine Runde?
+9362194051923ecc	Du siehst aus wie ein Teenager!\nMüsstest du nicht in der Schule sein?
+93813f76a6e2c4fb	Sprengexpertin zu sein ist stressig.\nDiese Kämpfe entspannen mich!
+938505b0de7fdafc	Neugier ist eine Tugend. Aber wenn\ndu so viel riskierst, verletzt du dich.
+939a228f38b6cdbc	Sieh dir {48}Yattermans Werkstatt{49}\nin der Stage-Galerie an.
+93b309aa50c6b073	{48}Intro-Video 2{49}\ngibt es jetzt im Shop.
+93ea7c2d6d97a028	Du gehst mir auf die Nerven.\nBleib weg. Du ekelst mich an.
+93f4375dcba968a0	Akane\n{41}Da ist es! Astaroths Schloss!{41}
+94203203349c12f4	Morrigan\n{41}Nein... Bleib da. Oh ja. Sei brav\n und... rühr dich... nicht... ♥{41}
+94775bcb08bbbf12	Galerie: {48}Ken der Adler{49}
+94ae9da2bc3f3d59	??\n{41}... Du... ...hast die Mission nicht\n beendet... ...Ja... Sie ist noch da...{41}
+94bac5a5649e2067	Das Symbol {48}Casshan-Emblem{49}\nist jetzt in den Spieleroptionen.
+94ef7ccb717fdf83	Hey... Hey... Was für ein Biest!\nB-Bist du sicher ein Mensch?
+9523ff7051bd6702	Ich bin Joe der Kondor, Wissenschafts-Ninja.\nMerk dir, wer dich verprügelt hat.
+95401ba93cc9cc43	Die 3. Farbe von {48}Casshan{49}\ngibt es in der Figurenauswahl.
+9571dc9e51fb7917	{6b7}:Wählen {6b5}:OK {6b6}:Zurück
+9573e4c64bd8a281	I-Ich kann nicht mehr! Ich hasse\nHunde! Sorry, ich muss weg!
+9586f3500aca984b	Hey, Babys spielen nicht auf\nder Straße. Diese Gören...
+95c49622e6ebc605	Interessant... Auch deine\nVerwandlung ist zeitlich begrenzt.
+961883ca6cf8dc95	So alte Technik hat gegen\nTekkaman und Pegas keine Chance!
+9622d130427eb3ca	Sieh dir {48}Ödland{49}\nin der Stage-Galerie an.
+962c5fb9c1475798	Galerie: {48}Jun der Schwan{49}
+9688547bd10501ef	{6b9}:Wählen {6ba}:Kaufen {6bb}:Zurück
+968e0a104e61067b	Niederlagen
+96af5f8e8f132081	... Die Pflicht eines Karas... ...\nist es, die Stadt zu schützen...
+96be1064e9276ea3	So ruhig bei so irren Angriffen? Ob ich\ndich noch einmal schlage, weiß ich nicht.
+96d9aacca9e59b67	Ups! Ich hielt dich für einen Roboter...\nDa war jemand drin... Bist du sauer?
+96f568f9d68eca4b	Die 3. Farbe von {48}Saki{49}\ngibt es jetzt im Shop.
+978c30c67c9dc409	Huitzil\n{41}AUFTRAG: LAKEN WASCHEN, ERLEDIGT.\n BETTWANZEN REDUZIERT UM 97%{41}
+97a37c506df25c25	Kaufe Dinge\nmit deinen Zenny.
+97b498d3ca0fa424	Ergib dich friedlich. Ich gehe ungern\ngrob mit einer unbewaffneten Frau um.
+97d77ce1388894b3	{48}Spezialillustration 4{49}
+97f1a3651921dbb6	Hier gibt's bestimmt eine Story, und ich finde sie!
+9809fb1666dae7e1	Sieh mich nicht so an! Zieh ruhig\nGrimassen, du hast verloren!
+981aa8ca13bb84be	Teamgeist ist das Wichtigste!\nVertrau deinem Partner mehr!
+981ee7a7b0ec4d64	{6b7}:Wählen {6b6}:Zurück
+98250323cf0bec55	Was für eine Kraft! Roll, hast du heimlich\nmeinen Mega Buster verbessert?
+9847341b70e8997c	... ... {4801}{1}... ... Sag mir... Warum kämpfst du...?
+9893c61be7ce6c14	Du hast echten Gerechtigkeitssinn!\nWillst du Yatterman-3 werden?
+9897d8e0bdf434fa	Du stehst nur da und wartest.\nDu bettelst ja um Angriffe.
+98db4b9b1ac68a03	Das Schwert ist wie aus 'nem Sci-Fi-Film!\nIch kapier nichts, aber es ist megacool!
+9901a120abc4191a	{6b2}{6b1}:Figur {6b8}:Kategorie {6ab}:Ansehen {6ac}:Zurück
+99c33fb8df2d2fe6	Mit so einer gewöhnlichen Waffe\nbesiegst du keinen Neoroider!
+99d4b7ef4bf1bd33	Joe der Kondor\n{41}Wo immer ich das Böse finde, vernichte\n ich es mit meinen Vogelraketen!{41}
+99eba826c7bd0e7f	Du bist nur eine Maschine ohne Herz.\nAls kämpfte ich gegen eine Marionette!
+9a0009784245c007	Besondere Infos zu {48}Saki{49}\nin der Figurengalerie.
+9ab23a7d3672aa04	Geist-Bilstein\n{41}Ooooh... Yaaaaa...!{41}
+9ad2d4bb5cec6a01	Das Ende von {48}Batsu{49}\nist jetzt in der Galerie.
+9b030b611fa55a4a	Galerie: {48}Alex{49}
+9b1222d2bb9a9ed5	Vom Weltretten versteh ich nichts,\naber müssen wir denn kämpfen?
+9b266309f548090f	Du hast mich unterschätzt, weil ich\nein Mädchen bin? Selber schuld!
+9b423f2079087699	Das Symbol {48}Polimet{49}\nist jetzt in den Spieleroptionen.
+9b5d3fed0fd175d5	Polimar\n{41}Solange es Böses gibt, ruft\n man meinen Namen! Hurricane\n Polimar bestraft die Schurken!{41}
+9b9c2bd85089887c	... Wer schickt ein Spielzeug...\num einen Karas zu töten...?
+9c1215f9fea5c35b	Wo immer das Böse lauert, löschen\nwir es aus! Das ist unser Motto!
+9c19dd1d69aee787	Intro-Video
+9c1ce0c01dbddb0d	Ich dachte, du schaust gern Filme, nicht\ndass du so kämpfst. Nicht schlecht!
+9c4c7e569eab346c	Tenkai\n{41}Die Dimension ist aufgerissen. Einer dieser\n Risse könnte unserer sein. Glaube ich... Hmm...{41}
+9cce7c192a111084	Pilot\n{41}...!{41}
+9cd7512328a15582	Das Symbol {48}Dokurobei-Emblem{49}\nist jetzt in den Spieleroptionen.
+9cd796bd7bb4f246	Festgenommen wegen Behinderung\nvon Interpol und Sachbeschädigung!
+9ce92a00279a4aa1	Schämst du dich nicht, in\ndeinem Alter so rumzulaufen?
+9d0b5136490addac	Manabu\n{41}Verlass dich nicht nur auf harte\n Schläge. Üb deine Combos und\n mach ab und zu eine Luftcombo.{41}
+9d0eff041b0337bf	3. Farbe: {48}Hakushon 2{49}
+9d30dd5b557a3329	Wenn du aufgibst, ist es vorbei.\nWärst du dann stolz auf dich?
+9d435e6f5d9e55c7	Das Symbol {48}Pegas{49}\nist jetzt in den Spieleroptionen.
+9d6366c7681efdf6	Schlussillustration 1
+9d6a32c76824c448	Schlussillustration 3
+9d6d98c76827a771	Schlussillustration 2
+9d977b0f64053473	{6bb}:Zurück
+9db3339ae5daa2ce	Deine Schläge rasen vor Zorn. Doch\nmeine Flamme löschen sie nicht!
+9dde92047a14607a	Gleiche Maschine, aber wir\nwissen beide, wer besser fliegt!
+9de26299d3892555	Ich habe deinen Stil komplett\nanalysiert. Deine Siegchance ist null.
+9dff434cfa3be12b	Diese {41}Blitztritte{41} sind unglaublich.\nDie kommen in meine Daten.
+9e38dc9eaef6aadc	Sehe ich dich wieder, sorge ich dafür,\ndass du niemanden mehr belästigst.
+9e394f0d38ff0608	Artikel gekauft.
+9e3d96afde5f6bad	3. Farbe: {48}Yatterman-1{49}
+9e66a8b4e8817ac1	{41}Gyaargh!! Gya-uugh!?{41}
+9ee8bce3510f80f7	Frank\n{41}Ein Titel? Hmm...{41}
+9f2cbe1518e4a44e	Besondere Infos zu {48}Ken der Adler{49}\nin der Figurengalerie.
+9ffa3ad56bae70e0	Boyacky und Tonzura\n{41}Mit Vergnügen!{41}
+a00d1aea0b64beea	Extravideo
+a034aea2423ced26	Die 4. Farbe von {48}Tekkaman{49}\ngibt es in der Figurenauswahl.
+a039c8eb5c132a7c	EXTRASPIEL
+a06cfbb0bee17392	Mann, wie im Comic. Pat und\nTom glauben mir das nie...
+a075d1c32ab964a8	Du weißt, warum du immer\nverlierst. Lern aus deinen Fehlern.
+a077ebb6825c4d72	Die 3. Farbe von {48}Batsu{49}\ngibt es jetzt im Shop.
+a0c994b2001adf45	Du hast nicht genug Zenny\nfür diesen Artikel.
+a0e1a82a2cfc01d0	Galerie: {48}Morrigan{49}
+a12a271b1c83efa5	Die 3. Farbe von {48}Chun-Li{49}\ngibt es in der Figurenauswahl.
+a134e1f724a87cbb	Jun der Schwan\n{41}Es gibt noch andere auf dieser\n Welt, die so böse sind wie Galactor.{41}
+a163255f77b84f00	{4701}{1}Lightan\n{41}Meine Arbeit ist getan. Ich kehre in die\n Welt der Roboter zurück. Aber vorher...{41}
+a16b5a02f8c23c50	Jessie\n{41}Da bist du ja, Frank. Ich hab dich gesucht.{41}
+a197060c286c3486	... Ein Adler in Menschengestalt...? ... Du wirst\nbereuen, einem Karas begegnet zu sein...
+a1a3f74a2f999cfa	Jetzt kennen wir unsere Kraft\nund können richtig anfangen!
+a1b3891b59a9e007	Waren das Warnschüsse? Wenn ich\nmich ergeben soll, dann zwing mich!
+a1b519dccc09fe8e	{4a01}{1}\n \n{32}BAM!{32}\n
+a1d00e8216cd4e9e	Rauchen schadet dir und anderen! Sag nein!
+a1f5ac903265e4f5	Hewie\n{41}Wuff, wuff!{41}
+a2216509cb8e463e	Joe der Kondor\n{41}Galactor ist nicht die einzige\n böse Organisation! Willst du mich\n nach jedem Kampf ausfragen?{41}
+a22e8875435c54e5	Viewtiful Joe\n{41}Nein! Das darf nicht sein! Die\n Wissenschafts-Ninja! Und Casshan!\n Und der megacoole Polimar!{41}
+a23decb86e23fb20	Sorry, Kleiner. Dich zu\nschonen wäre nicht männlich.
+a2b2bf2e41d3ad92	Casshan\n{41}Ich habe keine Wahl!\n SUPER-ZERSTÖRUNGSSTRAHL!{41}
+a2e2344f8d0795fa	Dieses VS ist perfekt ausbalanciert: Gewicht,\nKraft, Mobilität. Darum hast du verloren.
+a341b9a00e07e87d	Jemand, der Ivan werfen kann...\nSoll ich lachen oder weinen?
+a34b7ccc6e2ae563	A-Alles okay? Ich glaube, da hat was geknackt!
+a36dfeca751cc8ef	Oooh... Ich würde mich nicht bewegen. Die\nGrenze von Lust und Schmerz ist so zart.
+a3d6dc6ca48fcc6f	Hä? Oh, Verzeihung. Du erinnerst mich\nan jemanden, der mir sehr lieb ist.
+a3e5a78570193b87	{4c02}{3c}%CROSS GENERATION OF HEROES{4c02}{46}% {3e} Poster
+a406164a43d658df	Du schießt... in alle Richtungen los.\nKampfregeln hast du nie gelernt.
+a4275aa0694fb8ab	Die 3. Farbe von {48}Chun-Li{49}\ngibt es jetzt im Shop.
+a475da914986e08c	{48}Frank West{49} ist jetzt spielbar.
+a47dbb2691433e14	Ryu\n{41}Ich kann mich nur in jedem Kampf\n selbst übertreffen. Los, Pause vorbei!\n Zeig, was Hurricane Polimar kann!{41}
+a47f8971f5b4f0ae	Warum ich kämpfe? Damit das Böse fällt\nund das Gute belohnt wird! Ist doch klar!
+a4847c9ebcc84e56	Batsu\n{41}Ist das mein Kampfgeist!? Sieht aus wie eine\n Flamme! Eine Aura! Papa, was ist mit mir los!?{41}
+a4b6c5c465e0bc87	Ein Mädchen in deinem Alter fuchtelt nicht\nmit so was! Der Stab ist beschlagnahmt!
+a4e22d309827cdcf	Wie erwartet sind die Angriffe des\nberühmten Ken der Adler gnadenlos.
+a51481207c94399d	Yatterman{3c}1\n{41}Ai-chan...!{41}
+a55af90e44d369d1	Nach den ganzen Schlägen brauch ich Eis\nfür die Hände. Bist du aus Stahl, oder was?
+a57066ebbf523b0d	Technik hast du, aber du bewegst dich zu viel.
+a57a08388cb7b7e5	Heh... Für Schwächlinge hab ich keine\nnetten Worte. Hau ab, bevor's wehtut.
+a5c0594d0de77ec1	{4a01}{1}\nCasshan kehrte endlich in seine\nWelt zurück, wo der Kampf gegen\ndie Andro-Armee noch immer tobte...\n
+a5c0ad73328a1272	{4a01}{1}\n \n{32}BA-WUMM!{32}\n
+a5d28aaf2da810de	Zero\n(Ein Traum...? Ich kann...\n mich nicht... bewegen...)
+a600f48c0e11a6de	{48}Zero{49}
+a620bc9a04b0e2d8	Hey, {4801}{1}, nach dem Kampf geb ich dir einen aus.
+a639a3dcaf4ac8e6	{4a01}{1}\n \n{32}Krach! Pow!{32}\n
+a63ca0bfac0da363	3. Farbe: {48}Casshan{49}
+a68b62c95e516d80	Jessie\n{41}Oh... Du siehst dir wieder das Foto\n an. Es bedeutet dir viel, was?{41}
+a6c94a8e666812a8	Haha, gut gemacht, {4801}{1}! Beim\nnächsten Kampf genauso!
+a6d845d97e913421	So ein Kampfeswille! Dein Blick\nging glatt durch meine Rüstung!
+a6f31544ab5a1989	Yami\n{41}Gyaaargh! Yaaarghhh...!{41}
+a711ad99345fb613	Willamette-Einkaufszentrum
+a72c91b47fb09833	Mein Blut kocht! Bist du von\ndämonischer Abstammung!?
+a72cc58560fe068e	Der Schlüssel zum Sieg: Stärken und\nSchwächen des Feindes kennen.
+a73fb446709e37f6	Nicht genug freier Platz\nim Wii-Systemspeicher.\nSchaffe 1 freien Block:\nVerschiebe Daten auf eine SD Card\noder lösche sie.
+a743de50ace93909	Meine Kampfkunst? Ich folge keiner.\nIch improvisiere beim Kämpfen.
+a77e26102d69ddcf	Wer seine Fehler wiederholt, kommt nirgendwohin.
+a781d4725d38290b	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {67f}:3D-Modell {6b6}:Zurück
+a78efbda6df35a60	Das Ende von {48}Saki{49}\nist jetzt in der Galerie.
+a7a08a95489bb69c	Das Symbol {48}Viewtiful-Joe-Emblem{49}\nist jetzt in den Spieleroptionen.
+a7b024ae98e8fb6f	Schneepirat 1\n{41}Äh... Äh... Ich... also...{41}
+a7b722f92083f6ca	Siehst du, wie jemand wie ich\ndeine Träume zerbrechen kann?
+a7c2ee2757d3de6e	Karas\n{41}... Kehr ins Reich der Schatten zurück, Dämon!{41}
+a7ece1b114415c45	Haha! Ein neuer Rivale tritt auf!\nDein Kumpel X wird grün vor Neid!
+a7eecca5a9899870	Polimar\n{41}Vielleicht verlassen wir uns\n zu sehr auf die Anzüge...{41}
+a80c9ec2e6e67e1e	Tekkaman Blade\n{41}Klar! Ich hab Besseres zu tun, als zu sterben!{41}
+a81981dccbbc7d06	Tonzura\n{41}Ha ha! Endlich haben wir genug böse Trios\n zusammen! Hey, Leute! Raus mit euch!{41}
+a8225a07ab85d2ee	Das Symbol {48}Eimer{49}\nist jetzt in den Spieleroptionen.
+a8551198ba8918b0	Moment, dein Körper ist nicht mechanisch?\nWie verwandelst du dich dann?
+a8b45d5a4d9bbf6d	{4a01}{1}\n \n{32}Krach! Klirr! Bam!{32}\n
+a9161be0c2996083	Lightan\n{41}Das ist Pylon, eine Lebensform unbekannter\n Herkunft, aber von unglaublicher Kraft.{41}
+a920ddb90852c451	Oooh! Du bist mein Typ! Frisur und Anzug\nfehlen noch. Mit Blumen ginge ich mit dir aus.
+a941afcfabb1a0f6	Tekkaman Blade\n{41}Wer bist du...?{41}
+a94f1c577bb4dd52	Mein Bruder kann mir nicht\nhelfen, also gebe ich alles!
+a9642756ab3a972b	Ich würde gern bleiben, glaub mir,\naber die Arbeit ruft. Ein andermal?
+a9653f5338161cb3	Sieh dir {48}Intro-Video{49}\nin der Galerie an.
+a98530b15f31d58d	Oh, deine Kleidung ist so süß!\nOb mir das auch steht...?
+a99f6378e79b3c10	Nutze den Controller von Spieler 1\nfür das {48}EXTRASPIEL{49}.
+a9d5fe28d5695bda	Die 3. Farbe von {48}Roll{49}\ngibt es jetzt im Shop.
+a9fd94388d75636d	Du kämpfst also für das Gute, was? Red\nweniger und versuch, mich zu treffen!
+aa0bdcf9cda96dbf	Hi hi! Sorry, dass ich mit dir gespielt habe. ♥
+aa280c06b6c51890	Sind Körper und Geist eins,\nschneidet man Stahl wie Tofu!
+aa60a7dbc7ad5b37	Ah... Hätte Jubei doch nur deine\nAnmut und deinen Charme.
+aa67507103395990	Sich in einen Bohrer verwandeln ist\nSchummelei! Für Schummler hab ich keine Zeit!
+aa7d31076e173dfb	Ich weiß nicht, was dich ablenkt, aber\nmit dem Rücken zu mir gewinnst du nie.
+aaa4c92b4c0192d4	{41}Die stärkste Lanze der Welt{41}? Na\nund? Ich bin Free-lancer! Ha ha ha!
+aaf5ba6d8dc887c5	Sieh an, du trägst auch Latzhosen!\nWas macht deine Familie?
+aaff261b6540bf99	Alex\n{41}Dumm...?{41}
+ab1c32455c795c66	{4a01}{1}\n \n~Astaroths Schloss~\n
+ab1db49f5b880e4c	Du hast Mumm, meine Form zu kopieren.\nAber steckt noch was in der Kiste?
+ab45b935cc062a2d	{6b9}:Wählen {6ab}:Kaufen {6ac}:Zurück
+ab46c8d230317ba7	2P SIEGT
+ab7ec615aa5e942f	Was machst du hier? Kämpfst du zum\nSpaß? Geh weg, Kleine. Ich hab zu tun.
+abe94f7d3addeaa8	Auch harte Kämpfe gewinne ich,\nweil ich konzentriert bleibe!
+ac1641e2b56e328a	Du kämpfst mit echter Ehre!\nIch bin stolz auf unser Duell!
+ac25c4e15d00852c	Mit den leichten Schlägen besiegst du mich\nauch in zehntausend Versuchen nicht!
+ac46c3c29aabdd7d	Huitzil und Vector\n{41}JAWOHL, FRÄULEIN ROLL!{41}
+ac817ea146c3b405	Sieh dir {48}Schloss Aensland{49}\nin der Stage-Galerie an.
+acb134718631e325	Du hast verloren, bin ich dann jetzt Teamchefin?
+acc51194095ae9d9	Debilitas\n{41}Ha ha ha ha! Ha ha ha... Hä?{41}
+accfe42b8a11b8ab	Pilot\n{41}Los, Ivan! Zeigen wir ihnen, was du draufhast!{41}
+acfa448ce986ebda	Polimar\n{41}Illusion... Zerstörerfaust!{41}
+acfcdbe4585ebac5	 \n \n \nDaten geladen.
+ad1608716dbe0aa9	Dein Körper hält der Belastung nicht\nmehr stand. Zeit, die Rüstung abzulegen.
+ad16e490900e6540	4. Farbe: {48}Ken der Adler{49}
+ad49ed58fda162bf	Mach Pause vom Kämpfen\nund schieß ein bisschen!
+ad5fd89422c42a9c	... Diese Stadt hat schon einen\nBeschützer... ... Deine Hilfe ist unnötig...
+ad999b79e9e96038	Deine Technik ist großartig wie immer.\nSchön, dass du noch trainierst.
+ae2bc8eb482fa845	Sorry, ich darf nicht verlieren. Wenn\nich nicht weitergrabe, sind wir pleite!
+ae48ba5460d9b1ce	Mitten im Kampf hält man sich\nnicht zurück. Merk dir das, {4801}{1}.
+ae7104a19922be8b	{41}Grrr... Graaargh!!{41}
+aea1c0fb9df541ae	Doronjo\n{41}Ha ha haa! Seit hundert Jahren kämpfen wir!\n Heute ist der Tag eurer Niederlage, Yatterman!{41}
+aec1c2ed3b2927d8	Jun der Schwan\n{41}Super, Saki! Du warst unglaublich!{41}
+aed2d419495916a9	So klein und so ein Schlag. Ich\ndarf nicht nachlässig werden.
+aee319514a3b63ad	Saki\n{41}Nichts ist schöner, als mit Freunden\n für Gerechtigkeit zu kämpfen. Ich...\n ich vergesse das nie!{41}
+af011887703c0ff6	Du kommst aus einer Welt voller Roboter\nwie dir? Voll cool! Nimm mich mit!
+af3bdbb8d44977a1	Besondere Infos zu {48}Doronjo{49}\nin der Figurengalerie.
+af406dd5b405c272	Galactor-Soldat\n{41}Unsere Organisation braucht Ihr\n Talent. Kommen Sie zu uns, Herr\n Alex, Sie werden es nicht bereuen.{41}
+af7aca634bcdcda8	Tekkaman\n{41}Trifft sie die Erde, bleibt nur ein toter\n Felsbrocken! Pegas! Wir müssen sie aufhalten!{41}
+af8c961aac8d6017	Zenny erhalten.
+afb2c0d7a8673609	Du willst ein Held sein und Gutes\ntun, aber du bremst deinen Partner.
+afbdc8e3ef8055e4	Härter als gedacht! Aber gut,\nich bin auch ein großes Ziel.
+afdcad2a8c2927c6	Besondere Infos zu {48}Batsu{49}\nin der Figurengalerie.
+aff435d91281b8d4	{4a01}{1}\nLightans Sieg über Yami brachte\ndie Dimensionen ins Gleichgewicht,\nund bald war alles wie zuvor.\n
+afff10fc84fa6506	Besondere Infos zu {48}Joe der Kondor{49}\nin der Figurengalerie.
+b02f2d396869d99f	Verwandeln ist nur eins meiner Talente!\nUnfair? Dann nimm du keine Roboter!
+b041d4750f25686f	Die 4. Farbe von {48}Polimar{49}\ngibt es in der Figurenauswahl.
+b067773a5ae66f4e	W-Was ist das für eine Kiste!?\nDa drin ist ein kleines Ich!
+b0b349d809a15db2	Wer ständig auf die Wende hofft,\nwird verletzt. Oder schlimmer...
+b0ef12e2cf4a3540	... Mein Grund zu leben...? ... Die\nStadt... Sie bedeutet mir alles...
+b108b7ac6819dd9f	In Japan können sogar Kinder\nHelden sein. Was für ein irres Land.
+b12f32c906be62f3	Das Leben ist hart, ich weiß, aber ohne\nLächeln vertreibst du die, die dir nah sind.
+b140f36170f2b16f	 \n \n \nDatei konnte nicht gelöscht werden.
+b15933d549f396da	Galerie: {48}MegaMan Volnutt{49}
+b1a67c30b44a773c	Debilitas\n{41}Äh... äh... äh!{41}
+b1ad075c602d6b84	Ha ha ha! Hey, {4801}{1}! Mit dir verlieren wir nie!
+b1b3aaf9b8a986a5	Viewtiful Joe\n{41}Dich hat der coolste Held der Welt besiegt: ich,\n Viewtiful Joe! Und kein drittklassiges Double!{41}
+b1cb1e9d77cc4d4a	(Pst! Ihr zwei! Macht aus dem\nGoldhaufen Barren, bevor er aufwacht!)
+b21bfe89666dbc10	{6ba}:Start
+b23fcb3c97b51dbb	Astaroth\n{41}Arthur ist nicht allein, sagst du?{41}
+b248944a2fdff53b	Äh... Sei froh, dass ich dich nicht pulverisiert hab.
+b26240fbddc04560	Ich erfasse mehrere Lebensformen\nin dir! Du bist kein Mensch.
+b2832d6b909a5f91	Hey... Du verstehst was von Technik,\noder? Du und Roll, das würde passen.
+b288436dd827a98f	Galerie: {48}Tekkaman Blade{49}
+b2d1eeb8d6cdb1a4	Du bist so stark! Du könntest\nsogar meinen Bruder schlagen!
+b2d9533d34e9aca9	{41}Geh nicht allein und ohne\n Angriffsplan. So gewinnst du nie.{41}
+b2db4f3f8971dd53	{4a01}{1} \n~Im Orbitalring~\n
+b2ebb09702138161	Ich glaube, wir sind uns ähnlich.\nKämpf weiter für die Gerechtigkeit!
+b2f03217f4573bb6	Kampfregel: Unterschätze nie den Gegner.\nDas hätte ich beherzigen sollen...
+b314a595a98d8969	Schneepirat 1\n{41}Nichts wirkt bei dem!{41}
+b3446049513f044b	{6b7}Wählen {6ab}OK {6ac}Zurück              
+b35713ec87cf4c6e	Wähle eine Stage.
+b3728d6b9c679ad3	Bist du fürs Klassenfoto da? Ha! Versuch\nmal, unverprügelt durchs Tor zu kommen!
+b38f3daae75eef37	Äh... Äh... Ich... nix sprechen...\ndein Sprache! Senk ju! Gudbai!
+b3ece8033558dd78	Hmmm... Gerechtigkeit nenn ich\ndas nicht. Ganz schön stur, was?
+b40bef59a2652c9d	{41}...{41}
+b40e6b9fbc569601	Sieh dir {48}Washinkyo, Amehon{49}\nin der Stage-Galerie an.
+b423632a352ec821	Tekkaman Blade\n{41}Ich bin Tekkaman Blade, ein Weltraumritter.{41}
+b42dd01585042ce0	Kämpfen ist nichts für dich.\nVersuch's im Kundendienst.
+b42e398217f15eac	Geschafft! Gewonnen! Hoffentlich\nhat Gan-chan mich gesehen...
+b457e696d4a56817	Dieser Anzug schützt dich nicht wirklich.\nDu spürst jeden Schlag bis in die Knochen.
+b45d1c6fc970d074	3. Farbe: {48}Alex{49}
+b45f9bf16f678757	Gesellschaft (klar)
+b49299dfbbbfd000	Das Symbol {48}Flügelschmuck{49}\nist jetzt in den Spieleroptionen.
+b4aaa7b10712f9ed	Äh... Nein, ich gehe nicht zu Halloween.\nDas ist meine Dienstuniform.
+b4ab5c1366acfeaf	Das Symbol {48}Bird Run{49}\nist jetzt in den Spieleroptionen.
+b4aefadc08ad1eac	Ohne richtigen Angriffsplan\nbesiegst du mich nicht.
+b4e1b117c5c37fe8	Besser als gedacht, aber\nMenschen haben ihre Grenzen.
+b512156c0c7d4a8b	Wow! Bist du auch verliebt?\nKomm her und erzähl mir alles!
+b536ed4bb2e3b9ac	4. Farbe: {48}Kaijin no Soki{49}
+b566fe58668b3f46	Das Ende von {48}Casshan{49}\nist jetzt in der Galerie.
+b58e2d0630cf30fe	Die 3. Farbe von {48}Ryu{49}\ngibt es jetzt im Shop.
+b5c2601c7c7f2912	Die 4. Farbe von {48}Gold Lightan{49}\ngibt es jetzt im Shop.
+b5d2102a57f7548c	Ob das Mut ist, weiß ich nicht.\nIch will nur nicht verlieren!
+b5d86d4d97cbcd3e	{48}Spezialillustration 1{49}
+b616c3a703481919	Das Symbol {48}Polimar-Emblem{49}\nist jetzt in den Spieleroptionen.
+b61ae026b7a0d422	Die 4. Farbe von {48}Ippatsuman{49}\ngibt es in der Figurenauswahl.
+b6902a7ad8920fdb	Nenn dich ruhig Held. Ich höre nur Gejammer.
+b6a3b39422922c5f	Ken der Adler\n{41}Joe! Hörst du mich!? Schon wieder\n Vogelraketen ohne Erlaubnis!?\n Wie oft hab ich dir gesagt...!{41}
+b6c4913e293581ae	Ryu\n{41}Keine Zeit zum Reden. Wenn ihr\n laufen könnt, dann los. Schnell!{41}
+b6cd71b8e94eeca9	Ken der Adler\n{41}Dein Eifer gefällt mir, Jun. Du\n gibst alles. Das ist gut, aber...{41}
+b6d4f7ea4c3e8d6b	Zero\n(Wer... ist das...?)
+b6e4e597436f7d3e	Das hast du gut gemacht, {4801}{1}.
+b7132869c7f3d34b	Yattermans Werkstatt
+b7608fde8ba21c38	MegaMan\n{41}Hmm... So einen Refraktor hab ich noch nie\n gesehen. Er ist sehr stark... Das spüre ich.{41}
+b76ed099b80f87e7	Tekkaman Blade\n{41}... Ich soll weglaufen?{41}
+b7be265b2d0f88b1	Meine Technik ist unerreicht! Was\nauch kommt, Klage zerschneidet es!
+b7bff32aef8d6c40	Ich hatte dich eine Million Mal\ngetroffen, bevor du zugeschlagen hast!
+b7f46d787601af0d	So, gewonnen. Mach die Luke auf und\nlass mich ins Cockpit, wie versprochen!
+b802990d31ee04a0	Du hast Stil, aber deine Techniken\nsind nichts gegen meine Kraft!
+b8166614c8e64e02	{41}...Hey...{41}
+b84e4d516ad41d60	Besondere Infos zu {48}PTX-40A{49}\nin der Figurengalerie.
+b86cb583d0e03b53	Du hast einen starken Schlag. Wir\nkämpfen bald wieder, da bin ich sicher.
+b8704373b0d10219	Deine Rüstung ist aus unbekanntem\nMaterial. Die brächte gutes Geld.
+b889cf3efbda5685	Wir haben keinen Grund zu\nkämpfen! Bitte bleib liegen!
+b8a8415cded40057	{41}Ja, Chef!{41}
+b8b59340aa2a9bab	Die 3. Farbe von {48}Tekkaman Blade{49}\ngibt es jetzt im Shop.
+b8f96d47c4b8c4f3	Danke für die Deckung, {4801}{1}. Wir\nwerden gut zusammen kämpfen!
+b914fa04a58c373b	4. Farbe: {48}Hakushon 2{49}
+b997e79ca8667b96	Wir bereiten uns auf jeden Kampf\nvor, deshalb siegen wir immer!
+b9c70889d5f6bc3c	Sorry, das Leben ist voller Überraschungen.\nIch erklär's noch mal... wenn du aufwachst!
+b9ce644921d12310	Die 4. Farbe von {48}Jun der Schwan{49}\ngibt es in der Figurenauswahl.
+b9cf6ee44262eaa1	Figuren im Miniformat
+b9e3225f9795725e	So rein und unschuldig... Etwas\nFinsternis gefällig? Ein Kratzer\nund du siehst eine andere Welt.
+b9e3df87e26d0e1b	Verlier nicht den Mut. Auch du kämpfst großartig.
+b9e5080ea2c4efaa	Leute wie du reden nur von Gerechtigkeit.\nDie Welt kommt gut ohne dich aus!
+b9f5a9aa6a7c29c6	Raizo\n{41}Ja, aber du bist stärker geworden,\n oder!? Hör auf zu jammern! Ich\n hab einen Mann großgezogen!{41}
+ba07296695d74007	Das Symbol {48}Hornschmuck{49}\nist jetzt in den Spieleroptionen.
+ba29895a815709bf	Jun der Schwan\n{41}Aber... wie macht man das?{41}
+ba341e351a0bf108	Shop verlassen.
+ba534c9dc778a1ce	Besondere Infos zu {48}MegaMan Volnutt{49}\nin der Figurengalerie.
+ba68cb2e60567987	3. Farbe: {48}Hakushon{49}
+bae947ebb88b2d53	Die 4. Farbe von {48}Saki{49}\ngibt es in der Figurenauswahl.
+bafa820d37067735	Wer siegen will, muss trainieren, den\nGegner studieren und siegen wollen!
+bb03309650721d1f	Geist-Bilstein\n{41}Yaaaaa... Groaaar!{41}
+bb1d5d7c79fd0400	... Mission... ... erfüllt...
+bb21fafecc6b87d2	Wow! So gut gepflegt, die Rüstung! So\nein altes Stück ist sicher selten. ♥
+bb27940b9f17cce1	Besondere Infos zu {48}Hakushon 2{49}\nin der Figurengalerie.
+bba9464544a75d9a	Galerie: {48}Batsu{49}
+bbaffb0588030ba6	Die 4. Farbe von {48}Zero{49}\ngibt es in der Figurenauswahl.
+bbcdd65fa8fa4614	Das Symbol {48}Tekkaman-Emblem{49}\nist jetzt in den Spieleroptionen.
+bbcf886bafa8b9a8	Schlag zu, bevor man dich packt! Triff, bevor\nman dich wirft! Das sind meine Regeln!
+bc0ded0843a6a64f	Ihr wolltet uns schlagen? Erbärmlich! So\nwas Naives hab ich noch nie gesehen!
+bc41a7651363e38f	Galerie: {48}Schloss Aensland{49}
+bc53ccee52d44892	Die 4. Farbe von {48}Alex{49}\ngibt es in der Figurenauswahl.
+bc9d4935f32ca472	Du hast mich geworfen! Wirklich!\nBist du echt ein Mensch!?
+bca71f885fbb4df6	Dieser Roboter bellt und beißt! Die\nWelt ist voller starker Roboter!
+bd06e9d2224e38d9	Du bist ein lieber Roboter, oder? Tut mir leid,\ndass ich dich gehauen hab... Tut's weh?
+bd0818e716d51f3e	Hast du gesehen, wie ich im Kampf\ndeine Rüstung poliert habe?
+bd5a72e68cf624f5	Die 3. Farbe von {48}Doronjo{49}\ngibt es jetzt im Shop.
+bd634779d46f67f7	Das passiert, wenn man auf 'nen\nStraßenkämpfer schießt! Kapiert?
+bd68511a8d955250	Tekkaman\n{41}So eine starke Energiequelle habe ich noch nie\n gesehen. Was ist das für eine Lebensform!?{41}
+bd6a7979b3b9b5d5	Revanche? Bringt nichts. Du\nkriegst doch nur wieder Prügel.
+bd703c4db6ad5594	{6b8}Wählen {6ab}OK {6ac}Zurück              
+bdd0fd916e8b7333	Dein Spielzeug kitzelt Ivan nicht mal.
+be03e758e09d4a0b	Takeshi Yoroi\n{41}Uff... Sag mal, Ryu. Weißt du\n eigentlich, wofür du trainierst?{41}
+be08d2f0d0560102	Donjuro\n{41}Schrecken der Guten: Mujo, Tobokay\n und Donjuro! Verneigt euch vor dem\n ultimativen bösen Trio!{41}
+be16d956af2dc9b8	{4a01}{1}\n \nEinen Monat später...\n
+be32c30a3681041a	Hah... Hah... Ich lebe und kämpfe weiter!
+be4da6823c902409	Yatterman{3c}1\n{41}Uff! Das war knapp... Ai-chan,\n alles gut!? Bist du verletzt?{41}
+be61c8f8178f9f5a	{48}Joe der Kondor{49}
+be6e78a2e6ca0f4a	Zero\n{41}Wir werden woanders gebraucht...{41}
+be72922578481389	Morrigan\n{41}Hmm... Im kosmischen Nebel spüre\n ich große Lebenskraft. Welcher\n Mann wartet auf meine Reize? ♥{41}
+bebb05f8ede6f012	Komm aus der Maschine raus und\nlass dich umhauen wie ein Mann!
+bec66735108d3f06	Ich hielt mich zurück, weil ich\ndich für ein Kind hielt... Dein Glück.
+bef01886cd1406a9	Ein großer Körper hat Nachteile. Im\nNahkampf bist du bei der Größe erledigt.
+bf8afef67a2f6303	Deine Kraft... Ich spüre eine enorme Last auf dir.
+bfbb785a833d7bd7	Ein Betrüger ist nichts gegen das Original. Mein\nHass auf die Radam macht mich viel stärker!
+bfdb0dcb414f177b	Galerie: {48}Polimar{49}
+c0184019f7c37395	Galerie: {48}Doronjo{49}
+c0190a1c3c02a1c9	Saki\n{41}Ein harter Brocken... Aber ich kann\n ihn besiegen... Ich besiege ihn!{41}
+c05a9ca01379b8c5	So wie du in den Kampf stürmst,\nverdienst du den Titel Dämonenkrieger.
+c08eef42cffdbdb6	Du hast komische Waffen... Mein\nTeamkollege Jimmy würde dich mögen.
+c094f7987192538c	 \nLaden?
+c0cdfd122b3dd32e	Ich hab schon 100 Tritte gelandet,\nbis du eine einzige Kugel abfeuerst.
+c0d56e29bd9b5a1b	Gleiche Ausrüstung, aber du scheiterst,\nweil du kein Teamwork kannst!
+c103a7870b2e5ddf	Diesen Blick kenne ich, Krieger. Du zögerst\nnicht mehr: Du hast eine Samurai-Seele.
+c135f6a8423731ca	Du hast da einen guten Freund,\naber Pegas ist viel stärker.
+c165f5bd704ac557	Bitte! Wütende Typen sind out! Man\nmuss heiß und cool sein wie ich!
+c1743691a6c9dd78	Tekkaman Blade\n{41}Hah... Hah... Was bist du!?{41}
+c1887fd99174dff2	Mit dem Talent wärst du eine tolle Diggerin!
+c1bc6ea882d83484	Ich bin dir immer zwei Schritte\nvoraus. Waffe runter und ergib dich!
+c1ca990ec4c53408	3. Farbe: {48}Tekkaman{49}
+c1f726b00cb2fa25	Das Ende von {48}Alex{49}\nist jetzt in der Galerie.
+c206c1f0468753da	Lightan\n(Dieser Kampf hat mich etwas\n gelehrt. Die Dimension war gestört,\n doch sie strebt nach Ordnung.)
+c21258aee1584226	 \n \n \nDatei gelöscht.
+c261f0d0f202613e	Das Symbol {48}Gesicht von Tekkaman Blade{49}\nist jetzt in den Spieleroptionen.
+c2693868ea8a5089	Hi hi hi! Wir sehen aus wie Schwestern!
+c275171560d7bb74	Chun-Li\n{41}Das ist der Anfang vom Ende,\n Shadaloo! Ihr werdet alle fallen!{41}
+c2945907ad484ef3	Interessante Kleidung! Rot\nund Weiß bringen Glück!
+c2e4c4580f150e13	Wie kann ein kleines Mädchen so kämpfen!?\nDa hilft bestimmt ein großes Übel!
+c30c6765cefb567b	Joe der Kondor\n{41}In Deckung, Herrin!{41}
+c36023419054e21c	Jun der Schwan\n{41}Komm, Ken! Spüren wir die auf,\n die Unschuldigen etwas antun!{41}
+c371efbff0407e57	Fiona\n{41}Hä? Kyaaaaaaaaah!{41}
+c381530a1c64bd1d	So einen winzigen Gegner hatte ich\nnoch nie. Das war anstrengend.
+c3cd0ffa53bfd5ff	Du bist ein Rätsel. Mal ruhig und\ngelassen, und plötzlich drehst du auf.
+c3e3204e183af004	Das lehrt dich, nicht nach dem\nAussehen zu gehen, Vögelchen!\nUnd ich hab mich zurückgehalten!
+c3fe719a254d8b89	{4a01}{1}\n \nIch suche einen stärkeren Gegner.\n
+c412e09f8194e5ae	Die 4. Farbe von {48}Karas{49}\ngibt es in der Figurenauswahl.
+c41d23574a3f5d12	Ich muss stärker werden...\nTut mir leid, lass mich durch.
+c45cad71615229b9	{6b7}Wählen {6ba}OK {6bb}Zurück              
+c478420e02cf0aad	Gegen uns hättest du eine Armee\ngebraucht, nicht diesen Schrotthaufen.
+c4a556af57e8e574	Hayato\n{41}Mach dich bereit, Tekkaman\n Blade! Und stirb bloß nicht!{41}
+c4a8299266016995	... Diese Stadt... ... wirst du nicht besudeln...
+c4c12e9aac92e6c0	Im Kampf gibt's nur eine\nRegel: Der Stärkere gewinnt.
+c4eae5f90e074b92	Roll\n{41}Aua, aua, aua... Wo bin ich!?{41}
+c5357f1ef52f3db6	Akane\n{41}Hey! Großer Bruder!{41}
+c5447dd4baa48c24	Das hat Spaß gemacht. Du hast gezeigt,\ndass Sanftheit Kraft besiegt. Danke!
+c563755a65d3342f	Du hast mich gezwungen, meine Oni-Kräfte\nzu nutzen... Was für ein Wesen bist du?
+c5c8d8f7c33cb52e	Das ist der Orkan-Stil? Taugt eher\nzum Provozieren als zum Kämpfen.
+c6063b17ac5af2ad	Schön, cool und angesagt! Der\nviewtifulste Held? Bin natürlich ich!
+c627a98482f0b83e	Galerie: {48}Yami{49}
+c62fd0da99f0250e	Die 3. Farbe von {48}Jun der Schwan{49}\ngibt es in der Figurenauswahl.
+c6a34fc5121f43ee	Die 4. Farbe von {48}Ken der Adler{49}\ngibt es jetzt im Shop.
+c6a63fb15ed8de8c	Ich seh dir an, dass du viel durchgemacht hast.
+c6ac33707d97a116	Wähle ein Video.
+c6d0c036b938abf7	Wissenschafts-Ninja kämpfen nicht zum\nSpaß. Wenn du mich entschuldigst...
+c6f5aa849e2c2a2a	PTX-40A (Pilot)\n{41}Pylon reist auf der Suche nach Planeten durch\n die Dimensionen. Er muss gestoppt werden!{41}
+c6fbcc6590f42317	Oh, wie hässlich! ♥ Wenn du der Wächter der\nStadt bist, dann bewach sie mal, Schätzchen.
+c7139b102a288697	Sieh dir {48}Spezialillustration 4{49}\nin der Illustrationsgalerie an.
+c7189a6de9e45f9c	{41}In letzter Sekunde rettet der Held\ndie Welt und kriegt das Mädchen!{41}\nSo sollte jede Geschichte enden!
+c73f251d181a3174	Das Symbol {48}Zero-Emblem{49}\nist jetzt in den Spieleroptionen.
+c7486215b242f112	Alle so stark ohne Spezialteile! In\nwas für eine Welt bin ich geraten...
+c76ce0a774a0f94b	Zero\n{41}Hmpf. Keine Gnade. ...Hier Zero. Ziel\n eliminiert. Bereit zur Rückkehr nach...{41}
+c78ef4875eba9548	Nicht weinen. Du bist stark genug.\nManchmal ist es Glückssache.
+c790497efc3bb32d	Wie beweise ich, dass mich keiner steuert!?\nIch arbeite nicht für diese Gauner! Klar?
+c79dbd103b132cc4	...Du hast mich fotografiert... ...Das bringt\ndir nur Unglück... ...Ich nehme es an mich...
+c7a039578c920be3	Die Wärmeenergie deines Anzugs verstehe\nich nicht ganz, aber sie interessiert mich.
+c7c37a0e46bbe9f9	Dich nennt man Held, mich nennt\nman Sieger. Was sagst du dazu?
+c7f1305428f737c6	Schaffe das Spiel\nso schnell du kannst.
+c82d13506f4748fc	3. Farbe: {48}MegaMan Volnutt{49}
+c83dd22b61aebbe2	Taktik ist nicht dein Ding. Mit zwei\nMetallstücken gegen mich antreten?
+c885c87a16db73e6	Wunderbar, ein Akrobat der Gerechtigkeit!\nDiese Zeit ist voller Kuriositäten!
+c893cf9cb3b173b4	Sei ehrlich, {4801}{1}. Habe ich das Zeug,\nmeine Ziele zu erreichen?
+c8b18e09d32b1a80	Ich mag keine großen Reden. Adler oder\nnicht, wer im Weg steht, wird zerschnitten!
+c8d49bd30000e0e0	Spezialillustration 2
+c8d801d30003c409	Spezialillustration 3
+c8db67d30006a732	Spezialillustration 4
+c8decdd300098a5b	Spezialillustration 5
+c8f69513450e7b73	Nimm den Kampf, wie er ist.\nHauptsache, du bereust nichts.
+c90795d3002c3047	Spezialillustration 1
+c908b989413f1f6f	Diese Phantomadlerkrallen siehst\ndu erst, wenn sie dich zerreißen!
+c96bd117051fe559	Yami\n{41}GROOOOOOOOOAAA!{41}
+c972d8ac7959c018	Du nervst ja noch mehr als\nJimmy! Sorry, ich muss los.
+c987e218d5d1eca2	Du wolltest nur mit Mumm gewinnen?\nDu wusstest wohl nicht, wer ich bin!
+c991a0994ec8deca	Die 4. Farbe von {48}Kaijin no Soki{49}\ngibt es jetzt im Shop.
+c999f3a3a4822f1d	Santana\n{41}He he. Verstehst du jetzt? Worauf\n wartest du? Zeig ihnen, was du kannst!{41}
+c9c08329acbd4a6e	Siege
+c9c227763834c694	4. Farbe: {48}Gold Lightan{49}
+c9d94450cdc5aa51	{48}Zero{49} ist jetzt spielbar.
+c9e621a9d0f8d9d7	Den Roboter hast du gebaut!? Unglaublich!\nDu musst meinen Freund Hiro kennenlernen.
+c9f177150f0c1d72	Raizo\n{41}Gut... Du bist wach, Batsu. Wie geht's dir?{41}
+ca1e453a43d26f03	Ha ha ha! Was? Du verlierst nicht gern?\nNicht mein Problem. ♥ Ha ha ha ha!
+ca2c3d5404708347	Das Ende von {48}Morrigan{49}\nist jetzt in der Galerie.
+ca308a0f64ca6d40	Schon der Gedanke, mit dir\nzu kämpfen, rührt mich, {4801}{1}!
+ca4c76a351fbc014	4. Farbe: {48}Viewtiful Joe{49}
+ca5c3eb45689876d	Morrigan\n{41}Es ist noch Zeit, ein wenig die\n Realität zu verbiegen... Hi hi! ♥{41}
+ca6998c124eb726e	{4a01}{1}\n \n~E.D.N. III~\n
+cac9ad8437bb0aec	Ich darf keinen Kampf verlieren. Die\nZukunft der Menschheit hängt davon ab!
+cad2a2a5eefdc57e	Du liest vielleicht meine Bewegungen,\naber du liegst am Boden, ehe du reagierst!
+cb18463ea66aad70	Hey, hey, hey! Du steigerst dich da\nrein! Zum Yatterman reicht das nicht!
+cb78b0c086cb1d9a	Schurken stehen auf enge Anzüge,\nwas? Also, ich guck gar nicht hin.
+cb7b5b5d7da69915	Die 4. Farbe von {48}Casshan{49}\ngibt es jetzt im Shop.
+cb8fa7e886e47b57	Datei löschen
+cba1d445aba0d711	Zeit für die Pose! Yatter! Yatter! Yatterman!
+cbad7b69b2a0b3e5	Sieh dir deine Statistik\nund Spieldaten an.
+cc2e7dc6bcc8016a	Bist du denn nie still? Ein\npaar Tritte sollten reichen.
+cc2f4a26843387ab	Ich bin mal direkt. Tolle Waffen, aber ich\nhab dich trotzdem besiegt. Verstehst du?
+cc31a521d070765d	{4a01}{1}\nSolange er Gutes tun wollte, das wusste er,\nkannte Ippatsumans Kraft keine Grenzen.\n
+cc3cd4909f308af2	4. Farbe: {48}PTX-40A{49}
+cc5793d7124e1431	4. Farbe: {48}Saki{49}
+cc681de203bee3bd	Ich hielt sie für eine simple Lanze, aber\nsie ist so scharf! Sie teilt mich glatt!
+cc9e386804f26c52	Die 3. Farbe von {48}Ken der Adler{49}\ngibt es jetzt im Shop.
+ccb46658a0597771	...Energiekompression vom Typ Procyon,\nnoch nicht... ...Äh!? N-N-Nichts!
+cceb0a659376c260	Jessie\n{41}Komisch, du siehst aus, als gehörst du\n dazu. Na, Herr Fotograf, wie heißt es?{41}
+cd092efe7c1519d2	So einen Angriff sehe ich zum ersten Mal!\nDiese Welt überrascht mich immer wieder.
+cd0a48fc14a62d07	Saki\n{41}Oh... äh... Danke, Jun!{41}
+cd1cb27229ff929d	Manabu\n{41}Keine Ahnung, was du willst, aber wenn\n ich voll dabei bin, lenkt mich keiner ab!{41}
+cd1de9440d3b6254	Karas\n(Aber ich bleibe hier...)
+cd5ecca9ab337d71	B-Buddha...? Wie konnte ich den\ngroßen... Moment, ich habe mich geirrt.
+cda19791677f1a9a	Ein Mensch, der Strahlen schießt und mit den\nFüßen Tornados macht! Was für eine Kraft!
+cdb72e1237a0c09a	Auf E.D.N. III hältst du keine Sekunde\ndurch. Zwischen Akrid und Kälte...
+cdcac719c35782df	SPIELDATEN
+cdf831042260bf47	{6b8}:Kategorie {6bb}:Zurück
+ce201e01ead9ff98	Ich habe jeden deiner möglichen Züge\nberechnet. Dir bleibt nur, dich zu ergeben.
+ce312bd79724c7c0	Die 3. Farbe von {48}Kaijin no Soki{49}\ngibt es in der Figurenauswahl.
+ce5d49fdd0eab46c	Galerie: {48}Ödland{49}
+cf325d0285c0589c	Ein Riese... Selbst russische\nRinger sind nichts gegen dich!
+cf6a17419c53b2ae	Die 3. Farbe von {48}Morrigan{49}\ngibt es in der Figurenauswahl.
+cf6af5f1d12aa01c	{6ac}:Zurück
+cf802565e87c35fc	Wenn du Zeit hast, komm vorbei. Und\nvergiss das Putzzeug nicht, okay?
+cf8bab080149f282	Besondere Infos zu {48}Karas{49}\nin der Figurengalerie.
+cfcceb26a1c1de00	Besser als meine üblichen Katanas. Robust,\ngroße Reichweite... ideal gegen Zombies.
+d00715d9b7081309	Das Symbol {48}Seelen{49}\nist jetzt in den Spieleroptionen.
+d0179844d8e0f57d	Du beschützt eine Stadt, was?\nSo 'ne Art Nachbarschaftsheld?
+d01d5fd5076a47b8	Die 4. Farbe von {48}Jun der Schwan{49}\ngibt es jetzt im Shop.
+d02b5374acd1915c	Keine zielt wie du! Wer hätte gedacht, dass\nJapans Spezialeinheit so eine Schützin hat!
+d04d2e9f350ba7c9	... Eine Maschine... mit Herz...? ... Was\ntun sich die Menschen nur an...?
+d0501d2a61310ede	Vielleicht überrascht es dich, aber im\nTeam kämpfe ich am wenigsten gern.
+d069ae90f287aee2	Pilot\n(Aber ich will sehen, was das\n VS meines Vaters kann!)
+d086f5992c3b9fc0	Das Symbol {48}Vollmond{49}\nist jetzt in den Spieleroptionen.
+d08e2a2e8ad4adca	Galerie: {48}Yattermans Werkstatt{49}
+d0924bbec76b1620	Gesehen!? Unsere super Teamtechnik!\nNicht super? Geh mir aus den Augen!
+d0e1469a50d7d9ee	Galerie: {48}Gold Lightan{49}
+d11c4300fe3be5b1	Prinzessin Devilotte\n{41}Darauf warte ich schon so lange!\n Xavier! Kümmere dich um die zwei\n Kopien und die Schreckschraube da!{41}
+d121fb1df2ced57c	Ich suche das Gebiet weiter\nab. {4801}{1}, gib mir bitte Deckung!
+d140a5ed47bfbfe3	Die 4. Farbe von {48}Frank West{49}\ngibt es in der Figurenauswahl.
+d15b98ea3d52f3b4	Du hättest dich nicht zurückhalten sollen,\nKleiner! Jetzt kommen die Ausreden!
+d1b8aed3d400f712	Eines Tages sind wir ein Team, Mann.\nZu zweit schlagen wir die ganze Welt!
+d222467f38456006	Versinke in einem Meer der Freuden,\neiner Welt ohne Zorn und Trauer...
+d22a18eb043f1c02	{6b9}:Blättern {6b8}:Kategorie {6b6}:Zurück
+d27d645db701f214	Wow! So ein Cosplay von Quick\nMan sehe ich zum ersten Mal!
+d28be623b9cf6448	Los, {4801}{1}, sag's mit mir! HENSHIN-A-GO-GO, BABY!
+d2dde405e749b979	{6b2}{6b1}:Stage {6ab}:OK {6ac}:Zurück
+d2e0536378246f98	So sehen also Samuraischwerter in deinem Land\naus. Gegen Dämonenhorden wäre es schwer.
+d349df127c85685b	Wähle eine Kategorie.
+d377e3c35bd84016	Aua, aua! Warum haust du mich, Ai-chan!?\nDer Feind ist da drüben! Siehst du!?
+d37d92489acf617f	 \n \n \nLöschen
+d38ef1e8419ba1f6	{6b6}:Zurück
+d3e4a60686438402	{6b2}{6b1}:Figur {6b9}:Blättern {6b8}:Kategorie {6ab}:OK {6ac}:Zurück
+d3efde4a801098e1	{4a01}{1} \n{32}Rumpel, rumpel{32}\n
+d3f19b0151e68c03	Galerie: {48}Washinkyo, Amehon{49}
+d457f7dd3cc0c96a	Wie schläfst du in diesem Eisenkäfig?\nMein Körper hielte dich wärmer.
+d45fd195987b4c49	{41}Gut{41} und {41}Böse{41} sind mir\negal. Ich will nur meinen Spaß.
+d46055571b7eb9a4	Übe deine Moves\nunter Bedingungen deiner Wahl.
+d48493075d430279	Wer Gerechtigkeit verteidigt, muss\nstark sein! Das ist Lektion eins!
+d49cb7be3454ac2e	Ich erwartete Geheimwaffen, aber du\nbist nur ein Schläger ohne Technik.
+d4a273414ee10eaf	Ha! Mit so einer wendigen\nRüstung hast du nicht gerechnet!
+d4a9319388c9b4e2	Moment! Man ruft Ippatsuman!\nBraucht jemand Hilfe, eile ich herbei!
+d4e365d0eeb45c81	Die 4. Farbe von {48}Hakushon{49}\ngibt es in der Figurenauswahl.
+d502d42a9cea047c	Was zum Teufel ist hier los?
+d520b8435b73816a	Gewonnen! Lass die Waffe fallen!
+d526f989d748ce68	Alex\n{41}Sorry, keine Zeit. Bettelt\n woanders um Süßigkeiten.{41}
+d540fccbb3cf7aeb	Die 4. Farbe von {48}Tekkaman Blade{49}\ngibt es in der Figurenauswahl.
+d560eddf0891d31e	Tekkaman\n{41}Danke, Leute! Ich ernenne euch\n zu den neuen Weltraumrittern!{41}
+d56412ef83d343a2	Du bist noch etwas jung für Spaß, Kleiner.\nIch komme wieder, wenn du groß bist.
+d575d371cdd65b3c	3. Farbe: {48}Ippatsuman{49}
+d57b5cabae5a26b8	Ein Moment der Schwäche, und ich hätte\nverloren... Mein Weg ist nicht zu Ende...
+d58048bc8cca3a45	Das ist mal ein guter Stab! Robust,\nleicht, schlägt hart zu. Wo gibt's den?
+d581be9fff21f132	{41}Herr Alex, nehme ich an?{41}
+d5abb46faef6504c	Ken der Adler\n{41}Das ist die Mission der Wissenschafts-Ninja!{41}
+d5bf3c9fbce88b98	{6b8}:Kategorie {6ac}:Zurück
+d5f2378ad4a9d7ef	{4a01}{1}\n \nEin paar Tage später...\n
+d6186e3cf51b3ed9	Yatterman{3c}2\n{41}Gan-chan...{41} {32}Schnief{32}
+d619114f83517d1f	... Warum... warum verleugnest\ndu deine Menschlichkeit...?
+d61afe73806665e6	3. Farbe: {48}Morrigan{49}
+d6611688ed839136	??\n{41}...was tust du? ...Zero...{41}
+d693b46963d8fdc0	Ob Junge oder Mädchen, jung oder alt, jeder\nkann für Gerechtigkeit kämpfen! Weiter so!
+d696e8d55d19036a	Sieh dir {48}Spezialillustration 5{49}\nin der Illustrationsgalerie an.
+d6c78f3658ae5dde	Galerie: {48}Gesellschaft (klar){49}
+d70744069de4eb1a	Galerie: {48}Roll{49}
+d7193e178d75ba68	Bist du stark! Mit deiner Kraft würde\nich den Lagerraum allein putzen!
+d72e2c6b190ece75	Schwach verteidigst du nie deine Prinzipien.\nPasst dir das nicht, werd stärker.
+d75f2fc2c37cb61f	Ken der Adler\n{41}Joe! Komm zurück! Ich bin noch nicht fertig!{41}
+d7954dfb62b30afa	Saki\n{41}Gut! Ich bin bereit! Hey,\n Monster! Hier endet dein Wüten!{41}
+d7bb131b2cc14aa1	{4a01}{1}\nSo trainierte Go jeden Tag hart, mit nur einem\nGedanken: Ippatsuman stärker zu machen.\n
+d7c58c58cb3582cc	Sieh dir {48}Willamette-Einkaufszentrum{49}\nin der Stage-Galerie an.
+d7d2148e02f180b3	Das Symbol {48}Kamera{49}\nist jetzt in den Spieleroptionen.
+d85f24c6189fc0e7	Vor Yatterman kann sich das\nBöse nirgends verstecken! Okay?
+d90bd15d6c568420	Mich verführst du nicht,\nDämon. Meine Freunde warten.
+d9a053b108967370	 \n \n \nSpeichern
+d9b396bd28cbfdec	Schon für meinen toten Vater\ndarf ich nicht verlieren!
+d9e6f483c723234d	Nur ein Tipp: Tempo allein reicht dem Publikum\nnicht! Ein Held braucht Persönlichkeit!
+da43dc12d0eee373	Man setzt sich nicht auf\nFledermäuse! Das ist Tierquälerei!
+da5584e8266f2ecd	Galerie: {48}Brennendes Ödland{49}
+da5e895eddd101a6	Was für Beinmuskeln. Wie trainierst du\ndie? Oh... Sorry. Das wusste ich nicht.
+dae96d6fa3aa3858	Die 3. Farbe von {48}Viewtiful Joe{49}\ngibt es in der Figurenauswahl.
+daf4073d27d0ab20	Doronjo\n{41}Grabt, ihr Idioten! Ihr grabt, wir verkaufen,\n was ihr findet! So macht man Geschäfte!{41}
+db23161bc7215b55	Egal, wie groß und stark du\nbist, Ippatsuman besiegt dich!
+db41a415f012a2c7	Auf zur nächsten Prüfung, {4801}{1}! Unserer\nvereinten Kraft widersteht keiner!
+db45c3c63348fccf	Deine Schläge sind meinen\nebenbürtig... Doch einer verliert immer.
+db467fd28fee3806	Die 4. Farbe von {48}Roll{49}\ngibt es jetzt im Shop.
+db7b6f0f76b28e05	Tekkaman Blade\n{41}Nein! Zu langsam...!{41}
+dbe7ec50f8455492	Sieh dir {48}Les Vagas{49}\nin der Stage-Galerie an.
+dc43bd4d3e89b371	4. Farbe: {48}Tekkaman Blade{49}
+dc549b266e21d2fe	{48}Intro-Video{49}
+dc5a141207510537	Du kannst nur reden, was? Der Orkan-Stil\nist bloß Gefuchtel und Geschwätz.
+dc860ad2d0307922	4. Farbe: {48}Morrigan{49}
+dc8c3504a7b126b5	3. Farbe: {48}Tekkaman Blade{49}
+dcbab5f81e0a3ad1	Frank\n{41}Etwas Wichtiges. Los, alle\n zusammen. Rückt näher.{41}
+dccec2801e6be0b3	Meine Fäuste sind stark wie ein Orkan.\nDein Tritt ist wie das Niesen einer Maus!
+dce05b6617a3449c	Sieh dir {48}Unerforschtes China{49}\nin der Stage-Galerie an.
+dd505a05ea6bd106	Die 3. Farbe von {48}Karas{49}\ngibt es jetzt im Shop.
+dd6524abb4142b76	Im eigenen Tempo angreifen, dann präzise\nbeenden... Notiert! Wo ist mein Block...?
+dd691dfacee553d8	{6b2}{6b1}:Figur {6b9}:Blättern {6b8}:Kategorie {6ae}:3D-Modell {6ac}:Zurück
+dd7b980d0312dd44	4. Farbe: {48}Zero{49}
+dda4659c1274f27c	Ich les jede Bewegung, Kleiner. Dachtest\ndu, der Helm rettet dich? Falsch!
+ddc72f219ce9f90d	Tja, du hast verloren. Wo ist\ndein dummes Grinsen hin?
+ddc812c355c01646	Deine schwachen Angriffe stören mich nicht.\nIch warte auf eine Lücke und schlage zu!
+ddd437288bd2f6c0	Zero\n(...Nein... Ich träume... Aber...\n diese Stimme kenne ich...)\n
+dddf5fb50d70bedc	Das Ende von {48}Polimar{49}\nist jetzt in der Galerie.
+de3563f0026007ac	Yatterman-2\n{41}Wir haben es satt, gegen euch zu\n kämpfen. Werdet doch mal ehrlich!{41}
+de3c49d2f389ae89	Ich gebe meine Mission\nniemals auf. Aus dem Weg!
+de4888e9135b34b2	Was für eine Erfahrung...\nKämpfst du noch mal mit mir!?
+de64964ddb3c8076	Ryu\n{41}Nicht schlecht. Machen wir eine Pause.{41}
+de6b5dd7ce95e17c	Galactor-Basis
+de6e49106948649a	Dank Rolls Wartung treffen\nmeine Waffen härter als deine!
+de7191fc9deaf67b	Schneepirat 2\n{41}Mist, es sieht übel aus! Ich\n hab keine Munition mehr!{41}
+de7b6e0f52598d07	SHOP
+de8c96ad4cb92f4b	??\n{41}...zurück in deine Welt, Zero...{41}
+decdea6e84a16432	Du hast wohl schon gegen Schwerter\ngekämpft. Sehr ruhig für dein Alter.
+dee3f482c9a7ef02	Die 4. Farbe von {48}MegaMan Volnutt{49}\ngibt es in der Figurenauswahl.
+deef259205237411	Die Siegerpose! Yatter! Yatt...er...\nDu wirkst nicht begeistert, {4801}{1}.
+def6ec00c369d98f	{6c0}{6bf}:Stage {6ba}:OK {6bb}:Zurück
+df077b0e3fb2f547	Du kämpfst weder für Gerechtigkeit noch\naus Pflicht. Deine Hingabe ist wirklich rein.
+df2c7262bfba19a6	Galerie: {48}Zero{49}
+df6ea84fad286210	Du... Ein Held...? So ganz\npasst du hier nicht hin, oder?
+dfabe10fc56b7dec	Das ist kein Ort für Zivilisten!\nBitte keine Fotos von mir!
+dfdf785b2a4870bc	Die 4. Farbe von {48}Yatterman-2{49}\ngibt es jetzt im Shop.
+dff0defcaf41a345	Galerie: {48}Hakushon{49}
+dfff7379cf2731fc	{41}Ungh...{41}
+e0d873b9e7855abb	Das Symbol {48}POW{49}\nist jetzt in den Spieleroptionen.
+e0dcb530423507c3	{41}Ja, was macht er da?{41}
+e10312fe30b52b99	Wenn dir so langweilig ist,\nkomm zur Erdverteidigung!
+e12b3c7947b96dfb	Dein Gegner hat die Stage gewählt.
+e14db7eb3ab23215	3. Farbe: {48}Saki{49}
+e15749af43a83411	Galerie: {48}Arche von Yamato{49}
+e17cbbbd2d2f2b56	3. Farbe: {48}PTX-40A{49}
+e17e1b0d71173462	Batsu\n{41}Ich übte eine Technik... Jemand hat mich\n aus dem Tritt gebracht... ...und dann...!!{41}
+e185d0f9a48c154b	Hauptillustration 1
+e1a466f9a4a611bc	Hauptillustration 2
+e1a7ccf9a4a8f4e5	Hauptillustration 3
+e1b2d1830f798b9c	Frank\n{41}So, seid ihr alle bereit? Stellt\n euch fürs Foto auf. Los, schnell!{41}
+e1f3c63b65515bac	Du musst wieder ins Fitnessstudio,\nfalls du je in deine Welt zurückfindest!
+e20c474d8b85e3eb	Pilot\n{41}Was... ist das?{41}
+e221b1acda680ce1	Klasse, ich bin einfach\nklasse! Heute bin ich in Fahrt!
+e22bef983f469a49	Boyacky\n{41}Gut, danach war es gleich weg. Der\n Detektor ist wohl wieder kaputt.{41}
+e2312327cd9b31c7	Selbst nach tausend Kämpfen bin ich\nweit vom perfekten Kämpfer entfernt.
+e2a8130e9d9f194c	Das Ende von {48}Yatterman-1{49}\nist jetzt in der Galerie.
+e2c8de6725868393	Die 3. Farbe von {48}Frank West{49}\ngibt es jetzt im Shop.
+e2d48bccafb157d0	Du hast aus einem einfachen\nGrund verloren: Du bist schwach!
+e2ec511e18a32e9a	Wer für Gerechtigkeit kämpft, beherrscht\nsich. Ein vergoldeter Kühlergrill ist kein Held!
+e300806488e139e6	Du hast so viel Zubehör! Ich bin ein\nbisschen neidisch auf deine Waffen...
+e31816fb0c19760c	Ryu\n{41}Geht's euch beiden gut?{41}
+e33c41de944a6e34	Wow! Dein Outfit ist so süß! ♥ So eins will ich auch!
+e34d78a8092d1be3	{41}Ist das dein einziger Antrieb?{41}
+e35e2b4d8cb31b55	Ja, ein Held gibt nie auf und beschützt\nandere. Du hast das Zeug dazu!
+e360a2d059e77061	Ohne Speichern weiter
+e38b0c31487c80db	Das Ende von {48}Yatterman-2{49}\nist jetzt in der Galerie.
+e3a6c5f41f50d471	Galerie: {48}Daigo-Tempel (Mondlicht){49}
+e3d1836a5de1aec7	In den irren Klamotten bist du ein leichtes\nZiel. Du willst wohl beschossen werden.
+e4514c0efff7026d	Pilot\n(Ich weiß nicht, was ich mit\n meinem Leben anfangen soll.)
+e4ab7cf63956df40	Ryu\n{41}Shinku! Hadoken!{41}
+e4ae451da5c64166	Warum schreist du so? Falls das\nAngst machen soll: Es klappt nicht.
+e4bdb4b20e1fef13	Ich hatte so viel von dir erwartet,\nbesonders nach Alastors Lob.
+e4d0f2732c9be780	Keine Ahnung, was einen Helden ausmacht,\naber seit wann hilft Verlieren der Gerechtigkeit?
+e4d87439f7cf4f30	Die 3. Farbe von {48}Karas{49}\ngibt es in der Figurenauswahl.
+e4fa1a52b38e4bed	Sieh an, Doronjo! Das hätte ich\ngern vermieden... aber na gut.
+e4ff375b8b25e54c	Die 3. Farbe von {48}Ippatsuman{49}\ngibt es in der Figurenauswahl.
+e505fd20d1c06c93	Das Ende von {48}Jun der Schwan{49}\nist jetzt in der Galerie.
+e53c92f8275c445b	Doronjo\n{41}Wow... Diese billigen Kopien sollen wir sein?{41}
+e5a0a04f14d042cd	Gan-chans echte Freundin bin ich, nicht\ndu! Und die echte Yatterman-2 auch!
+e5d410ee54175745	Du hast dich für Rache zur Maschine\ngemacht? Ganz schön krass, Junge.
+e6a6e52f8a9cbd26	Wenn du es willst, dann tu es. Vergnügen\nist doch nichts Schlimmes, oder?
+e6b9f722f16f36d2	Wir sind zu zweit, also teilen wir uns die Arbeit! ♥
+e7a41d675405a4fb	Yatter-Wan\n{41}Wuuuuuff!{41}
+e7cd633684ff7dd3	Die 4. Farbe von {48}Yatterman-1{49}\ngibt es in der Figurenauswahl.
+e7ebc3b240988e67	Unglaublich. Die Radam wollen das Land\neures Schatzes und ihr bekämpft mich!?
+e8153ec4be6afab7	Erwischt! Ich muss nicht mal zielen!
+e81ce4e528af1b71	Oh Mist, verpatzt! Darf ich noch mal?\nDas Ende muss cooler werden! Bitte?
+e8368eec0cfb9741	Viel Kraft, aber sie nützt dir\nnichts, wenn du nicht triffst.
+e8575d073fd07dac	Chun-Li\n{41}Ich habe all diese Helden als\n Rückendeckung dabei! Seid ihr bereit?{41}
+e8587d3a33c7e148	Wenn du Spaß willst, kämpfe ich jederzeit\nmit dir. Aber lass die Menschen in Ruhe.
+e85e3b376830f3ec	Boyacky und Tonzura\n{41}Hau ruck! Hau ruck! Hau ruck!{41}
+e86eb61a6048039b	Zero\n{41}Ungh... W-Wo bin ich...{41}
+e8abff83e461c231	Die 4. Farbe von {48}Doronjo{49}\ngibt es in der Figurenauswahl.
+e8bd524760ec225f	SURVIVAL
+e8c0d6459fd8e338	Selbst wenn du meine Bewegungen\nliest, was bringt's, wenn du verlierst?
+e8ca2bd5df896142	... Mann, deine Maske ist mir unheimlich.
+e8d4233fdc090183	Die 3. Farbe von {48}Yatterman-1{49}\ngibt es jetzt im Shop.
+e8da3ae0954c713a	Besondere Infos zu {48}Yami{49}\nin der Figurengalerie.
+e9222375d3219abe	Die 4. Farbe von {48}Ippatsuman{49}\ngibt es jetzt im Shop.
+e94b773be849b6d5	Die Dorombo-Bande lernt es nie.\nSchon wieder stellt ihr was an!
+e9bb79c8d33c3dcb	Nein, nein, nein. Kein Mensch lenkt Kugeln ab\noder weicht Raketen aus, Training hin oder her!
+ea5904a69e7eba87	Chinesische Kampfkunst zeigt: Alles ist\nTraining. Meine Schläge beweisen es.
+ea67924c3b6332d4	Sorry. Hätte ich dein Gesicht gesehen,\nwäre ich vielleicht sanfter gewesen.
+ea70f4eae7dbdc94	Dein Charme wirkt nicht bei Kriegern wie\nuns, Verführerin! Unsere Mission geht vor!
+eaba28efffd53389	Ich mag keine Griffe... Darum\nhab ich es schnell beendet.
+eae5da2c1898db77	4. Farbe: {48}Casshan{49}
+eb01012e5f3eab55	Boyacky und Xavier\n{41}Zu Befehl, gnädige Frau!{41}
+eb0727bac4fb4552	(Ob mein Chef wohl daran\ndenkt, Danshaku zu füttern...?)
+eb206afe1d092446	Huitzil\n{41}AUFTRAG: FLIEGENGITTER WECHSELN...{41}
+eb4e6c66ddd9b6ef	Ken der Adler\n{41}Ich kritisiere nicht deine Gründe,\n sondern deine Methoden!{41}
+eb5656b77c216ae6	Jun der Schwan\n{41}Äh... Ich habe euch gerufen, um zu\n klären, was ein normales Mädchen ist.{41}
+eb91a87b7bb0b756	Frank\n{41}Ja, geht mir auch so, Joe. Aber\n habt ihr nicht noch was vergessen?{41}
+ebc4c93dcc6e5f9c	Ha ha! Du trägst ein Heldenkostüm, aber ich\nerkenne das Böse! Mich täuschst du nicht!
+ebcea182c1a4aeca	Die 3. Farbe von {48}Yatterman-2{49}\ngibt es in der Figurenauswahl.
+ebee425067c87504	{4a01}{1}\n \n{32}BA-WUMM!!{32}\n
+ec0ad2a13f6569f4	Galactor-Soldat\n{41}N-N-Neiiin! Unmöglich! Nicht ihr!{41}
+ec26898ecd47916d	Die 3. Farbe von {48}Saki{49}\ngibt es in der Figurenauswahl.
+ec5478128490d755	Das Ende von {48}Kaijin no Soki{49}\nist jetzt in der Galerie.
+ec57b37f175a66b5	Das Ende von {48}Viewtiful Joe{49}\nist jetzt in der Galerie.
+ece9c94beba92629	Yatterman-2\n{41}... Äh... Gan-chan? Was meinst du?{41}
+ed00f66650628f19	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {6b6}:Zurück
+ed327831f1b74963	 \nNicht genug freier Platz\nim Wii-Systemspeicher.\nVerschiebe Daten auf eine SD Card\noder lösche sie.
+ed4635c121f6269f	Verzeih, ich habe keine Zeit für Spiele mit dir.
+ed491cc3bfb4df6d	 \n \n \nDaten gespeichert.
+ed5c4b1a73a7939c	Dein Wille wird... zu Kugeln? Deine Gerechtigkeit\nzu Flammen...? Was ist das für... Wissenschaft?
+ed6122c355ae559d	Gesellschaft (Sturm)
+ed7d958c22422200	Tolles Teamwork, {4801}{1}! Ich\nzähle auch künftig auf dich!
+ed906d7fe42469be	Die 3. Farbe von {48}Zero{49}\ngibt es jetzt im Shop.
+ed91d26b6036b515	Dachtest du, dein Quatsch lenkt\nmich ab? Dafür bin ich zu erfahren.
+ed95c8bad061ceac	Die 3. Farbe von {48}Morrigan{49}\ngibt es jetzt im Shop.
+eda0a41de9b5a0fa	Yatterman-1\n{41}Ach, keine Sorge, Ai-chan. Du\n bist doch voll aufgeladen, oder?{41}
+edc9f7f122680146	Du bist verdächtig! Name und Adresse?\nRaus damit, bevor ich dich verhafte!
+edd91db7cc24b0de	Joe der Kondor\n{41}Ruhig, Ken. Sieh hinter\n dich, bevor du meckerst!{41}
+edeac1b7caff307c	{48}Yatterman-2{49}
+ee2c7af89851790c	Nicht übel, deine Waffe. Darf\nich mal? Nein? Na dann...
+ee33b3aea38bc55d	Mehr kämpfen und weniger putzen fürs\nFoto? Sorry, Putzen ist mein Ding!
+ee389e56ba0a56f2	Das Symbol {48}TATSUNOKO-Logo{49}\nist jetzt in den Spieleroptionen.
+ee70ec63e566eb5b	Nach dem Kampf frage ich mich... Sind\nmeine Schenkel wirklich so dick?
+eea270bf5135ddee	Zero\n{41}Oh, verdammt!{41}
+eea9380842bd59cc	Die 3. Farbe von {48}Batsu{49}\ngibt es in der Figurenauswahl.
+eed5c967ab457126	Beim nächsten Mal bin ich nicht so sanft.
+eee1520afabd8c6c	Du nutzt die Kraft des Feindes gegen ihn... Wir\nsind uns ähnlich. Viel Glück in deinem Krieg.
+ef1a1dc00c7860c1	Ich kann dich von deinem Leid erlösen.\nLass mich dir allen Schmerz nehmen.
+ef309ae83163cf62	Die 4. Farbe von {48}Ryu{49}\ngibt es jetzt im Shop.
+efad22b944abdae8	Die 3. Farbe von {48}Zero{49}\ngibt es in der Figurenauswahl.
+f002e38095dd6fd8	Bestimmt sorgt sich jemand um dich. Quäl\ndich nicht in einem verlorenen Kampf.
+f04711a0724fc908	3. Farbe: {48}Gold Lightan{49}
+f04ee87fd864d7a9	Das Symbol {48}Kristall{49}\nist jetzt in den Spieleroptionen.
+f08129a442b4a0bc	Ihr versteckt illegale Waffen, oder? Gesteht,\ndann ist der Richter vielleicht gnädig!
+f090315524ce1dc3	Meine Mission wiegt viel schwerer\nals deine. Darum bin ich stärker.
+f0edac523e22a8ff	Deine Farben sind toll. Tauschen wir?
+f1008a5abd32e4a3	Zivilisten, geht in Deckung!
+f134f8a05749180d	Moment, die da beschützt den\nWeltfrieden? Soll das ein Witz sein?
+f13ade8774f67bf9	Roll\n{41}Heyyy...{41}
+f15daa36450e5b94	Äh, Mann... Im Kino vielleicht, aber blond\nmit Riesenschwert ist nicht {41}Samurai{41}!
+f174b0e9ed6284f3	Ein Feind weniger! Jeder Sieg bringt\nmich dem Ende der Andro-Armee näher!
+f19415651009e982	Das drehst du nicht mehr.\nWaffen runter und ergib dich!
+f1a432c8552d9d8a	Das Ende von {48}Doronjo{49}\nist jetzt in der Galerie.
+f1c10cc8bd6ebfa2	{4a01}{1}\n \n{32}Bup, bup, biep!{32}\n
+f1f700483842b4ac	Nicht zu fassen... Bist du nie still!?\nDas ist ein Kampf, kein Zirkus!
+f20bafeb048ee17a	Alles ist Rhythmus. Gibst du beim\nersten Angriff alles, bleibt nichts übrig.
+f20df6b9a7a5e104	Roll\n{41}Ja! Sie laufen noch! Hmm... Ich\n finde das Startprogramm nicht...{41}
+f213d49ca3e854f0	Grocky\n{41}Kein Erfolg ohne guten Start! Marjo, Walther\n und Grocky, die ursprüngliche Marjo-Bande!{41}\n
+f2269f1a0bdb0dc9	{41}Gute Deckung ist der beste Schutz{41},\nkennst du das? Ohne sie gewinnst du nie.
+f243a7387c97ccac	Ich glaube, wir könnten Freundinnen sein.\nTreffen wir uns mal an einem freien Tag!
+f24937cdf1873d94	Joe der Kondor\n{41}Was soll das heißen, Ken!?{41}
+f25628710433e680	{4701}{1}Morrigan\n{41}Die Realität heilt langsam... Die Party\n ist wohl vorbei. Aber ich spüre etwas!{41}\n
+f25eba610b0aa532	Wir sind die Weltraumritter! Wir\nverteidigen Gerechtigkeit und Schwache!
+f269abf86db003bc	Du bist schnell, klar. Aber wenn du Angriffe\nankündigst, weich ich natürlich aus.
+f2ab224d9a112533	Du würdest alles tun, um die Erde\nzu schützen. Ich zähle auf dich!
+f2d84120f058176b	{6b2}{6b1}:Figur {6b9}:Blättern {6b8}:Kategorie {6ac}:Zurück
+f3143547e8d4038e	{41}Wow! Ein tolles VA! Gehört das dir?{41}
+f32ca2e41838b1a9	Casshan\n{41}Ich bin Casshan der Neoroider! Heute fällt die\n Andro-Armee und der Frieden kehrt zurück!{41}
+f385039879daa57c	{4701}{1}Yami\n{41}Grrr...oooh...{41}\n
+f38df86f78fb967b	Wir sind ein gutes Team, {4801}{1}. Machen wir so weiter!
+f3e46533824d6b29	Kaum war ich bei dir, war's vorbei! Dachtest\ndu, dein Metallzahnstocher macht mir Angst!?
+f40f4916333f1aab	Beruhige dich bitte. Ich muss\ndir etwas Wichtiges sagen.
+f415445e1096fb68	Arthur\n{41}Ha ha! Gut, dein Schwert an meiner\n Seite zu haben, aber verzeih, dass\n ich dich da hineinziehe!{41}
+f46e55ddc23bc8d8	Doronjo\n{41}Mach dich nicht lächerlich! Nur wir\n kennen den Wert dieses Steins!{41}
+f49c51ca0b112a50	3. Farbe: {48}Viewtiful Joe{49}
+f4a1b48e2ca8d441	Wo... bin ich? Ich hab doch\ngerade das Labor geputzt...
+f4beff3a60ff6c54	Ich hab schon viele Schläger\nverhauen, aber keinen mit Bohrer!
+f4dbb4013d43b5e7	Du kämpfst gut, {4801}{1}! Gegen die\nInvasoren wärst du perfekt.
+f5086b9615467193	Jun der Schwan\n{41}Jetzt, wo sie weg sind, was wird aus mir?{41}
+f53ecab81da3ab90	ZEITANGRIFF
+f547cb6255e37083	Joe der Kondor
+f565a384e70abc63	Sokkyu Go\n{41}Batsu hat mir gezeigt: Mit Willenskraft\n ist die Gerechtigkeit auf deiner Seite!{41}
+f56d15251e04be8d	Meine Fäuste sind Speere der\nGerechtigkeit! Ich bin Hurricane Polimar!
+f57cc2420d9c10be	Die 3. Farbe von {48}Kaijin no Soki{49}\ngibt es jetzt im Shop.
+f5864ba243c7d5c2	Die 4. Farbe von {48}Zero{49}\ngibt es jetzt im Shop.
+f5bed09c148b0ffd	Du bist so schnell, dass ich dich nicht mal\nsehe. Kommst du vom Planeten Sanno?
+f5c10c31d5cbfd67	Ein halber Schritt trennt Sieg und\nNiederlage. Heute habe ich gewonnen.
+f5cc9a410b82e170	Batsu\n{41}Okaaay... Und was mach ich im Krankenhaus?\n Ich hab doch in den Bergen trainiert...{41}
+f5cf18efc7ce429f	Boyacky\n{41}Und alle Damen wissen, wie\n toll die Dorombo-Bande ist!{41}
+f5dfa22473c59497	Eine Reportage? Komm ruhig mit, aber zieh\ndich warm an. Hast du ein eigenes VS?
+f5ebb25fff5775f4	Dein Codename heißt {41}Krähe{41}, oder? Bist\ndu das geheime sechste Teammitglied?
+f5ee9f2192ca1fb8	Ich war von Anfang an voll dabei!\nBeim Kampfgeist schlägt mich keiner!
+f60e247237aa3c22	Casshan\n{41}Die Menschheit beugt sich\n niemals gnadenlosen Robotern!{41}
+f610cb2dfaf5c26b	Doronjo\n{41}Nein... Ich hab nichts gesagt.{41}
+f6370162bbf3e3d3	Du spielst den {41}wilden, irren{41} Helden,\naber das ganze Geschrei nervt.
+f65c7821d78f545b	So schnell in so schwerer Rüstung!\nWas für eine Kraft hast du!?
+f68518686bdfbb40	Du bist so cool! Ich bin neidisch!\nDu bist meine neue Heldin!
+f689ebf0d69079b3	Dein Katana folgt immer demselben\nBogen. Deine Hiebe sind leicht zu lesen.
+f691cd8b68494af0	Nintendo GameCube Controller\nan Buchse 1 angeschlossen.
+f71bb91287494909	Die 4. Farbe von {48}Doronjo{49}\ngibt es jetzt im Shop.
+f73651831930b404	Bist du von der Polizei? Wenn ich etwas\nVerdächtiges sehe, sage ich Bescheid!
+f7516de07b08b83d	Ob Frau oder Fee, egal! Meine Fäuste der\nGerechtigkeit strafen alles Böse gleich!
+f79fa4d8e21edf40	{48}Spezialillustration 3{49}
+f7b62b6119587eab	So jung und weißt schon: Gerechtigkeit\nheißt auch, in Hintern zu treten!
+f7b9d4f93618167f	MegaMan\n{41}Den nehm ich mit! Davon kann ich\n haufenweise Ersatzteile bezahlen! Hoffe ich...{41}
+f7c1277580920529	Das Symbol {48}Chun-Lis Rückenemblem{49}\nist jetzt in den Spieleroptionen.
+f7d3db1deec36e2a	Ich habe keine Zeit. Wichtige\nKämpfe warten auf mich!
+f813c799c1585e61	Stärker als jeder Mensch! Sind Anzug und\nStirnband ein neues Tekset-System!?
+f8356ed70f054ac1	Das Ende von {48}Ippatsuman{49}\nist jetzt in der Galerie.
+f83ac4a2d6e104c0	Roll\n{41}Hier sind nur Roboter! Schlafen die?{41}
+f866a2a456694eaa	Erst Yatterman und jetzt du.\nNun ist meine Bande der Star!
+f889bd7feb8f52a0	1P SIEGT
+f8a2dddef555d583	... Du bist voller Leidenschaft...\n... Das fehlt einem Karas...
+f8ca477b6c1b5037	Chun-Li\n{41}Hier ist es... Wie es die Informationen sagten.{41}
+f8d7155b04e51e7d	3. Farbe: {48}Frank West{49}
+f8f571e6eb3259b2	{4a01}{1}\n \n{32}Rumpel, rumpel... KRACH!{32}\n
+f905c616dce39d4d	{41}BEREIT!!{41}
+f9125ae84b3ace3c	Stark und cool. Du erinnerst mich\neher an Hard Man als an Guts Man.
+f937d5b8b3179b51	Zivilist\n{41}Niemand wird uns retten! Wir sind verloren!{41}
+f9823dbb6cdd2e95	Lightan\n(Falls das geschieht, wie schütze\n ich dann die, die mir lieb sind?)
+f99788d363b71199	Ryu\n{41}Ich?{41}
+f9f242badd0a0659	Polimar\n{41}Ich mochte ihn. Der hatte Mumm.{41}
+fa2c21382eba2a57	Zero\n{41}Äh...{41}
+fa4c6d9c1b4d0839	Ghoul\n{41}Meister, Meister! Alarm! Arthur und andere sind\n im Reich der Ghule! Sie kommen zum Schloss!{41}
+fa542baf5a673008	{4701}{1}Batsu\n{41}Wird alles wieder normal?{41}
+fa7126aae8a4baa5	Sieh dir {48}Extravideo{49}\nin der Galerie an.
+fa8523880bf6935c	Die 3. Farbe von {48}PTX-40A{49}\ngibt es jetzt im Shop.
+fa952b6e8da2ed33	Wissenschafts-Ninja... Ist\ndas Spielzeugwerbung?
+fa963fe395917383	Wusstest du, dass blindes Losstürmen\nes dem Gegner leichter macht?
+fa9643b439467ac8	Alex\n{41}Endlich zu Hause. So müde war ich noch nie...{41}
+faaf02a0f0aa239b	... Das Böse bekämpft der\nKaras... ... Misch dich nicht ein...
+fab68502ee274ec4	{48}Spezialillustration 1{49}\ngibt es jetzt im Shop.
+fac9096d31d7d11a	Du hast die Weltraumritter unterschätzt! Aus\ndem Gleichgewicht, und deine Abwehr fiel.
+fad7e5020e5b6934	Mit der Waffe hast du gut geübt.\nDer Strom kitzelt ein bisschen.
+fae343ea4379863e	{41}Frau besiegt Held{41} käme bei den Fans\nnicht gut an, also gab ich alles! Sorry!
+faf469d873eac635	Ödland
+fb7128f854b69a79	Warum aus der Ferne angreifen?\nIch verberge nichts, komm her!
+fb7f462677b9ed29	Die Zeit vergeht, du bleibst gleich.\nDeine Entschlossenheit hätte ich gern.
+fbb8dcbf0abe05cd	Karas\n{41}Meine Pflicht lässt keinen Zweifel\n zu. Ich schütze diese Stadt bis\n in den Tod. Denn ich bin... Karas!{41}
+fc1cac4c81407863	Yatterman{3c}1\n{41}Ai-chan... ♥{41}
+fc28855e5b025366	{6af}{6b0}:Figur {6b9}:Blättern {6b8}:Kategorie {6b5}:OK {6b6}:Zurück
+fc33919e2a5f353e	Galactor-Soldat\n{41}Wir gehören zur Geheimorganisation\n Galactor. Folgen Sie uns... und zwar leise!{41}
+fc356b0563137ca4	Meine Güte! So ein Körper! Darf\nich mal deinen Bizeps anfassen?
+fc3b6749e09344a3	{6b9}:Wählen {6ba}:Ansehen {6bb}:Zurück
+fc551b6be23b7189	... Ich bin nicht zum Reden hier...\n... Verlass diese Stadt... sofort...!
+fc68e4b46df8223d	Was für ein toller Kampf! Schön, dass du da warst!
+fc81b1004b6d3990	Das Symbol {48}Zenny-Zeichen{49}\nist jetzt in den Spieleroptionen.
+fca71f3d75a76136	Du bist gut. Du bist stark. Aber mein Hass\nstärkt mich, ich kann dich schlagen.
+fcbb64dcacb33e28	Besondere Infos zu {48}Morrigan{49}\nin der Figurengalerie.
+fcbde327b67bd5f9	{4a01}{1}\n \n{32}Kachaa!{32}\n
+fd35f779f2218fdc	Nimm mich von meiner besten Seite... das sind\nsie alle! Mach doch einen Bildband von mir!
+fd489865fff735fe	Wenn du genug Held gespielt hast,\nzeige ich dir, was wirklich Spaß macht.
+fd574150cde40c42	{4a01}{1}\n \nEin paar Tage später...\n
+fd6ac8a920daada4	Die Galerie von {48}YAMI{49}\ngibt es jetzt im Shop.
+fda48b7023afe9ca	Heh... Du hast 'nen guten rechten Haken!
+fdae18938725c9b9	{6b9}:Wählen {6b5}:OK {6b6}:Zurück
+fdd6d9b75e5ae6ce	{67f} {41}Wieder eine normale junge Frau werden.{41}\n{680} {41}Weiter das Böse in aller Welt bekämpfen.{41}
+fdf046709ea0d918	So, fertig. Hä? Wolltest du nicht ein\ngroßes Comeback hinlegen? Schade.
+fdf41b2693d4cc0c	Schade! Du hast Schönheit und\nKöpfchen, aber ich hab den Sieg!
+fdf44d63ccdca045	Wähle eine Figur.
+fe1484c9f751f8dc	Hey, hör mal... Sorry. Hör auf zu weinen, okay?
+fe2bc21e7111d297	{48}Spezialillustration 2{49}\ngibt es jetzt im Shop.
+fe66be64d6760442	3. Farbe: {48}Yatterman-2{49}
+feb1614acb70371a	Jun der Schwan\n{41}Was tun, Ken? Wenn wir die Konvergenz nicht\n stoppen, werden Raum und Zeit zermalmt!{41}
+feb9e5962ad127c1	Jun der Schwan\n{41}Aber was?{41}
+fec1a7e69a67202d	Das Symbol {48}G-3-Helm{49}\nist jetzt in den Spieleroptionen.
+fec5cc817ef2cb90	{4a01}{1}\n \n{32}KLATSCH!!{32}\n
+fec9efd7b5a5c0b1	Na, na. Alles gut. Erzähl Jun, was los\nist. Hast du deine Mama verloren?
+feeb87041b1978b8	Tut mir leid, Yatterman, aber diesmal war es\nmir sehr, sehr, sehr ernst. Ich spiele nicht!
+feebebae40809811	Dasainen\n{41}Yan-Yan, Tonmentan und Dasainen sind...{41}
+ff13ba7c445bc229	Hey, lächle doch mal! Du wolltest\nmich mit dem Voltekka erledigen\nund... Moment. Hab ich verloren?
+ff2d399b21e7f1b7	Große Klappe, nichts dahinter, du Niete!
+ff30f99e6ec37b3c	Die stärkste Waffe reicht nicht.\nNimm eine, die zu dir passt.
+ff83c6644dc97712	Galerie: {48}Willamette-Einkaufszentrum{49}
+ff867eca282fd620	Sieh dir {48}Gesellschaft (klar){49}\nin der Stage-Galerie an.
+ff8f6cf3cbc6bb9b	Nur oberflächliche Schäden. Etwas Farbe genügt.
+ffb6f0716aff660c	Im Nahkampf hol ich mein gutes altes\nKendamagic raus. Das spürst du morgen noch.
+ffbcdae1c717181d	Joe der Kondor\n{41}...Schön, jemanden wie dich zu\n kennen. Schade, dass du gehst.\n Wir wären Freunde geworden.{41}
+ffe540a5e87bd138	Die 3. Farbe von {48}Gold Lightan{49}\ngibt es in der Figurenauswahl.
+ffffc456e16c04bb	Ich höre erst auf, wenn ich keine Kraft mehr habe!
+Sbf7b200399835e4	TASTE DRÜCKEN
+S3a40ae5d28fb6be	START DRÜCKEN
+Sf050d864134cab9	+ DRÜCKEN
+S4ba7bf08744affe	BITTE WARTEN
+S415bd297a31e6c7	WEITER? 0
+Sa4478f5d99ed885	CREDITS 0
+S1323ec0c8ea3b8f	CREDITS 00
+S2a78531c2b1ebc1	SPIEL VORBEI
+S7f01f48154b390a	NICHT MÖGLICH
+S8a8971852583e52	SPIELER 0
+S7a59850c89df633	SIEGE
+Sb75c51b2325fe6e	VERL.
+S709a7d8ffee1171	REMIS
+Sb90c795366f4ac7	HANDICAP
+S392531f0cb607e7	TASTEN
+S9f6ff30b832af21	STANDARD
+S1c58e59c1a66f39	STANDARD
+Sf5396cdb4a63573	ZURÜCK
+Saaf58bbf149ecec	EINFACH
+S719fa2f8c992fb4	NICHT BELEGT
+S0f478966973d1f1	SPOTT
+Se93946663c751f7	SPIELOPTIONEN
+S9f512c68fd324fe	SPIELOPTIONEN
+Sc9e695954e1eb68	TONOPTIONEN
+S703fcd7b8a17680	STEUERUNG
+S32336f6024995d3	ANZEIGE
+Se7f6bc3630c6b9a	BILD ANPASSEN
+S3b0eb86cc835743	SPEICHERN/LADEN
+Sd68a7213f2fcf9e	SPEICHERN
+Sbb2f21b2359f903	LADEN
+S89d6cb1659c1ded	AUTOM. SPEICH.:
+Sef0d9cfe887d728	STUFE:
+S5139670e1eea802	<SCHWIERIGKEIT
+S58950dc04faa7e0	ZEIT:
+Sc14043e89fe982b	UNBEGRENZT
+S282dbcd84adde78	SCHADEN:
+Saeaaee7c155bb92	SCHADEN
+S633c54df0f630ff	H.C.-LEISTE:
+S7b8586c76d7f5bf	H.C.-LEISTE
+S3c7ec50ab4521ab	MAX
+Sb12bcd75c7d578b	MUSIK:
+S72c3401527a58cd	EFFEKTE:
+S4072cfdcac66668	TON:
+S3b61e0bb6f2bf0f	STEREO
+S8f759ee1afd5024	MONO
+Sb616f00c61bf69e	AN
+S26b4650a16d57c0	AUS
+S9f99150e4a8be26	JA
+Sb645000c61df7c8	NEIN
+S0b8e5f1a3ead242	SYMBOL
+Sf99746b47c2e676	NORDAMERIKA
+S9c38ba0ad9ce3c8	SÜDAMERIKA
+Sb59bcaf40a0d769	ASIEN
+Sc5c8a72bc5a0d51	OZEANIEN
+Sffefb31b925afb1	AFRIKA
+Sbb394bf2857962d	EUROPA
+See0e9d7ed6aabc5	ERDE
+S27f22d8b1834df4	UNIVERSUM
+S9d5652db49ff70d	LICHT
+S102a0d8a17aa663	DUNKELHEIT
+Sada7e0820454eba	WEITER
+Sce7ae5082ad9b10	ENDE
+S2f49e226ba2b9b4	KAMPFENDE
+Se959be40f822b9b	REVANCHE
+S2f6ea64e0cc509e	CHARAKTERWAHL
+S764e514371e5169	HAUPTMENÜ
+S9c33cb1af8f0751	PAUSE 0S
+S1c7698ae138497a	WEITER
+Sda1f7db14be84f8	ANGRIFFSLISTE
+S7800ca853cc026a	NEUSTART
+Sb0c0585f1dc60b2	GEGNER
+S24a1ea6a9d0d6c3	SPIELER
+Sce5dbdf858f0535	TUTORIAL
+Sf904cfb6ced0c93	TITELBILD
+S2e479213c6d832c	NORMAL
+S191ccd1f5a8ff21	ERHOLUNG
+Sd1048e2bd8733c3	UNENDLICH
+Sbd024c6e3562371	AKTION
+Sa7d42141e2f4bed	STEHEN
+S17eee0b7be3ffb9	DUCKEN
+Sfa1afe9b13bc49f	SPRUNG
+Sab7737144a28d92	S. SPRUNG
+Sc3e3711b9750870	DECKUNG
+S337ab7d260faa0d	KEINE
+Sa9fdf0c6265bd7d	AUTO
+Sfa4ccafaaf9c20b	IMMER
+S895946775cdd618	BEFREIUNG
+Se49907a2e7e1b04	ZUFALL
+S6448a119cdc2162	LEBENSLEISTE
+S742df96df01ac54	<LEBEN (ROT)
+S9a8cea01611c1be	<FREIES BAROQUE
+Sdcb44ac7614d519	KONTERDECKUNG
+S284a1ae9db30f11	ANGRIFFSDATEN
+Sfd71f1d95577abc	TASTENANZEIGE
+Se1c3b70d9831787	ZUR CHARAKTERWAHL?
+Sd1eba6d131ab3a3	SPIEL BEENDEN?
+Sa97d70663a7f66f	NEU STARTEN?
+S413a37fd8828c57	A DRÜCKEN
+S9b12ce6d4bc3777	a DRÜCKEN
+S6ef72d8e3aea4ef	(SPIELER)
