@@ -23,7 +23,8 @@ static void fst_walk(const uint8_t*f,const char*st,uint32_t*i,uint32_t end,const
 static void wb32(uint8_t*p,uint32_t v){p[0]=v>>24;p[1]=v>>16;p[2]=v>>8;p[3]=v;}
 static int vf_find(const char*tail){size_t t=strlen(tail);for(int i=0;i<nvf;i++){size_t l=strlen(vf[i].path);if(l>=t&&!_stricmp(vf[i].path+l-t,tail))return i;}return -1;}
 int g_bso_on;
-static void bso_apply(void){extern int cfg_bso;if(!cfg_bso)return;
+static void bso_apply(void){extern int cfg_bso,g_net;if(!cfg_bso)return;
+ if(g_net){fprintf(stderr,"[bso] online: European soundtrack (the file table must be the same on both sides)\n");return;}
  char ex[MAX_PATH],p[MAX_PATH+64];GetModuleFileNameA(0,ex,MAX_PATH);{char*s=strrchr(ex,'\\');if(s)s[1]=0;}
  long jn=0,en=0;snprintf(p,sizeof p,"%sbso_jp/bgm.srt",ex);uint8_t*js=rd(p,&jn);
  int si=vf_find("snd/stream/us/bgm.srt"),fi=vf_find("sys/fst.bin");
@@ -103,8 +104,11 @@ static void mods_scan(const char*md,char*rel,size_t rl,uint64_t*nxt,int*n){
   else if(rl){char full[MAX_PATH*2];snprintf(full,sizeof full,"%s%s",md,rel);*n+=mods_add_file(rel,full,nxt);}
   rel[rl]=0;}while(FindNextFileA(h,&d));
  FindClose(h);}
-static void mods_apply(void){char ex[MAX_PATH],md[MAX_PATH+8];GetModuleFileNameA(0,ex,MAX_PATH);{char*s=strrchr(ex,'\\');if(s)s[1]=0;}
- snprintf(md,sizeof md,"%smods/",ex);{const char*em=getenv("TVC_MODS");if(em)snprintf(md,sizeof md,"%s/",em);}DWORD at=GetFileAttributesA(md);if(at==INVALID_FILE_ATTRIBUTES||!(at&FILE_ATTRIBUTE_DIRECTORY))return;
+static int mods_dir(char*md,size_t n){char ex[MAX_PATH];GetModuleFileNameA(0,ex,MAX_PATH);{char*s=strrchr(ex,'\\');if(s)s[1]=0;}
+ snprintf(md,n,"%smods/",ex);{const char*em=getenv("TVC_MODS");if(em)snprintf(md,n,"%s/",em);}DWORD at=GetFileAttributesA(md);return at!=INVALID_FILE_ATTRIBUTES&&(at&FILE_ATTRIBUTE_DIRECTORY);}
+int g_nomods;   /* online: the other player does not have the same mods */
+static void mods_apply(void){char md[MAX_PATH+8];if(g_nomods){fprintf(stderr,"[mods] off: the other player does not have the same files\n");return;}
+ if(!mods_dir(md,sizeof md))return;
  chr_alias_load(md);
  int fi=vf_find("sys/fst.bin");if(fi<0)return;
  uint32_t fa=ld32(0x80000038u),fsz=ld32(0x8000003Cu);uint8_t*F=MP(fa);uint32_t cnt=be32(F+8),i=1;const char*st=(const char*)F+cnt*12;
