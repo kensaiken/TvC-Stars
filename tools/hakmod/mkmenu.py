@@ -73,6 +73,29 @@ def c8_tpl(t,im):
 def u8_replace(arc,name,data):
     from tpl import u8files
     a,b=u8files(arc)[name];assert len(data)==b,(name,len(data),b);return arc[:a]+data+arc[a+b:]
+def u8_put(arc,items,like):
+    """rebuild a U8 archive with items {name: data} replaced (any size) or added to the folder that holds file `like`."""
+    root,hs,do=struct.unpack_from('>III',arc,4);n=struct.unpack_from('>I',arc,root+8)[0];st=root+n*12;N=[]
+    for i in range(n):
+        w,x,y=struct.unpack_from('>III',arc,root+i*12);o=st+(w&0xffffff);N.append([w>>24,arc[o:arc.index(b'\0',o)],x,y])
+    new=[k for k in items if k.encode() not in [q[1] for q in N if not q[0]]];at=[q[1] for q in N].index(like.encode())
+    # folder = innermost directory whose range covers `like`; its new files go last
+    d=max(i for i,q in enumerate(N) if q[0] and i<at<q[3]);end=N[d][3]
+    for i,q in enumerate(N):
+        if q[0]:
+            if q[3]>=end and i<=d: q[3]+=len(new)     # the folder and its parents
+            elif i>=end: q[2]+=len(new)*(q[2]>=end);q[3]+=len(new)
+    N[end:end]=[[0,k.encode(),None,0] for k in new]
+    names=b'';off=[]
+    for q in N: off.append(len(names));names+=q[1]+b'\0'
+    hs=len(N)*12+len(names);do=(root+hs+31)&~31;tab=b'';data=b''
+    for q,o in zip(N,off):
+        if q[0]: x,y=q[2],q[3]
+        else:
+            k=q[1].decode();b=items[k] if k in items else arc[q[2]:q[2]+q[3]];data+=b'\0'*(-len(data)%32);x,y=do+len(data),len(b);data+=b
+        tab+=struct.pack('>III',q[0]<<24|o,x,y)
+    out=arc[:4]+struct.pack('>III',root,hs,do)+arc[16:root]+tab+names
+    return out+b'\0'*(do-len(out))+data
 def build_stg(code,outdir):
     import mkname
     from tpl import u8files
@@ -101,16 +124,10 @@ def build_misc(code,outdir):
         ident,E=unpack(EUF+'menu/%s/0000.fpk'%k);out=[]
         for n,r in E:
             if n.endswith('.arc'):
-                F=u8files(r)
-                if 'chr_%s.tpl'%code in F:
-                    a,b=F['chr_%s.tpl'%code]
-                    try: r=u8_replace(r,'chr_%s.tpl'%code,jchr if len(jchr)==b else c8_tpl(r[a:a+b],jim))
-                    except AssertionError: print('  (chr_%s.tpl: other size, skipped)'%code)
-                F=u8files(r)
-                if 'name_%s.tpl'%code in F:
-                    a,b=F['name_%s.tpl'%code]
-                    try: r=u8_replace(r,'name_%s.tpl'%code,c8_tpl(r[a:a+b],name))
-                    except AssertionError: print('  (name_%s.tpl: other size, skipped)'%code)
+                # the slot's textures: another format on the ranking screen, missing on the play-data one (the game then keeps the
+                # previous face, f_800A7474). Both are built like Ken's: C8 90x46 face, C8 256x32 name.
+                F=u8files(r);a,b=F['chr_gac.tpl'];c=jchr if len(jchr)==b else c8_tpl(r[a:a+b],jim);a,b=F['name_gac.tpl']
+                r=u8_put(r,{'chr_%s.tpl'%code:c,'name_%s.tpl'%code:c8_tpl(r[a:a+b],name)},'chr_gac.tpl')
             out.append((n,r))
         od=outdir+'/fpack/menu/%s/'%k;os.makedirs(od,exist_ok=True);open(od+'0000.fpk','wb').write(pack(out,ident))
     print('  play-data/ranking textures written')

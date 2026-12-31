@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the one-file installer: stub (tools/instalador.cpp) + zip {herramientas, fuente, LEEME, Mejorar_videos} + trailer.
+# Builds the one-file installer: stub (tools/instalador.cpp) + zip {herramientas, fuente, LEEME, Mejorar_videos} + signature + trailer.
 # usage: tools/pack_installer.sh <herramientas_dir> <out.exe>      (run from the repo root; needs clang++ and python)
 set -e
 HT="$1"; OUTEXE="$2"; [ -d "$HT" ] && [ -n "$OUTEXE" ] || { echo "usage: $0 <herramientas_dir> <out.exe>"; exit 1; }
@@ -26,7 +26,10 @@ with zipfile.ZipFile(z,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as f:
 with open(out,'wb') as o:
     o.write(open(os.path.join(tmp,'stub.exe'),'rb').read());off=o.tell()
     with open(z,'rb') as i: shutil.copyfileobj(i,o,1<<20)
-    o.write(struct.pack('<QII',off,n,0x53435654))
+# our signature over everything so far (the stub refuses to install without it), then the trailer
+sys.path.insert(0,'tools');import firmar
+sig=firmar.sign(out)
+with open(out,'ab') as o: o.write(sig+struct.pack('<QII',off,n,0x53435654))
 m=max(kept,key=len);print('longest path:',len(m)-len('TvC Stars/'),m)
 print(out,os.path.getsize(out)//1048576,'MB,',n,'files')
 # SHA256SUMS.txt next to the installer: upload it with every GitHub release (the launcher checks itself and its downloads against it)
@@ -41,6 +44,7 @@ def h(p,lim=None):
     return d.hexdigest()
 sp=os.path.join(os.path.dirname(os.path.abspath(out)),'SHA256SUMS.txt')
 open(sp,'w',newline='\n').write('%s  %s\n%s  TvC Stars Setup.exe\n'%(h(out),os.path.basename(out),h(out,off)))
-print(sp)
+open(sp+'.sig','w',newline='\n').write(firmar.sign(sp).hex()+'\n')   # upload it too: launchers >= 0.5.3 refuse an unsigned list
+print(sp,'+ .sig')
 PY
 rm -rf "$TMP"

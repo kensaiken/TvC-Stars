@@ -16,13 +16,16 @@ you need your own PAL (STKP08) disc; the game code is generated locally from it 
 [github.com/kensaiken/TvC-Stars/releases](https://github.com/kensaiken/TvC-Stars/releases).
 Si lo has descargado de otra página, puede estar modificado o presentarse como obra de otra persona.
 
-Cada versión publica un `SHA256SUMS.txt` con la huella del instalador. El launcher la comprueba solo
-(muestra «Copia oficial verificada») y también verifica las actualizaciones antes de instalarlas.
+Cada versión publica un `SHA256SUMS.txt` con la huella del instalador. Desde la 0.5.3, esa lista y el propio
+instalador llevan además la firma digital del autor (ECDSA P-256): un instalador alterado se niega a instalar, y el
+launcher solo acepta actualizaciones firmadas. Es una firma del proyecto, no un certificado de Windows, así que
+Windows puede seguir mostrando «editor desconocido».
 Para comprobarlo a mano: `certutil -hashfile TvC_Stars_Instalador_vX.Y.Z.exe SHA256`
 y compara el resultado con el de `SHA256SUMS.txt`.
 
 *TvC Stars by ilesraider. Official downloads only from this repository's Releases page; each release ships a
-`SHA256SUMS.txt` (the launcher verifies itself and its updates against it).*
+`SHA256SUMS.txt`. Since 0.5.3 the list and the installer are signed by the author: a modified installer refuses to run
+and the launcher only accepts signed updates. Forks must create their own key with `tools/firmar.py new`.*
 
 ## Características
 
@@ -129,7 +132,7 @@ El jugador 2 usa el segundo mando o el teclado numérico. Todo se puede cambiar 
 
 ## Estado
 
-Versión 0.5.2: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
+Versión 0.5.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback.
 Si notas bajones, juega con `Jugar_diagnostico.bat` y adjunta el `diag.txt` en un *issue*.
 
 ## Cómo funciona

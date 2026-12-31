@@ -1,4 +1,4 @@
-// TvC Stars installer: one exe = this stub + appended zip (tools + source) + 16-byte trailer {u64 offset, u32 files, u32 'TVCS'}.
+// TvC Stars installer: one exe = this stub + appended zip (tools + source) + 16-byte trailer {u64 offset, u32 files, u32 'TVCS'}, with the 64-byte signature of all the previous bytes just before it.
 // Asks only for the user's game disc (ISO/RVZ/WBFS) and a folder; builds the native PC version there with the bundled toolchain.
 // Also: update (GitHub releases, or this installer's newer payload), uninstall, links. Uses only what Windows ships (tar.exe, WinHTTP).
 // No game files are included. Build: clang++ -O2 -municode -mwindows instalador.cpp -lgdiplus -lole32 -lshell32 -lwinhttp -ldwmapi -luuid -lbcrypt -static
@@ -20,6 +20,7 @@ namespace Gdiplus { using std::min; using std::max; }
 #include "../runtime/credits.h"
 #include "../runtime/i18n.h"
 #include "../runtime/integrity.h"
+#include "firma_publica.h"
 #include <string>
 #include <vector>
 #include <mutex>
@@ -33,7 +34,7 @@ namespace Gdiplus { using std::min; using std::max; }
 using namespace Gdiplus;
 using std::wstring;
 
-static const wchar_t* VER = L"0.5.2";
+static const wchar_t* VER = L"0.5.3";
 static const wchar_t* APP = L"TvC Stars";
 static const wchar_t* URL_GH = L"https://github.com/kensaiken/TvC-Stars";
 static const wchar_t* URL_TW = L"https://www.twitch.tv/ilesraider";
@@ -129,7 +130,7 @@ static bool step_fail(const wstring& m) { fail_msg = m; return false; }
 static bool extract_payload() {
     set_status(T(L"Copiando las herramientas…"), L"", 0);
     wstring zip = dest + L"\\_setup.zip"; FILE* f = _wfopen(me.c_str(), L"rb"); FILE* o = _wfopen(zip.c_str(), L"wb"); if (!f || !o) { if (f) fclose(f); if (o) fclose(o); return step_fail(T(L"No se puede escribir en la carpeta elegida.")); }
-    _fseeki64(f, 0, SEEK_END); int64_t end = _ftelli64(f) - 16, left = end - (int64_t)pay_off; _fseeki64(f, (int64_t)pay_off, SEEK_SET); static char buf[1 << 20]; int64_t tot = left;
+    _fseeki64(f, 0, SEEK_END); int64_t end = _ftelli64(f) - 80, left = end - (int64_t)pay_off; _fseeki64(f, (int64_t)pay_off, SEEK_SET); static char buf[1 << 20]; int64_t tot = left;
     while (left > 0) { size_t c = fread(buf, 1, left > (int64_t)sizeof buf ? sizeof buf : (size_t)left, f); if (!c || fwrite(buf, 1, c, o) != c) break; left -= c; set_prog(0.03f * (1 - (float)left / tot)); }
     fclose(f); fclose(o); if (left) { DeleteFileW(zip.c_str()); return step_fail(T(L"No hay espacio suficiente en el disco.")); }
     rmtree(dest + L"\\fuente");   // stale sources from an older version
@@ -241,12 +242,18 @@ static void finish_install() {
     DeleteFileW((sm + L"\\Actualizar o desinstalar TvC Stars.lnk").c_str());
     inst_dir = dest; inst_ver = VER;
 }
+static bool payload_signed();   // official copy check, below
+static bool hak_old;             // Hakushon's files were made by an older version: they need the Japanese disc again
+static void hak_check();
+static const wchar_t* HAK_OLD = L"Hakushon tiene correcciones: pulsa «Actualizar contenido japonés» en el launcher.";
 static DWORD WINAPI worker(LPVOID p) {
     bool update = p != 0; CoInitializeEx(0, COINIT_APARTMENTTHREADED);
     SHCreateDirectoryExW(0, dest.c_str(), 0); logpath = dest + L"\\instalacion.log"; glog = _wfopen(logpath.c_str(), L"w");
-    bool ok = (!pay_off || extract_payload()) && build(update); if (ok) finish_install();
+    set_status(T(L"Preparando…"), L"", -1);
+    bool ok = !pay_off || payload_signed() || step_fail(T(L"⚠  Esta copia no coincide con la oficial. Descárgala solo de github.com/kensaiken/TvC-Stars"));
+    ok = ok && (!pay_off || extract_payload()) && build(update); if (ok) finish_install();
     wstring bso_err; if (ok && want_bso && !jp_iso.empty() && !update && !install_bso(jp_iso)) bso_err = F(L"  (Contenido japonés no instalado: %ls)", fail_msg.c_str());
-    if (ok) hd_art();
+    if (ok) { hd_art(); hak_check(); if (hak_old) bso_err += L"  " + wstring(T(HAK_OLD)); }
     if (glog) { fclose(glog); glog = 0; }
     bool hd = ok && want_hd && !update; if (hd) ShellExecuteW(0, L"open", (inst_dir + L"\\Mejorar_videos.bat").c_str(), 0, inst_dir.c_str(), SW_SHOWMINNOACTIVE);
     if (ok) { set_status(update ? T(L"¡Actualizado!") : T(L"¡Listo para jugar!"), (hd ? T(L"Los vídeos HD se están generando en segundo plano (ventana minimizada). Ya puedes jugar.") : T(L"Accesos en el escritorio. Opcional: «Vídeos HD» reescala los vídeos con IA (30-90 min).")) + bso_err, 1); mode = DONE; }
@@ -256,7 +263,7 @@ static DWORD WINAPI worker(LPVOID p) {
 // launcher: add the Japanese soundtrack to an existing install
 static DWORD WINAPI bso_worker(LPVOID) {
     CoInitializeEx(0, COINIT_APARTMENTTHREADED); logpath = inst_dir + L"\\instalacion_bso.log"; glog = _wfopen(logpath.c_str(), L"w");
-    bool ok = install_bso(jp_iso); if (ok) hd_art(); if (glog) { fclose(glog); glog = 0; }
+    bool ok = install_bso(jp_iso); if (ok) { hd_art(); hak_check(); } if (glog) { fclose(glog); glog = 0; }
     if (ok) { set_status(T(L"¡Contenido japonés instalado!"), T(L"Hakushon Daimao ya se puede elegir. La música se cambia en el juego: F1 → Juego → Banda sonora."), 1); mode = DONE; }
     else { set_status(T(L"No se pudo instalar el contenido japonés"), fail_msg, -2); mode = FAIL; }
     InvalidateRect(hwnd, 0, FALSE); CoUninitialize(); return 0;
@@ -332,17 +339,42 @@ static std::string sha256_file(const wstring& p, uint64_t limit = ~0ull) {
         unsigned char d[32]; if (BCryptFinishHash(h, d, 32, 0) == 0) { char x[65]; for (int i = 0; i < 32; i++) sprintf(x + 2 * i, "%02x", d[i]); out = x; } }
     if (h) BCryptDestroyHash(h); if (a) BCryptCloseAlgorithmProvider(a, 0); fclose(f); return out;
 }
-static std::string sums_for(const wstring& tag) {   // tag with or without the leading v
-    wstring t = (!tag.empty() && (tag[0] == L'v' || tag[0] == L'V')) ? tag.substr(1) : tag;
-    std::string r = http_get(L"github.com", L"/kensaiken/TvC-Stars/releases/download/v" + t + L"/SHA256SUMS.txt");
+static std::string unhex(const std::string& h) { std::string o; for (size_t i = 0; i + 1 < h.size() && isxdigit((unsigned char)h[i]) && isxdigit((unsigned char)h[i + 1]); i += 2) o += (char)strtoul(h.substr(i, 2).c_str(), 0, 16); return o; }
+// ECDSA P-256 signature (tools/firmar.py) of a SHA-256 given in hex, against the public key built into this exe
+static bool signed_ok(const std::string& hash_hex, const std::string& sig) {
+    std::string h = unhex(hash_hex), pub = unhex(FIRMA_PUB); if (h.size() != 32 || sig.size() != 64 || pub.size() != 64) return false;
+    struct { ULONG magic, n; char xy[64]; } k = {BCRYPT_ECDSA_PUBLIC_P256_MAGIC, 32, {}}; memcpy(k.xy, pub.data(), 64); bool ok = false; BCRYPT_ALG_HANDLE a = 0; BCRYPT_KEY_HANDLE key = 0;
+    if (BCryptOpenAlgorithmProvider(&a, BCRYPT_ECDSA_P256_ALGORITHM, 0, 0) == 0 && BCryptImportKeyPair(a, 0, BCRYPT_ECCPUBLIC_BLOB, &key, (PUCHAR)&k, sizeof k, 0) == 0)
+        ok = BCryptVerifySignature(key, 0, (PUCHAR)h.data(), 32, (PUCHAR)sig.data(), 64, 0) == 0;
+    if (key) BCryptDestroyKey(key); if (a) BCryptCloseAlgorithmProvider(a, 0); return ok;
+}
+static std::string sha256_str(const std::string& d) {
+    unsigned char o[32]; std::string out; BCRYPT_ALG_HANDLE a = 0; if (BCryptOpenAlgorithmProvider(&a, BCRYPT_SHA256_ALGORITHM, 0, 0)) return out;
+    if (BCryptHash(a, 0, 0, (PUCHAR)d.data(), (ULONG)d.size(), o, 32) == 0) { char x[65]; for (int i = 0; i < 32; i++) sprintf(x + 2 * i, "%02x", o[i]); out = x; } BCryptCloseAlgorithmProvider(a, 0); return out;
+}
+// tag with or without the leading v. "" = could not be downloaded; "?" = downloaded, but not signed by us
+static std::string sums_for(const wstring& tag) {
+    wstring t = (!tag.empty() && (tag[0] == L'v' || tag[0] == L'V')) ? tag.substr(1) : tag, u = L"/kensaiken/TvC-Stars/releases/download/v" + t + L"/SHA256SUMS.txt";
+    std::string r = http_get(L"github.com", u), g = r.size() >= 64 ? http_get(L"github.com", u + L".sig") : std::string(); if (r.size() < 64 || g.empty()) return "";
+    if (!signed_ok(sha256_str(r), unhex(g))) return "?";
     for (auto& c : r) c = (char)tolower((unsigned char)c);
-    return r.size() >= 64 ? r : std::string();
+    return r;
+}
+// the full installer carries its own signature: checked offline, before anything is extracted
+static bool payload_signed() {
+    static std::mutex m; static int st = -1; std::lock_guard<std::mutex> l(m); if (st >= 0) return st == 1;
+    FILE* f = _wfopen(me.c_str(), L"rb"); if (!f) return false; char g[64]; _fseeki64(f, -80, SEEK_END); int64_t n = _ftelli64(f); bool rd = fread(g, 1, 64, f) == 64; fclose(f);
+    st = rd && n > (int64_t)pay_off && signed_ok(sha256_file(me, (uint64_t)n), std::string(g, 64)); return st == 1;
+}
+static void hak_check() {   // compares one file that every correction of Hakushon changes with the list that comes with the source
+    hak_old = false; if (!hak_installed()) return;
+    FILE* f = _wfopen((inst_dir + L"\\fuente\\tools\\hakmod\\expected.txt").c_str(), L"rb"); if (!f) return; std::string e; char b[4096]; size_t n; while ((n = fread(b, 1, sizeof b, f)) > 0) e.append(b, n); fclose(f);
+    size_t p = e.find("  fpack/menu/001/0000.fpk"); std::string h = sha256_file(inst_dir + L"\\TvC_Stars\\mods\\fpack\\menu\\001\\0000.fpk"); hak_old = p != std::string::npos && p >= 64 && !h.empty() && e.substr(p - 64, 64) != h;
 }
 static std::atomic<int> official{-1};   // -1 unknown (offline / old release), 0 does not match, 1 verified
 static DWORD WINAPI verify_self(LPVOID) {
-    std::string sums = sums_for(VER); if (sums.empty()) return 0;
-    std::string a = sha256_file(me), b = pay_off ? sha256_file(me, pay_off) : std::string();
-    official = (!a.empty() && sums.find(a) != std::string::npos) || (!b.empty() && sums.find(b) != std::string::npos) ? 1 : 0;
+    if (pay_off) official = payload_signed();
+    else { hak_check(); std::string sums = sums_for(VER); if (sums.empty()) return 0; std::string a = sha256_file(me); official = !a.empty() && sums.find(a) != std::string::npos; }
     InvalidateRect(hwnd, 0, FALSE); return 0;
 }
 static std::atomic<float> dl_prog{0};
@@ -357,7 +389,8 @@ static DWORD WINAPI updater(LPVOID) {
         std::atomic<bool> fin{false}; HANDLE t = CreateThread(0, 0, [](LPVOID a) -> DWORD { auto* f = (std::atomic<bool>*)a; while (!*f) { set_prog(dl_prog * 0.99f); Sleep(100); } return 0; }, &fin, 0, 0);
         std::string ok = http_get(u2w(url.substr(h + 3, sl - h - 3)).c_str(), u2w(url.substr(sl)), file.c_str(), &dl_prog); fin = true; WaitForSingleObject(t, INFINITE); CloseHandle(t);
         if (ok == "ok") { std::string sums = sums_for(tag), hh = sha256_file(file);
-            if (!sums.empty() && (hh.empty() || sums.find(hh) == std::string::npos)) { DeleteFileW(file.c_str());
+            if (sums.empty()) { DeleteFileW(file.c_str()); ok = ""; }   // no signed list, no update
+            else if (hh.empty() || sums.find(hh) == std::string::npos) { DeleteFileW(file.c_str());
                 set_status(T(L"La descarga no coincide con la oficial"), T(L"Su huella SHA-256 no está en la lista publicada en GitHub. No se ha instalado nada."), -2); mode = FAIL; InvalidateRect(hwnd, 0, FALSE); return 0; } }
         if (ok == "ok") { ShellExecuteW(0, L"open", file.c_str(), (L"/update \"" + inst_dir + L"\"").c_str(), 0, SW_SHOWNORMAL); mode = DONE; PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }   // not WORK, or WM_CLOSE asks "cancel?" and the window stays at 99%
         set_status(T(L"No se pudo descargar la actualización"), T(L"Comprueba tu conexión o descárgala desde GitHub."), -2); mode = FAIL; InvalidateRect(hwnd, 0, FALSE); return 0; }
@@ -422,7 +455,7 @@ static void layout() {
     }
     bt[B_GH] = {RectF(W - 48 - 3 * 118 - 2 * 10, H - 52, 118, 34), true}; bt[B_TW] = {RectF(W - 48 - 2 * 118 - 10, H - 52, 118, 34), true}; bt[B_PT] = {RectF(W - 48 - 118, H - 52, 118, 34), true};
 }
-static bool can_install() { return pay_off && iso_ok == 1 && !dest.empty(); }
+static bool can_install() { return pay_off && official != 0 && iso_ok == 1 && !dest.empty(); }
 static void draw_btn(Graphics& g, int id, const wstring& label, int kind, bool enabled = true) {   // kind 0 primary, 1 secondary, 2 ghost
     RectF r = bt[id].r; bool h = hot == id && enabled, d = down == id && enabled; if (d) r.Offset(0, 1);
     if (kind == 0) { LinearGradientBrush lb(PointF(r.X, r.Y), PointF(r.GetRight(), r.GetBottom()), enabled ? C(h ? 0xFF4B45 : 0xE8322E) : C(0x3A3D52), enabled ? C(h ? 0xFF9A3C : 0xF07A22) : C(0x34374A)); fill_rr(g, r, 12, lb);
@@ -466,7 +499,7 @@ static void paint(HDC dc) {
              nv.empty() ? T(L"Jugar online: en el menú del juego, ONLINE ROLLBACK.") : F(L"¡Hay una versión nueva (%ls)! Pulsa Actualizar para instalarla.", nv.c_str()), nv.empty() ? 0x8D93B8 : 0x4ADE80);
         draw_btn(g, B_INSTALL, T(L"JUGAR"), 0);
         draw_btn(g, B_UPDATE, nv.empty() ? T(L"Actualizar") : F(L"Actualizar a %ls", nv.c_str()), nv.empty() ? 1 : 0); draw_btn(g, B_UNINST, T(L"Desinstalar"), 1);
-        draw_btn(g, B_FOLDER, T(L"Abrir carpeta"), 2); draw_btn(g, B_VIDEO, T(L"Vídeos HD (IA)"), 2); draw_btn(g, B_BSO, bso_installed() && hak_installed() ? T(L"Contenido japonés ✓") : T(L"Añadir contenido japonés"), 2);
+        draw_btn(g, B_FOLDER, T(L"Abrir carpeta"), 2); draw_btn(g, B_VIDEO, T(L"Vídeos HD (IA)"), 2); draw_btn(g, B_BSO, hak_old ? T(L"Actualizar contenido japonés") : bso_installed() && hak_installed() ? T(L"Contenido japonés ✓") : T(L"Añadir contenido japonés"), 2);
     } else if (mode == IDLE) {
         card(g, 250, T(L"TU JUEGO"), iso.empty() ? T(L"Elige tu copia o arrástrala a esta ventana") : iso, iso.empty() ? T(L"ISO, RVZ o WBFS de la versión europea (STKP08). No se incluye el juego.") : (iso_ok == 1 ? L"✓  " : L"✕  ") + iso_info,
              iso.empty() ? 0x8D93B8 : iso_ok == 1 ? 0x4ADE80 : 0xFF6B6B);
@@ -535,7 +568,7 @@ static void click(int id) {
         else if (mode == FAIL && !can_install()) update(); else start(false); break;
     case B_BSO:
         if (mode == IDLE && launcher()) {   // add the Japanese soundtrack to the installed game
-            if (bso_installed() && hak_installed() && MessageBoxW(hwnd, T(L"Hakushon y la BSO japonesa ya están instalados.\n\n¿Volver a instalarlos desde otro disco?"), APP, MB_YESNO | MB_ICONINFORMATION) != IDYES) break;
+            if (!hak_old && bso_installed() && hak_installed() && MessageBoxW(hwnd, T(L"Hakushon y la BSO japonesa ya están instalados.\n\n¿Volver a instalarlos desde otro disco?"), APP, MB_YESNO | MB_ICONINFORMATION) != IDYES) break;
             wstring p; if (!pick(false, p, true)) break; jp_iso = p; bso_job = true; cancel = false; mode = WORK; t0 = GetTickCount(); set_status(T(L"Contenido japonés…"), L"", -1); CloseHandle(CreateThread(0, 0, bso_worker, 0, 0, 0));
         } else if (mode == IDLE) {          // installer: optional, chosen before INSTALAR
             if (want_bso) { want_bso = false; jp_iso.clear(); break; }
